@@ -76,6 +76,16 @@ function fmtPrice(v){
 function dayHits(day){
   return day.picks.filter(p => p.results.some(r => r.limitup)).length;
 }
+// Yahoo 股市連結後綴對照表：上市 .TW、上櫃 .TWO（逐檔對官方資料核對，2026-12-10）
+// 對照表以外的代號（未來新進股票）預設用 .TW；新進上櫃股需手動補進此表
+const YAHOO_SUFFIX = {
+  "7765": ".TW", "6919": ".TW", "7823": ".TW", "3701": ".TW", "1795": ".TW", "6416": ".TW",
+  "4979": ".TWO", "6865": ".TWO", "6130": ".TWO", "6245": ".TWO", "3163": ".TWO", "5490": ".TWO",
+  "8234": ".TWO", "4541": ".TWO", "6263": ".TWO", "8272": ".TWO", "6418": ".TWO", "6945": ".TWO"
+};
+function yahooUrl(code){
+  return "https://tw.stock.yahoo.com/quote/" + code + (YAHOO_SUFFIX[code] || ".TW");
+}
 function render(data){
   document.getElementById("updated").textContent = data.updated || "—";
   const days = [...data.days].sort((a,b) => b.date.localeCompare(a.date));
@@ -125,7 +135,7 @@ function renderDay(day){
   if (day.status === "pending"){
     // 待驗證：仍列出 10 檔與基準收盤
     let rows = day.picks.map(p =>
-      '<tr><td class="stock"><a href="https://tw.stock.yahoo.com/quote/' + p.code + '" target="_blank" rel="noopener">' + p.code + " " + p.name + ' ↗</a><span class="intro">' + p.intro + '</span></td>' +
+      '<tr><td class="stock"><a href="' + yahooUrl(p.code) + '" target="_blank" rel="noopener">' + p.code + " " + p.name + ' ↗</a><span class="intro">' + p.intro + '</span></td>' +
       "<td>" + fmtPrice(p.baseClose) + "</td><td>—</td><td>—</td></tr>").join("");
     view.innerHTML = '<div class="daycard"><div class="daymeta">' + meta + '</div>' +
       '<div class="tablewrap"><table><thead><tr><th class="stock">股票</th><th>基準收盤</th><th>逐日漲跌</th><th>累計漲幅</th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
@@ -151,7 +161,7 @@ function renderDay(day){
       const last = p.results[p.results.length - 1];
       cum = fmtPct((last.close - p.baseClose) / p.baseClose * 100);
     }
-    return '<tr><td class="stock"><a href="https://tw.stock.yahoo.com/quote/' + p.code + '" target="_blank" rel="noopener">' + p.code + " " + p.name + ' ↗</a><span class="intro">' + p.intro + '</span></td>' +
+    return '<tr><td class="stock"><a href="' + yahooUrl(p.code) + '" target="_blank" rel="noopener">' + p.code + " " + p.name + ' ↗</a><span class="intro">' + p.intro + '</span></td>' +
       "<td>" + fmtPrice(p.baseClose) + "</td>" + cells + "<td>" + cum + "</td></tr>";
   }).join("");
   view.innerHTML = '<div class="daycard"><div class="daymeta">' + meta + '</div>' +
