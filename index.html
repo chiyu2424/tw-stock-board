@@ -80,8 +80,10 @@ function dayHits(day){
 // 對照表以外的代號（未來新進股票）預設用 .TW；新進上櫃股需手動補進此表
 const YAHOO_SUFFIX = {
   "7765": ".TW", "6919": ".TW", "7823": ".TW", "3701": ".TW", "1795": ".TW", "6416": ".TW",
+  "2359": ".TW", "2374": ".TW", "6957": ".TW", "3051": ".TW",
   "4979": ".TWO", "6865": ".TWO", "6130": ".TWO", "6245": ".TWO", "3163": ".TWO", "5490": ".TWO",
-  "8234": ".TWO", "4541": ".TWO", "6263": ".TWO", "8272": ".TWO", "6418": ".TWO", "6945": ".TWO"
+  "8234": ".TWO", "4541": ".TWO", "6263": ".TWO", "8272": ".TWO", "6418": ".TWO", "6945": ".TWO",
+  "7714": ".TWO", "4174": ".TWO", "8088": ".TWO"
 };
 function yahooUrl(code){
   return "https://tw.stock.yahoo.com/quote/" + code + (YAHOO_SUFFIX[code] || ".TW");
