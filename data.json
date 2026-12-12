@@ -11,100 +11,120 @@
      "code": "2359",
      "intro": "工業自動化與 AI 機器視覺廠，做 3D 視覺辨識與自動化解決方案",
      "name": "所羅門",
-     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
      "refClose": 102.0,
      "refCloseDate": "2026-12-11",
-     "refPrevPct": 2.0
+     "refPrevPct": 2.0,
+     "results": []
     },
     {
      "baseClose": 80.3,
      "code": "6919",
      "intro": "新藥公司，核心產品是打針局部減脂藥 CBL-514",
      "name": "康霈*",
-     "results": [],
+     "recCount5": 3,
+     "recStreak": 3,
      "refClose": 80.3,
      "refCloseDate": "2026-12-11",
-     "refPrevPct": -4.29
+     "refPrevPct": -4.29,
+     "results": []
     },
     {
      "baseClose": 129.5,
      "code": "1795",
      "intro": "學名藥廠，主力血癌藥等特殊學名藥外銷美國",
      "name": "美時",
-     "results": [],
+     "recCount5": 2,
+     "recStreak": 2,
      "refClose": 129.5,
      "refCloseDate": "2026-12-11",
-     "refPrevPct": 4.86
+     "refPrevPct": 4.86,
+     "results": []
     },
     {
      "baseClose": 51.5,
      "code": "2374",
      "intro": "光學影像產品廠，主力數位相機與光學模組",
      "name": "佳能",
-     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
      "refClose": 51.5,
      "refCloseDate": "2026-12-11",
-     "refPrevPct": -8.53
+     "refPrevPct": -8.53,
+     "results": []
     },
     {
      "baseClose": 192.0,
      "code": "7714",
      "intro": "資安服務商，做企業資安檢測與防護",
      "name": "創泓科技",
-     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
      "refClose": 192.0,
      "refCloseDate": "2026-12-11",
-     "refPrevPct": -7.25
+     "refPrevPct": -7.25,
+     "results": []
     },
     {
      "baseClose": 106.0,
      "code": "4174",
      "intro": "新藥公司，開發癌症創新藥物",
      "name": "浩鼎",
-     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
      "refClose": 106.0,
      "refCloseDate": "2026-12-11",
-     "refPrevPct": 6.43
+     "refPrevPct": 6.43,
+     "results": []
     },
     {
      "baseClose": 507.0,
      "code": "6957",
      "intro": "金屬製品廠，做商用展示架與金屬家具",
      "name": "裕慶-KY",
-     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
      "refClose": 507.0,
      "refCloseDate": "2026-12-11",
-     "refPrevPct": -5.59
+     "refPrevPct": -5.59,
+     "results": []
     },
     {
      "baseClose": 23.9,
      "code": "3051",
      "intro": "偏光板廠，做面板用偏光膜",
      "name": "力特",
-     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
      "refClose": 23.9,
      "refCloseDate": "2026-12-11",
-     "refPrevPct": -2.85
+     "refPrevPct": -2.85,
+     "results": []
     },
     {
      "baseClose": 36.1,
      "code": "8088",
      "intro": "記憶體封測廠，做 DRAM 封裝測試",
      "name": "品安",
-     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
      "refClose": 36.1,
      "refCloseDate": "2026-12-11",
-     "refPrevPct": 7.6
+     "refPrevPct": 7.6,
+     "results": []
     },
     {
      "baseClose": 63.7,
      "code": "8234",
      "intro": "工業電腦廠，做工廠自動化與物聯網設備",
      "name": "新漢",
-     "results": [],
+     "recCount5": 2,
+     "recStreak": 2,
      "refClose": 63.7,
      "refCloseDate": "2026-12-11",
-     "refPrevPct": -3.48
+     "refPrevPct": -3.48,
+     "results": []
     }
    ],
    "status": "pending",
@@ -122,6 +142,8 @@
      "code": "6919",
      "intro": "新藥公司，核心產品是打針局部減脂藥 CBL-514",
      "name": "康霈*",
+     "recCount5": 2,
+     "recStreak": 2,
      "results": [
       {
        "close": 80.3,
@@ -136,6 +158,8 @@
      "code": "1795",
      "intro": "學名藥廠，主力血癌藥等特殊學名藥外銷美國",
      "name": "美時",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 129.5,
@@ -150,6 +174,8 @@
      "code": "8234",
      "intro": "工業電腦廠，做工廠自動化與物聯網設備",
      "name": "新漢",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 63.7,
@@ -164,6 +190,8 @@
      "code": "6416",
      "intro": "宏碁集團旗下，企業網路資安設備",
      "name": "瑞祺電通",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 121.0,
@@ -178,6 +206,8 @@
      "code": "4541",
      "intro": "精密加工廠，做飛機發動機與起落架零組件、半導體設備零件",
      "name": "晟田",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 49.35,
@@ -192,6 +222,8 @@
      "code": "5490",
      "intro": "電子支付刷卡機、POS 終端設備",
      "name": "同亨",
+     "recCount5": 2,
+     "recStreak": 2,
      "results": [
       {
        "close": 42.1,
@@ -206,6 +238,8 @@
      "code": "6263",
      "intro": "自有品牌 PLANET，工業級網路交換器等網通設備",
      "name": "普萊德",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 160.5,
@@ -220,6 +254,8 @@
      "code": "8272",
      "intro": "資安軟體，做身分認證與電子簽章，銀行業客戶為主",
      "name": "全景軟體",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 125.5,
@@ -234,6 +270,8 @@
      "code": "6418",
      "intro": "電子零組件廠，做突波保護器與連接器",
      "name": "詠昇",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 36.8,
@@ -248,6 +286,8 @@
      "code": "6945",
      "intro": "抗體新藥公司，開發雙特異性抗體藥物",
      "name": "圓祥生技",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 115.0,
@@ -273,6 +313,8 @@
      "code": "4979",
      "intro": "光通訊主動元件廠，做光收發模組",
      "name": "華星光",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 329.5,
@@ -287,6 +329,8 @@
      "code": "7765",
      "intro": "中華電信旗下的資安服務公司",
      "name": "中華資安",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 431.5,
@@ -301,6 +345,8 @@
      "code": "6919",
      "intro": "新藥公司，核心產品是打針局部減脂藥 CBL-514",
      "name": "康霈*",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 83.9,
@@ -315,6 +361,8 @@
      "code": "6865",
      "intro": "資安軟體與數位金融解決方案",
      "name": "偉康科技",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 45.4,
@@ -329,6 +377,8 @@
      "code": "7823",
      "intro": "AI 資安監控新創公司",
      "name": "奧義賽博-KY創",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 79.7,
@@ -343,6 +393,8 @@
      "code": "6130",
      "intro": "生技醫療公司",
      "name": "上亞科技",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 25.15,
@@ -357,6 +409,8 @@
      "code": "6245",
      "intro": "工業網安與工業電腦設備廠",
      "name": "立端",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 118.5,
@@ -371,6 +425,8 @@
      "code": "3163",
      "intro": "光通訊元件廠，做光纖被動元件與光放大器",
      "name": "波若威",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 421.5,
@@ -385,6 +441,8 @@
      "code": "3701",
      "intro": "工業電腦與車用電子，大眾電腦集團",
      "name": "大眾控",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 65.0,
@@ -399,6 +457,8 @@
      "code": "5490",
      "intro": "電子支付刷卡機、POS 終端設備",
      "name": "同亨",
+     "recCount5": 1,
+     "recStreak": 1,
      "results": [
       {
        "close": 41.55,

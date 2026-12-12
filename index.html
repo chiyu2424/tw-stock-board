@@ -37,6 +37,7 @@
   .ref{display:block;color:var(--muted);font-size:12px;font-weight:400;margin-top:2px}
   .up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
   .badge{display:inline-block;background:#fff3e0;border:1px solid #ffb74d;border-radius:6px;padding:0 4px;font-size:12px;margin-left:4px}
+  .recchip{display:inline-block;background:#e8f0fe;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:1px 8px;font-size:12px;font-weight:700;margin-top:3px}
   .pending{color:var(--muted);font-size:13px;padding:18px 4px}
   footer{margin-top:22px;color:var(--muted);font-size:13px;text-align:center}
 </style>
@@ -73,6 +74,12 @@ function fmtPct(v){
 }
 function fmtPrice(v){
   return (Math.round(v * 100) / 100).toString();
+}
+function recChip(p){
+  if (!p.recCount5 || p.recCount5 < 2) return "";
+  let t = "近5日推薦 " + p.recCount5 + " 次";
+  if (p.recStreak && p.recStreak >= 2) t += "・連續";
+  return '<span class="recchip">' + t + "</span>";
 }
 function refLine(p){
   if (p.refClose === null || p.refClose === undefined) return "";
@@ -143,7 +150,7 @@ function renderDay(day){
   if (day.status === "pending"){
     // 待驗證：仍列出 10 檔與基準收盤
     let rows = day.picks.map(p =>
-      '<tr><td class="stock"><a href="' + yahooUrl(p.code) + '" target="_blank" rel="noopener">' + p.code + " " + p.name + ' ↗</a><span class="intro">' + p.intro + '</span>' + refLine(p) + '</td>' +
+      '<tr><td class="stock"><a href="' + yahooUrl(p.code) + '" target="_blank" rel="noopener">' + p.code + " " + p.name + ' ↗</a><span class="intro">' + p.intro + '</span>' + refLine(p) + recChip(p) + '</td>' +
       "<td>" + fmtPrice(p.baseClose) + "</td><td>—</td><td>—</td></tr>").join("");
     view.innerHTML = '<div class="daycard"><div class="daymeta">' + meta + '</div>' +
       '<div class="tablewrap"><table><thead><tr><th class="stock">股票</th><th>基準收盤</th><th>逐日漲跌</th><th>累計漲幅</th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
@@ -169,7 +176,7 @@ function renderDay(day){
       const last = p.results[p.results.length - 1];
       cum = fmtPct((last.close - p.baseClose) / p.baseClose * 100);
     }
-    return '<tr><td class="stock"><a href="' + yahooUrl(p.code) + '" target="_blank" rel="noopener">' + p.code + " " + p.name + ' ↗</a><span class="intro">' + p.intro + '</span>' + refLine(p) + '</td>' +
+    return '<tr><td class="stock"><a href="' + yahooUrl(p.code) + '" target="_blank" rel="noopener">' + p.code + " " + p.name + ' ↗</a><span class="intro">' + p.intro + '</span>' + refLine(p) + recChip(p) + '</td>' +
       "<td>" + fmtPrice(p.baseClose) + "</td>" + cells + "<td>" + cum + "</td></tr>";
   }).join("");
   view.innerHTML = '<div class="daycard"><div class="daymeta">' + meta + '</div>' +
