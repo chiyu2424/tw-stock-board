@@ -46,7 +46,7 @@
 <div class="wrap">
   <header>
     <h1>漲停預報追蹤看板</h1>
-    <div class="sub">每日收盤後鎖定次日預測，逐日對答案。資料更新：<span id="updated">—</span></div>
+    <div class="sub">每日收盤後鎖定次日預測，以三日窗（預測日＋後二個交易日）逐日對答案。資料更新：<span id="updated">—</span></div>
   </header>
 
   <section class="overview" id="overview"></section>
@@ -86,8 +86,21 @@ function refLine(p){
   const d = p.refCloseDate ? p.refCloseDate.slice(5).replace("-", "/") : "";
   return '<span class="ref">最新收盤 ' + fmtPrice(p.refClose) + "（" + d + "）・前一日 " + fmtPct(p.refPrevPct) + "</span>";
 }
+function pickHitDay(p, day){
+  // 三日窗命中日別：hitDay 欄位優先；缺失時由 results 推導（第一筆漲停結果的日序，窗外不計）
+  if (p.hitDay) return p.hitDay;
+  const dates = [...new Set(day.picks.flatMap(x => (x.results || []).map(r => r.date)))].sort();
+  const rs = [...(p.results || [])].sort((a, b) => a.date.localeCompare(b.date));
+  for (const r of rs){
+    if (r.limitup){
+      const ord = dates.indexOf(r.date) + 1;
+      return ord >= 1 && ord <= 3 ? ord : null;
+    }
+  }
+  return null;
+}
 function dayHits(day){
-  return day.picks.filter(p => p.results.some(r => r.limitup)).length;
+  return day.picks.filter(p => pickHitDay(p, day)).length;
 }
 // Yahoo 股市連結後綴對照表：上市 .TW、上櫃 .TWO（逐檔對官方資料核對，2026-12-10）
 // 對照表以外的代號（未來新進股票）預設用 .TW；新進上櫃股需手動補進此表
@@ -105,21 +118,22 @@ function render(data){
   document.getElementById("updated").textContent = data.updated || "—";
   const days = [...data.days].sort((a,b) => b.date.localeCompare(a.date));
 
-  // 總覽：只計已驗證檔次（有至少一天 results 的 picks）
+  // 總覽：三日窗計分（窗內任一日漲停計命中一次）；只計已結束或進行中卡片的已驗證結果
   let verifiedPicks = 0, hitPicks = 0;
+  const hitsByDay = [0, 0, 0];
   days.forEach(d => d.picks.forEach(p => {
     if (p.results && p.results.length > 0){
       verifiedPicks++;
-      if (p.results.some(r => r.limitup)) hitPicks++;
+      const hd = pickHitDay(p, d);
+      if (hd){ hitPicks++; hitsByDay[hd - 1]++; }
     }
   }));
   const rate = verifiedPicks > 0 ? (hitPicks / verifiedPicks * 100) : 0;
   const baseline = days.length ? days[0].baselineRate : 3.0;
-  const lift = rate > 0 ? (rate / baseline).toFixed(1) : "—";
   document.getElementById("overview").innerHTML =
     '<div class="stat"><div class="label">累計預測天數</div><div class="value">' + days.length + ' 天</div></div>' +
-    '<div class="stat"><div class="label">累計命中檔次</div><div class="value">' + hitPicks + ' / ' + verifiedPicks + '</div><div class="note">只計已驗證檔次，待驗證不計入</div></div>' +
-    '<div class="stat"><div class="label">整體命中率</div><div class="value">' + rate.toFixed(1) + '%</div><div class="note">全市場單日漲停基準約 ' + baseline.toFixed(1) + '%，約 ' + lift + ' 倍</div></div>';
+    '<div class="stat"><div class="label">累計命中檔次（三日窗）</div><div class="value">' + hitPicks + ' / ' + verifiedPicks + '</div><div class="note">第 1 日 ' + hitsByDay[0] + ' 檔・第 2 日 ' + hitsByDay[1] + ' 檔・第 3 日 ' + hitsByDay[2] + ' 檔；只計已驗證結果</div></div>' +
+    '<div class="stat"><div class="label">整體命中率（三日窗）</div><div class="value">' + rate.toFixed(1) + '%</div><div class="note">對照：全市場單日漲停基準約 ' + baseline.toFixed(1) + '%</div></div>';
 
   // 日期分頁
   const tabs = document.getElementById("tabs");
@@ -140,12 +154,14 @@ function render(data){
 }
 function renderDay(day){
   const view = document.getElementById("dayview");
-  const statusTxt = day.status === "pending" ? "待驗證" : ("驗證中・第 " + day.verifiedDays + "/" + day.windowDays + " 天");
+  const statusTxt = day.status === "pending" ? "待驗證"
+    : day.status === "verified" ? "已驗證"
+    : ("驗證中・第 " + day.verifiedDays + "/" + day.windowDays + " 日");
   let meta = "預測日 <b>" + fmtDate(day.date) + "</b>｜鎖定時間 " + day.locked + "｜狀態：" + statusTxt;
   if (day.marketLimitups !== null && day.marketLimitups !== undefined)
     meta += "｜當日全市場漲停 " + day.marketLimitups + " 檔（基準率約 " + day.baselineRate.toFixed(1) + "%）";
   if (day.status !== "pending")
-    meta += "｜本日命中 <b>" + dayHits(day) + " / 10</b>";
+    meta += "｜三日窗命中 <b>" + dayHits(day) + " / 10</b>";
 
   if (day.status === "pending"){
     // 待驗證：仍列出 10 檔與基準收盤
@@ -166,10 +182,13 @@ function renderDay(day){
   const rows = day.picks.map(p => {
     const byDate = {};
     p.results.forEach(r => byDate[r.date] = r);
+    const hd = pickHitDay(p, day);
     const cells = dateSet.map(d => {
       const r = byDate[d];
       if (!r) return "<td>—</td>";
-      return "<td>" + fmtPct(r.pct) + (r.limitup ? '<span class="badge">🎯漲停</span>' : "") + "</td>";
+      const ord = dateSet.indexOf(d) + 1;
+      const badge = (r.limitup && hd && ord === hd) ? '<span class="badge">🎯第' + hd + '日</span>' : "";
+      return "<td>" + fmtPct(r.pct) + badge + "</td>";
     }).join("");
     let cum = "—";
     if (p.results.length){

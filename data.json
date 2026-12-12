@@ -9,6 +9,7 @@
     {
      "baseClose": 102.0,
      "code": "2359",
+     "hitDay": null,
      "intro": "工業自動化與 AI 機器視覺廠，做 3D 視覺辨識與自動化解決方案",
      "name": "所羅門",
      "recCount5": 1,
@@ -21,6 +22,7 @@
     {
      "baseClose": 80.3,
      "code": "6919",
+     "hitDay": null,
      "intro": "新藥公司，核心產品是打針局部減脂藥 CBL-514",
      "name": "康霈*",
      "recCount5": 3,
@@ -33,6 +35,7 @@
     {
      "baseClose": 129.5,
      "code": "1795",
+     "hitDay": null,
      "intro": "學名藥廠，主力血癌藥等特殊學名藥外銷美國",
      "name": "美時",
      "recCount5": 2,
@@ -45,6 +48,7 @@
     {
      "baseClose": 51.5,
      "code": "2374",
+     "hitDay": null,
      "intro": "光學影像產品廠，主力數位相機與光學模組",
      "name": "佳能",
      "recCount5": 1,
@@ -57,6 +61,7 @@
     {
      "baseClose": 192.0,
      "code": "7714",
+     "hitDay": null,
      "intro": "資安服務商，做企業資安檢測與防護",
      "name": "創泓科技",
      "recCount5": 1,
@@ -69,6 +74,7 @@
     {
      "baseClose": 106.0,
      "code": "4174",
+     "hitDay": null,
      "intro": "新藥公司，開發癌症創新藥物",
      "name": "浩鼎",
      "recCount5": 1,
@@ -81,6 +87,7 @@
     {
      "baseClose": 507.0,
      "code": "6957",
+     "hitDay": null,
      "intro": "金屬製品廠，做商用展示架與金屬家具",
      "name": "裕慶-KY",
      "recCount5": 1,
@@ -93,6 +100,7 @@
     {
      "baseClose": 23.9,
      "code": "3051",
+     "hitDay": null,
      "intro": "偏光板廠，做面板用偏光膜",
      "name": "力特",
      "recCount5": 1,
@@ -105,6 +113,7 @@
     {
      "baseClose": 36.1,
      "code": "8088",
+     "hitDay": null,
      "intro": "記憶體封測廠，做 DRAM 封裝測試",
      "name": "品安",
      "recCount5": 1,
@@ -117,6 +126,7 @@
     {
      "baseClose": 63.7,
      "code": "8234",
+     "hitDay": null,
      "intro": "工業電腦廠，做工廠自動化與物聯網設備",
      "name": "新漢",
      "recCount5": 2,
@@ -129,7 +139,7 @@
    ],
    "status": "pending",
    "verifiedDays": 0,
-   "windowDays": 5
+   "windowDays": 3
   },
   {
    "baselineRate": 0.55,
@@ -140,6 +150,7 @@
     {
      "baseClose": 83.9,
      "code": "6919",
+     "hitDay": null,
      "intro": "新藥公司，核心產品是打針局部減脂藥 CBL-514",
      "name": "康霈*",
      "recCount5": 2,
@@ -156,6 +167,7 @@
     {
      "baseClose": 123.5,
      "code": "1795",
+     "hitDay": null,
      "intro": "學名藥廠，主力血癌藥等特殊學名藥外銷美國",
      "name": "美時",
      "recCount5": 1,
@@ -172,6 +184,7 @@
     {
      "baseClose": 66.0,
      "code": "8234",
+     "hitDay": null,
      "intro": "工業電腦廠，做工廠自動化與物聯網設備",
      "name": "新漢",
      "recCount5": 1,
@@ -188,6 +201,7 @@
     {
      "baseClose": 130.0,
      "code": "6416",
+     "hitDay": null,
      "intro": "宏碁集團旗下，企業網路資安設備",
      "name": "瑞祺電通",
      "recCount5": 1,
@@ -204,6 +218,7 @@
     {
      "baseClose": 52.7,
      "code": "4541",
+     "hitDay": null,
      "intro": "精密加工廠，做飛機發動機與起落架零組件、半導體設備零件",
      "name": "晟田",
      "recCount5": 1,
@@ -220,6 +235,7 @@
     {
      "baseClose": 41.55,
      "code": "5490",
+     "hitDay": null,
      "intro": "電子支付刷卡機、POS 終端設備",
      "name": "同亨",
      "recCount5": 2,
@@ -236,6 +252,7 @@
     {
      "baseClose": 169.5,
      "code": "6263",
+     "hitDay": null,
      "intro": "自有品牌 PLANET，工業級網路交換器等網通設備",
      "name": "普萊德",
      "recCount5": 1,
@@ -252,6 +269,7 @@
     {
      "baseClose": 125.0,
      "code": "8272",
+     "hitDay": null,
      "intro": "資安軟體，做身分認證與電子簽章，銀行業客戶為主",
      "name": "全景軟體",
      "recCount5": 1,
@@ -268,6 +286,7 @@
     {
      "baseClose": 40.0,
      "code": "6418",
+     "hitDay": null,
      "intro": "電子零組件廠，做突波保護器與連接器",
      "name": "詠昇",
      "recCount5": 1,
@@ -284,6 +303,7 @@
     {
      "baseClose": 122.0,
      "code": "6945",
+     "hitDay": null,
      "intro": "抗體新藥公司，開發雙特異性抗體藥物",
      "name": "圓祥生技",
      "recCount5": 1,
@@ -298,9 +318,9 @@
      ]
     }
    ],
-   "status": "verified",
+   "status": "verifying",
    "verifiedDays": 1,
-   "windowDays": 5
+   "windowDays": 3
   },
   {
    "baselineRate": 3.0,
@@ -311,6 +331,7 @@
     {
      "baseClose": 338.5,
      "code": "4979",
+     "hitDay": null,
      "intro": "光通訊主動元件廠，做光收發模組",
      "name": "華星光",
      "recCount5": 1,
@@ -321,12 +342,19 @@
        "date": "2026-12-10",
        "limitup": false,
        "pct": -2.66
+      },
+      {
+       "close": 297.0,
+       "date": "2026-12-11",
+       "limitup": false,
+       "pct": -9.86
       }
      ]
     },
     {
      "baseClose": 392.5,
      "code": "7765",
+     "hitDay": 1,
      "intro": "中華電信旗下的資安服務公司",
      "name": "中華資安",
      "recCount5": 1,
@@ -337,12 +365,19 @@
        "date": "2026-12-10",
        "limitup": true,
        "pct": 9.94
+      },
+      {
+       "close": 416.0,
+       "date": "2026-12-11",
+       "limitup": false,
+       "pct": -3.59
       }
      ]
     },
     {
      "baseClose": 80.1,
      "code": "6919",
+     "hitDay": null,
      "intro": "新藥公司，核心產品是打針局部減脂藥 CBL-514",
      "name": "康霈*",
      "recCount5": 1,
@@ -353,12 +388,19 @@
        "date": "2026-12-10",
        "limitup": false,
        "pct": 4.74
+      },
+      {
+       "close": 80.3,
+       "date": "2026-12-11",
+       "limitup": false,
+       "pct": -4.29
       }
      ]
     },
     {
      "baseClose": 44.5,
      "code": "6865",
+     "hitDay": null,
      "intro": "資安軟體與數位金融解決方案",
      "name": "偉康科技",
      "recCount5": 1,
@@ -369,12 +411,19 @@
        "date": "2026-12-10",
        "limitup": false,
        "pct": 2.02
+      },
+      {
+       "close": 46.5,
+       "date": "2026-12-11",
+       "limitup": false,
+       "pct": 2.42
       }
      ]
     },
     {
      "baseClose": 72.5,
      "code": "7823",
+     "hitDay": 1,
      "intro": "AI 資安監控新創公司",
      "name": "奧義賽博-KY創",
      "recCount5": 1,
@@ -385,12 +434,19 @@
        "date": "2026-12-10",
        "limitup": true,
        "pct": 9.93
+      },
+      {
+       "close": 82.2,
+       "date": "2026-12-11",
+       "limitup": false,
+       "pct": 3.14
       }
      ]
     },
     {
      "baseClose": 25.55,
      "code": "6130",
+     "hitDay": null,
      "intro": "生技醫療公司",
      "name": "上亞科技",
      "recCount5": 1,
@@ -401,12 +457,19 @@
        "date": "2026-12-10",
        "limitup": false,
        "pct": -1.57
+      },
+      {
+       "close": 24.2,
+       "date": "2026-12-11",
+       "limitup": false,
+       "pct": -3.78
       }
      ]
     },
     {
      "baseClose": 115.0,
      "code": "6245",
+     "hitDay": null,
      "intro": "工業網安與工業電腦設備廠",
      "name": "立端",
      "recCount5": 1,
@@ -417,12 +480,19 @@
        "date": "2026-12-10",
        "limitup": false,
        "pct": 3.04
+      },
+      {
+       "close": 111.5,
+       "date": "2026-12-11",
+       "limitup": false,
+       "pct": -5.91
       }
      ]
     },
     {
      "baseClose": 418.5,
      "code": "3163",
+     "hitDay": null,
      "intro": "光通訊元件廠，做光纖被動元件與光放大器",
      "name": "波若威",
      "recCount5": 1,
@@ -433,12 +503,19 @@
        "date": "2026-12-10",
        "limitup": false,
        "pct": 0.72
+      },
+      {
+       "close": 379.5,
+       "date": "2026-12-11",
+       "limitup": false,
+       "pct": -9.96
       }
      ]
     },
     {
      "baseClose": 65.2,
      "code": "3701",
+     "hitDay": null,
      "intro": "工業電腦與車用電子，大眾電腦集團",
      "name": "大眾控",
      "recCount5": 1,
@@ -449,12 +526,19 @@
        "date": "2026-12-10",
        "limitup": false,
        "pct": -0.31
+      },
+      {
+       "close": 58.5,
+       "date": "2026-12-11",
+       "limitup": false,
+       "pct": -10.0
       }
      ]
     },
     {
      "baseClose": 39.3,
      "code": "5490",
+     "hitDay": null,
      "intro": "電子支付刷卡機、POS 終端設備",
      "name": "同亨",
      "recCount5": 1,
@@ -465,14 +549,20 @@
        "date": "2026-12-10",
        "limitup": false,
        "pct": 5.73
+      },
+      {
+       "close": 42.1,
+       "date": "2026-12-11",
+       "limitup": false,
+       "pct": 1.32
       }
      ]
     }
    ],
-   "status": "verified",
-   "verifiedDays": 1,
-   "windowDays": 5
+   "status": "verifying",
+   "verifiedDays": 2,
+   "windowDays": 3
   }
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }
