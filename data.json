@@ -139,7 +139,8 @@
    ],
    "status": "pending",
    "verifiedDays": 0,
-   "windowDays": 3
+   "windowDays": 3,
+   "marketState": null
   },
   {
    "baselineRate": 0.55,
@@ -320,7 +321,17 @@
    ],
    "status": "verifying",
    "verifiedDays": 1,
-   "windowDays": 3
+   "windowDays": 3,
+   "marketState": {
+    "indexClose": 36814.39,
+    "indexChangePct": -5.31,
+    "ma20Position": "下",
+    "yearLinePosition": "下",
+    "limitUpTwse": 4,
+    "limitUpTpex": 7,
+    "limitUpTotal": 11,
+    "baselinePct": 0.55
+   }
   },
   {
    "baselineRate": 3.0,
@@ -561,7 +572,17 @@
    ],
    "status": "verifying",
    "verifiedDays": 2,
-   "windowDays": 3
+   "windowDays": 3,
+   "marketState": {
+    "indexClose": 38880.12,
+    "indexChangePct": 0.64,
+    "ma20Position": "下",
+    "yearLinePosition": "下",
+    "limitUpTwse": 22,
+    "limitUpTpex": 37,
+    "limitUpTotal": 59,
+    "baselinePct": 3.0
+   }
   }
  ],
  "updated": "2026-12-13"

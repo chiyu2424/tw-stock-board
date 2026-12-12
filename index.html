@@ -102,6 +102,21 @@ function pickHitDay(p, day){
 function dayHits(day){
   return day.picks.filter(p => pickHitDay(p, day)).length;
 }
+function hitEventKey(p, day){
+  // 去重唯一事件鍵：代號＋首次命中（窗內第一筆漲停結果）的交易日；無命中回傳 null
+  if (!pickHitDay(p, day)) return null;
+  const rs = [...(p.results || [])].sort((a, b) => a.date.localeCompare(b.date));
+  const first = rs.find(r => r.limitup);
+  return first ? (p.code + "|" + first.date) : null;
+}
+function marketStateLine(day){
+  const m = day.marketState;
+  if (!m) return "";
+  const sign = m.indexChangePct > 0 ? "+" : "";
+  return "｜市場狀態：加權指數 " + m.indexClose.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}) +
+    "（" + sign + m.indexChangePct.toFixed(2) + "%）・MA20 " + m.ma20Position + "・年線 " + m.yearLinePosition +
+    "・當日漲停 " + m.limitUpTotal + " 檔（上市 " + m.limitUpTwse + "／上櫃 " + m.limitUpTpex + "）・基準率 " + m.baselinePct.toFixed(2) + "%";
+}
 // Yahoo 股市連結後綴對照表：上市 .TW、上櫃 .TWO（逐檔對官方資料核對，2026-12-10）
 // 對照表以外的代號（未來新進股票）預設用 .TW；新進上櫃股需手動補進此表
 const YAHOO_SUFFIX = {
@@ -119,20 +134,26 @@ function render(data){
   const days = [...data.days].sort((a,b) => b.date.localeCompare(a.date));
 
   // 總覽：三日窗計分（窗內任一日漲停計命中一次）；只計已結束或進行中卡片的已驗證結果
+  // 雙口徑：逐卡檔次（hitPicks）＋去重唯一事件（dedupHits：同一檔同日漲停跨卡只算一次）
   let verifiedPicks = 0, hitPicks = 0;
   const hitsByDay = [0, 0, 0];
+  const dedupSet = new Set();
   days.forEach(d => d.picks.forEach(p => {
     if (p.results && p.results.length > 0){
       verifiedPicks++;
       const hd = pickHitDay(p, d);
       if (hd){ hitPicks++; hitsByDay[hd - 1]++; }
+      const key = hitEventKey(p, d);
+      if (key) dedupSet.add(key);
     }
   }));
+  const dedupHits = dedupSet.size;
   const rate = verifiedPicks > 0 ? (hitPicks / verifiedPicks * 100) : 0;
   const baseline = days.length ? days[0].baselineRate : 3.0;
   document.getElementById("overview").innerHTML =
     '<div class="stat"><div class="label">累計預測天數</div><div class="value">' + days.length + ' 天</div></div>' +
-    '<div class="stat"><div class="label">累計命中檔次（三日窗）</div><div class="value">' + hitPicks + ' / ' + verifiedPicks + '</div><div class="note">第 1 日 ' + hitsByDay[0] + ' 檔・第 2 日 ' + hitsByDay[1] + ' 檔・第 3 日 ' + hitsByDay[2] + ' 檔；只計已驗證結果</div></div>' +
+    '<div class="stat"><div class="label">累計命中檔次（三日窗・逐卡）</div><div class="value">' + hitPicks + ' / ' + verifiedPicks + '</div><div class="note">第 1 日 ' + hitsByDay[0] + ' 檔・第 2 日 ' + hitsByDay[1] + ' 檔・第 3 日 ' + hitsByDay[2] + ' 檔；只計已驗證結果</div></div>' +
+    '<div class="stat"><div class="label">去重唯一事件</div><div class="value">' + dedupHits + ' 件</div><div class="note">同一檔股票在同一交易日的漲停，跨日卡只算一個唯一事件（雙口徑並列）</div></div>' +
     '<div class="stat"><div class="label">整體命中率（三日窗）</div><div class="value">' + rate.toFixed(1) + '%</div><div class="note">對照：全市場單日漲停基準約 ' + baseline.toFixed(1) + '%</div></div>';
 
   // 日期分頁
@@ -160,6 +181,7 @@ function renderDay(day){
   let meta = "預測日 <b>" + fmtDate(day.date) + "</b>｜鎖定時間 " + day.locked + "｜狀態：" + statusTxt;
   if (day.marketLimitups !== null && day.marketLimitups !== undefined)
     meta += "｜當日全市場漲停 " + day.marketLimitups + " 檔（基準率約 " + day.baselineRate.toFixed(1) + "%）";
+  meta += marketStateLine(day);
   if (day.status !== "pending")
     meta += "｜三日窗命中 <b>" + dayHits(day) + " / 10</b>";
 
