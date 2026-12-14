@@ -39,6 +39,7 @@
   .badge{display:inline-block;background:#fff3e0;border:1px solid #ffb74d;border-radius:6px;padding:0 4px;font-size:12px;margin-left:4px}
   .recchip{display:inline-block;background:#e8f0fe;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:1px 8px;font-size:12px;font-weight:700;margin-top:3px}
   .pending{color:var(--muted);font-size:13px;padding:18px 4px}
+  .loaderror{background:#fdecea;border:1px solid #f5c6c0;color:#8b1a10;border-radius:12px;padding:16px;font-size:14px}
   footer{margin-top:22px;color:var(--muted);font-size:13px;text-align:center}
 </style>
 </head>
@@ -53,13 +54,12 @@
 
   <nav class="tabs" id="tabs"></nav>
 
-  <section id="dayview"></section>
+  <section id="dayview"><div class="pending">資料載入中…</div></section>
 
   <footer>本頁為研究紀錄，非投資建議。</footer>
 </div>
 
 <script>
-const SEED = {"days":[{"baselineRate":3.0,"date":"2026-12-11","locked":"2026-12-10 16:40","marketLimitups":null,"picks":[{"baseClose":83.9,"code":"6919","intro":"新藥公司，核心產品是打針局部減脂藥 CBL-514","name":"康霈*","results":[]},{"baseClose":123.5,"code":"1795","intro":"學名藥廠，主力血癌藥等特殊學名藥外銷美國","name":"美時","results":[]},{"baseClose":66.0,"code":"8234","intro":"工業電腦廠，做工廠自動化與物聯網設備","name":"新漢","results":[]},{"baseClose":130.0,"code":"6416","intro":"宏碁集團旗下，企業網路資安設備","name":"瑞祺電通","results":[]},{"baseClose":52.7,"code":"4541","intro":"精密加工廠，做飛機發動機與起落架零組件、半導體設備零件","name":"晟田","results":[]},{"baseClose":41.55,"code":"5490","intro":"電子支付刷卡機、POS 終端設備","name":"同亨","results":[]},{"baseClose":169.5,"code":"6263","intro":"自有品牌 PLANET，工業級網路交換器等網通設備","name":"普萊德","results":[]},{"baseClose":125.0,"code":"8272","intro":"資安軟體，做身分認證與電子簽章，銀行業客戶為主","name":"全景軟體","results":[]},{"baseClose":40.0,"code":"6418","intro":"電子零組件廠，做突波保護器與連接器","name":"詠昇","results":[]},{"baseClose":122.0,"code":"6945","intro":"抗體新藥公司，開發雙特異性抗體藥物","name":"圓祥生技","results":[]}],"status":"pending","verifiedDays":0,"windowDays":5},{"baselineRate":3.0,"date":"2026-12-10","locked":"2026-12-09 21:10","marketLimitups":59,"picks":[{"baseClose":338.5,"code":"4979","intro":"光通訊主動元件廠，做光收發模組","name":"華星光","results":[{"close":329.5,"date":"2026-12-10","limitup":false,"pct":-2.66}]},{"baseClose":392.5,"code":"7765","intro":"中華電信旗下的資安服務公司","name":"中華資安","results":[{"close":431.5,"date":"2026-12-10","limitup":true,"pct":9.94}]},{"baseClose":80.1,"code":"6919","intro":"新藥公司，核心產品是打針局部減脂藥 CBL-514","name":"康霈*","results":[{"close":83.9,"date":"2026-12-10","limitup":false,"pct":4.74}]},{"baseClose":44.5,"code":"6865","intro":"資安軟體與數位金融解決方案","name":"偉康科技","results":[{"close":45.4,"date":"2026-12-10","limitup":false,"pct":2.02}]},{"baseClose":72.5,"code":"7823","intro":"AI 資安監控新創公司","name":"奧義賽博-KY創","results":[{"close":79.7,"date":"2026-12-10","limitup":true,"pct":9.93}]},{"baseClose":25.55,"code":"6130","intro":"生技醫療公司","name":"上亞科技","results":[{"close":25.15,"date":"2026-12-10","limitup":false,"pct":-1.57}]},{"baseClose":115.0,"code":"6245","intro":"工業網安與工業電腦設備廠","name":"立端","results":[{"close":118.5,"date":"2026-12-10","limitup":false,"pct":3.04}]},{"baseClose":418.5,"code":"3163","intro":"光通訊元件廠，做光纖被動元件與光放大器","name":"波若威","results":[{"close":421.5,"date":"2026-12-10","limitup":false,"pct":0.72}]},{"baseClose":65.2,"code":"3701","intro":"工業電腦與車用電子，大眾電腦集團","name":"大眾控","results":[{"close":65.0,"date":"2026-12-10","limitup":false,"pct":-0.31}]},{"baseClose":39.3,"code":"5490","intro":"電子支付刷卡機、POS 終端設備","name":"同亨","results":[{"close":41.55,"date":"2026-12-10","limitup":false,"pct":5.73}]}],"status":"verified","verifiedDays":1,"windowDays":5}],"updated":"2026-12-10"};
 
 const WD = ["日","一","二","三","四","五","六"];
 function fmtDate(dstr){
@@ -73,6 +73,7 @@ function fmtPct(v){
   return '<span class="' + cls + '">' + sign + v.toFixed(2) + "%</span>";
 }
 function fmtPrice(v){
+  if (v === null || v === undefined || isNaN(v)) return "—";
   return (Math.round(v * 100) / 100).toString();
 }
 function recChip(p){
@@ -112,10 +113,24 @@ function hitEventKey(p, day){
 function marketStateLine(day){
   const m = day.marketState;
   if (!m) return "";
-  const sign = m.indexChangePct > 0 ? "+" : "";
-  return "｜市場狀態：加權指數 " + m.indexClose.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}) +
-    "（" + sign + m.indexChangePct.toFixed(2) + "%）・MA20 " + m.ma20Position + "・年線 " + m.yearLinePosition +
-    "・當日漲停 " + m.limitUpTotal + " 檔（上市 " + m.limitUpTwse + "／上櫃 " + m.limitUpTpex + "）・基準率 " + m.baselinePct.toFixed(2) + "%";
+  const parts = [];
+  if (m.indexClose !== null && m.indexClose !== undefined){
+    let s = "加權指數 " + m.indexClose.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+    if (m.indexChangePct !== null && m.indexChangePct !== undefined)
+      s += "（" + (m.indexChangePct > 0 ? "+" : "") + m.indexChangePct.toFixed(2) + "%）";
+    parts.push(s);
+  }
+  if (m.ma20Position) parts.push("MA20 " + m.ma20Position);
+  if (m.yearLinePosition) parts.push("年線 " + m.yearLinePosition);
+  if (m.limitUpTotal !== null && m.limitUpTotal !== undefined){
+    let s = "當日漲停 " + m.limitUpTotal + " 檔";
+    if (m.limitUpTwse !== null && m.limitUpTwse !== undefined && m.limitUpTpex !== null && m.limitUpTpex !== undefined)
+      s += "（上市 " + m.limitUpTwse + "／上櫃 " + m.limitUpTpex + "）";
+    parts.push(s);
+  }
+  if (m.baselinePct !== null && m.baselinePct !== undefined)
+    parts.push("基準率 " + m.baselinePct.toFixed(2) + "%");
+  return parts.length ? "｜市場狀態：" + parts.join("・") : "";
 }
 // Yahoo 股市連結後綴對照表：上市 .TW、上櫃 .TWO（逐檔對官方資料核對，2026-12-10）
 // 對照表以外的代號（未來新進股票）預設用 .TW；新進上櫃股需手動補進此表
@@ -149,7 +164,8 @@ function render(data){
   }));
   const dedupHits = dedupSet.size;
   const rate = verifiedPicks > 0 ? (hitPicks / verifiedPicks * 100) : 0;
-  const baseline = days.length ? days[0].baselineRate : 3.0;
+  const baselineDay = days.find(d => d.baselineRate !== null && d.baselineRate !== undefined);
+  const baseline = baselineDay ? baselineDay.baselineRate : 3.0;
   document.getElementById("overview").innerHTML =
     '<div class="stat"><div class="label">累計預測天數</div><div class="value">' + days.length + ' 天</div></div>' +
     '<div class="stat"><div class="label">累計命中檔次（三日窗・逐卡）</div><div class="value">' + hitPicks + ' / ' + verifiedPicks + '</div><div class="note">第 1 日 ' + hitsByDay[0] + ' 檔・第 2 日 ' + hitsByDay[1] + ' 檔・第 3 日 ' + hitsByDay[2] + ' 檔；只計已驗證結果</div></div>' +
@@ -179,8 +195,11 @@ function renderDay(day){
     : day.status === "verified" ? "已驗證"
     : ("驗證中・第 " + day.verifiedDays + "/" + day.windowDays + " 日");
   let meta = "預測日 <b>" + fmtDate(day.date) + "</b>｜鎖定時間 " + day.locked + "｜狀態：" + statusTxt;
-  if (day.marketLimitups !== null && day.marketLimitups !== undefined)
-    meta += "｜當日全市場漲停 " + day.marketLimitups + " 檔（基準率約 " + day.baselineRate.toFixed(1) + "%）";
+  if (day.marketLimitups !== null && day.marketLimitups !== undefined){
+    meta += "｜當日全市場漲停 " + day.marketLimitups + " 檔";
+    if (day.baselineRate !== null && day.baselineRate !== undefined)
+      meta += "（基準率約 " + day.baselineRate.toFixed(1) + "%）";
+  }
   meta += marketStateLine(day);
   if (day.status !== "pending")
     meta += "｜三日窗命中 <b>" + dayHits(day) + " / 10</b>";
@@ -198,12 +217,12 @@ function renderDay(day){
 
   // 收集所有結果日期（欄位）
   const dateSet = [];
-  day.picks.forEach(p => p.results.forEach(r => { if (!dateSet.includes(r.date)) dateSet.push(r.date); }));
+  day.picks.forEach(p => (p.results || []).forEach(r => { if (!dateSet.includes(r.date)) dateSet.push(r.date); }));
   dateSet.sort();
   const head = dateSet.map(d => "<th>" + d.slice(5).replace("-", "/") + "</th>").join("");
   const rows = day.picks.map(p => {
     const byDate = {};
-    p.results.forEach(r => byDate[r.date] = r);
+    (p.results || []).forEach(r => byDate[r.date] = r);
     const hd = pickHitDay(p, day);
     const cells = dateSet.map(d => {
       const r = byDate[d];
@@ -213,8 +232,9 @@ function renderDay(day){
       return "<td>" + fmtPct(r.pct) + badge + "</td>";
     }).join("");
     let cum = "—";
-    if (p.results.length){
-      const last = p.results[p.results.length - 1];
+    const rsAll = p.results || [];
+    if (rsAll.length){
+      const last = rsAll[rsAll.length - 1];
       cum = fmtPct((last.close - p.baseClose) / p.baseClose * 100);
     }
     return '<tr><td class="stock"><a href="' + yahooUrl(p.code) + '" target="_blank" rel="noopener">' + p.code + " " + p.name + ' ↗</a><span class="intro">' + p.intro + '</span>' + refLine(p) + recChip(p) + '</td>' +
@@ -224,10 +244,27 @@ function renderDay(day){
     '<div class="tablewrap"><table><thead><tr><th class="stock">股票</th><th>基準收盤</th>' + head + "<th>累計漲幅</th></tr></thead><tbody>" + rows + "</tbody></table></div></div>";
 }
 
-fetch("data.json?t=" + Date.now())
-  .then(r => { if (!r.ok) throw new Error("fetch failed"); return r.json(); })
-  .then(render)
-  .catch(() => { if (SEED) render(SEED); });
+function showLoadError(){
+  document.getElementById("updated").textContent = "載入失敗";
+  document.getElementById("overview").innerHTML = "";
+  document.getElementById("tabs").innerHTML = "";
+  document.getElementById("dayview").innerHTML =
+    '<div class="loaderror">資料載入失敗，請重新整理頁面。若持續失敗，可能是網路問題，請稍後再試。</div>';
+}
+async function load(){
+  let data;
+  try {
+    const r = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    data = await r.json();
+  } catch (e) {
+    showLoadError();
+    return;
+  }
+  try { render(data); }
+  catch (e) { showLoadError(); }
+}
+load();
 </script>
 </body>
 </html>
