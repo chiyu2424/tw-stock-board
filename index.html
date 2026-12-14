@@ -3,19 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
 <title>漲停預報追蹤看板</title>
 <style>
   :root{
+    color-scheme: light;
     --bg:#f6f7f9; --card:#ffffff; --ink:#1a1d21; --muted:#6b7280;
     --line:#e5e7eb; --accent:#2563eb; --up:#d32f2f; --down:#2e7d32; --flat:#6b7280;
     --chipbg:#f3f4f6; --hitbg:#d32f2f; --recbg:#e8f0fe;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#0f1115; --card:#171a20; --ink:#e8eaed; --muted:#9aa0a6;
-      --line:#2a2f37; --accent:#7aa7ff; --up:#ff6b60; --down:#4caf7d; --flat:#9aa0a6;
-      --chipbg:#1f242d; --hitbg:#c62828; --recbg:#16283f;
-    }
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink)}
@@ -57,9 +52,6 @@
   .chip.hit .d{color:#ffd9d9}
   .pending{color:var(--muted);font-size:13px;padding:14px 0 4px}
   .loaderror{background:#fdecea;border:1px solid #f5c6c0;color:#8b1a10;border-radius:12px;padding:16px;font-size:14px}
-  @media (prefers-color-scheme: dark){
-    .loaderror{background:#3a1d1a;border-color:#6e352e;color:#ffb4a8}
-  }
   footer{margin-top:22px;color:var(--muted);font-size:13px;text-align:center}
 </style>
 </head>
