@@ -1,8 +1,8 @@
 {
  "days": [
   {
-   "date": "2026-12-17",
-   "locked": "2026-12-16 18:48",
+   "date": "2026-12-18",
+   "locked": "2026-12-17 19:03",
    "status": "pending",
    "verifiedDays": 0,
    "windowDays": 3,
@@ -11,17 +11,175 @@
    "marketState": null,
    "picks": [
     {
-     "code": "3653",
-     "name": "健策",
-     "intro": "精密金屬加工廠，做散熱均熱片與導熱元件",
-     "baseClose": 5005.0,
+     "code": "6669",
+     "name": "緯穎",
+     "intro": "伺服器大廠，做 AI 伺服器整機櫃與散熱解決方案",
+     "baseClose": 1565.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 1565.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 3.99
+    },
+    {
+     "code": "3260",
+     "name": "威剛",
+     "intro": "記憶體品牌廠，做 DRAM 模組與 SSD",
+     "baseClose": 313.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 2,
+     "recStreak": 2,
+     "refClose": 313.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 7.75
+    },
+    {
+     "code": "6416",
+     "name": "瑞祺電通",
+     "intro": "網安設備廠，做網路安全與工業通訊設備",
+     "baseClose": 155.5,
      "hitDay": null,
      "results": [],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 5005.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 4.27
+     "refClose": 155.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 5.78
+    },
+    {
+     "code": "6221",
+     "name": "晉泰",
+     "intro": "資訊系統整合商，做企業 IT 基礎架構與雲端服務",
+     "baseClose": 50.7,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 50.7,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 3.05
+    },
+    {
+     "code": "6277",
+     "name": "宏正",
+     "intro": "KVM 切換器大廠，做多電腦切換器與影音連接設備",
+     "baseClose": 79.3,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 79.3,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 8.63
+    },
+    {
+     "code": "5203",
+     "name": "訊連",
+     "intro": "軟體公司，做多媒體播放與影音創作軟體",
+     "baseClose": 67.5,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 2,
+     "recStreak": 1,
+     "refClose": 67.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 3.37
+    },
+    {
+     "code": "6183",
+     "name": "關貿",
+     "intro": "通關網路服務商，做貿易通關與電子申報平台",
+     "baseClose": 110.5,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 2,
+     "recStreak": 1,
+     "refClose": 110.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 5.24
+    },
+    {
+     "code": "6874",
+     "name": "倍力",
+     "intro": "資訊軟體代理商，代理企業軟體與雲端服務",
+     "baseClose": 87.9,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 87.9,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 3.9
+    },
+    {
+     "code": "7823",
+     "name": "奧義賽博-KY創",
+     "intro": "AI 資安監控新創公司",
+     "baseClose": 93.1,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 2,
+     "recStreak": 1,
+     "refClose": 93.1,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 3.22
+    },
+    {
+     "code": "6423",
+     "name": "億而得",
+     "intro": "IC 設計商，主力 EEPROM 記憶體晶片",
+     "baseClose": 108.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 108.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 6.93
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "locked": "2026-12-16 18:48",
+   "status": "verifying",
+   "verifiedDays": 1,
+   "windowDays": 3,
+   "baselineRate": 6.46,
+   "marketLimitups": 127,
+   "marketState": {
+    "indexClose": 38267.23,
+    "indexChangePct": 3.8,
+    "ma20Position": "下",
+    "yearLinePosition": "下",
+    "limitUpTwse": 67,
+    "limitUpTpex": 60,
+    "limitUpTotal": 127,
+    "baselinePct": 6.46
+   },
+   "picks": [
+    {
+     "code": "3653",
+     "name": "健策",
+     "intro": "精密金屬加工廠，做散熱均熱片與導熱元件",
+     "baseClose": 5005.0,
+     "hitDay": 1,
+     "results": [
+      {
+       "date": "2026-12-17",
+       "close": 5505.0,
+       "pct": 9.99,
+       "limitup": true
+      }
+     ],
+     "recCount5": 2,
+     "recStreak": 1,
+     "refClose": 5505.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 9.99
     },
     {
      "code": "3715",
@@ -29,12 +187,19 @@
      "intro": "PCB 廠，主力汽車板與顯示器用板",
      "baseClose": 159.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-17",
+       "close": 170.0,
+       "pct": 6.58,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 159.5,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 7.77
+     "refClose": 170.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 6.58
     },
     {
      "code": "7750",
@@ -42,25 +207,39 @@
      "intro": "工具機 CNC 控制器大廠",
      "baseClose": 1415.0,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-17",
+       "close": 1515.0,
+       "pct": 7.07,
+       "limitup": false
+      }
+     ],
      "recCount5": 2,
      "recStreak": 2,
-     "refClose": 1415.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 5.99
+     "refClose": 1515.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 7.07
     },
     {
      "code": "8272",
      "name": "全景軟體",
      "intro": "資安軟體商，做身分認證與文件加密",
      "baseClose": 137.5,
-     "hitDay": null,
-     "results": [],
+     "hitDay": 1,
+     "results": [
+      {
+       "date": "2026-12-17",
+       "close": 151.0,
+       "pct": 9.82,
+       "limitup": true
+      }
+     ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 137.5,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 4.96
+     "refClose": 151.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 9.82
     },
     {
      "code": "6752",
@@ -68,12 +247,19 @@
      "intro": "資訊軟體與雲端服務商，主力 Vital 雲端產品",
      "baseClose": 130.0,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-17",
+       "close": 129.5,
+       "pct": -0.38,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 130.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 4.42
+     "refClose": 129.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": -0.38
     },
     {
      "code": "6590",
@@ -81,12 +267,19 @@
      "intro": "金融資訊系統整合商，做支付與銀行資訊系統",
      "baseClose": 178.0,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-17",
+       "close": 187.0,
+       "pct": 5.06,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 178.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 6.27
+     "refClose": 187.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 5.06
     },
     {
      "code": "3661",
@@ -94,38 +287,59 @@
      "intro": "ASIC 設計服務商，做客製化晶片設計",
      "baseClose": 4495.0,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-17",
+       "close": 4480.0,
+       "pct": -0.33,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 4495.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 9.9
+     "refClose": 4480.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": -0.33
     },
     {
      "code": "7765",
      "name": "中華資安",
      "intro": "資安服務商，做企業資安檢測、監控與防護",
      "baseClose": 461.0,
-     "hitDay": null,
-     "results": [],
+     "hitDay": 1,
+     "results": [
+      {
+       "date": "2026-12-17",
+       "close": 507.0,
+       "pct": 9.98,
+       "limitup": true
+      }
+     ],
      "recCount5": 3,
      "recStreak": 3,
-     "refClose": 461.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -0.65
+     "refClose": 507.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 9.98
     },
     {
      "code": "6285",
      "name": "啟碁",
      "intro": "網通設備廠，做衛星通訊與寬頻網路設備",
      "baseClose": 232.5,
-     "hitDay": null,
-     "results": [],
+     "hitDay": 1,
+     "results": [
+      {
+       "date": "2026-12-17",
+       "close": 255.5,
+       "pct": 9.89,
+       "limitup": true
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 232.5,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 9.93
+     "refClose": 255.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 9.89
     },
     {
      "code": "3260",
@@ -133,12 +347,19 @@
      "intro": "記憶體品牌廠，做 DRAM 模組與 SSD",
      "baseClose": 290.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-17",
+       "close": 313.0,
+       "pct": 7.75,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 290.5,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 9.83
+     "refClose": 313.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 7.75
     }
    ]
   },
@@ -146,7 +367,7 @@
    "date": "2026-12-16",
    "locked": "2026-12-15 18:44",
    "status": "verifying",
-   "verifiedDays": 1,
+   "verifiedDays": 2,
    "windowDays": 3,
    "baselineRate": 2.79,
    "marketLimitups": 55,
@@ -173,13 +394,19 @@
        "close": 204.5,
        "pct": -6.62,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 208.5,
+       "pct": 1.96,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 204.5,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -6.62
+     "refClose": 208.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 1.96
     },
     {
      "code": "6231",
@@ -193,13 +420,19 @@
        "close": 217.5,
        "pct": 9.85,
        "limitup": true
+      },
+      {
+       "date": "2026-12-17",
+       "close": 239.0,
+       "pct": 9.89,
+       "limitup": true
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 217.5,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 9.85
+     "refClose": 239.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 9.89
     },
     {
      "code": "5203",
@@ -213,13 +446,19 @@
        "close": 65.3,
        "pct": -1.66,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 67.5,
+       "pct": 3.37,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 65.3,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -1.66
+     "refClose": 67.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 3.37
     },
     {
      "code": "7823",
@@ -233,33 +472,45 @@
        "close": 90.2,
        "pct": -6.14,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 93.1,
+       "pct": 3.22,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 90.2,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -6.14
+     "refClose": 93.1,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 3.22
     },
     {
      "code": "7765",
      "name": "中華資安",
      "intro": "資安服務商，做企業資安檢測、監控與防護",
      "baseClose": 464.0,
-     "hitDay": null,
+     "hitDay": 2,
      "results": [
       {
        "date": "2026-12-16",
        "close": 461.0,
        "pct": -0.65,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 507.0,
+       "pct": 9.98,
+       "limitup": true
       }
      ],
      "recCount5": 3,
      "recStreak": 2,
-     "refClose": 461.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -0.65
+     "refClose": 507.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 9.98
     },
     {
      "code": "7717",
@@ -273,13 +524,19 @@
        "close": 803.0,
        "pct": 10.0,
        "limitup": true
+      },
+      {
+       "date": "2026-12-17",
+       "close": 780.0,
+       "pct": -2.86,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 803.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 10.0
+     "refClose": 780.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": -2.86
     },
     {
      "code": "2471",
@@ -293,13 +550,19 @@
        "close": 101.0,
        "pct": 9.9,
        "limitup": true
+      },
+      {
+       "date": "2026-12-17",
+       "close": 99.2,
+       "pct": -1.78,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 101.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 9.9
+     "refClose": 99.2,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": -1.78
     },
     {
      "code": "6416",
@@ -313,13 +576,19 @@
        "close": 147.0,
        "pct": 0.68,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 155.5,
+       "pct": 5.78,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 147.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 0.68
+     "refClose": 155.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 5.78
     },
     {
      "code": "7750",
@@ -333,33 +602,45 @@
        "close": 1415.0,
        "pct": 5.99,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 1515.0,
+       "pct": 7.07,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 1415.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 5.99
+     "refClose": 1515.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 7.07
     },
     {
      "code": "1795",
      "name": "美時",
      "intro": "學名藥廠，主力血癌藥等特殊學名藥外銷美國",
      "baseClose": 140.0,
-     "hitDay": null,
+     "hitDay": 2,
      "results": [
       {
        "date": "2026-12-16",
        "close": 153.0,
        "pct": 9.29,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 168.0,
+       "pct": 9.8,
+       "limitup": true
       }
      ],
      "recCount5": 4,
      "recStreak": 4,
-     "refClose": 153.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 9.29
+     "refClose": 168.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 9.8
     }
    ]
   },
@@ -377,9 +658,9 @@
      "name": "智邦",
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 1700.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 7.26,
+     "refClose": 1830.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 7.65,
      "results": [
       {
        "date": "2026-12-15",
@@ -392,20 +673,26 @@
        "close": 1700.0,
        "pct": 7.26,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 1830.0,
+       "pct": 7.65,
+       "limitup": false
       }
      ]
     },
     {
      "baseClose": 139.0,
      "code": "1795",
-     "hitDay": null,
+     "hitDay": 3,
      "intro": "學名藥廠，主力血癌藥等特殊學名藥外銷美國",
      "name": "美時",
      "recCount5": 3,
      "recStreak": 3,
-     "refClose": 153.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 9.29,
+     "refClose": 168.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 9.8,
      "results": [
       {
        "date": "2026-12-15",
@@ -418,6 +705,12 @@
        "close": 153.0,
        "pct": 9.29,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 168.0,
+       "pct": 9.8,
+       "limitup": true
       }
      ]
     },
@@ -429,9 +722,9 @@
      "name": "訊達電腦",
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 36.25,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -7.05,
+     "refClose": 37.55,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 3.59,
      "results": [
       {
        "date": "2026-12-15",
@@ -444,6 +737,12 @@
        "close": 36.25,
        "pct": -7.05,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 37.55,
+       "pct": 3.59,
+       "limitup": false
       }
      ]
     },
@@ -455,9 +754,9 @@
      "name": "普萊德",
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 166.5,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -0.89,
+     "refClose": 176.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 5.71,
      "results": [
       {
        "date": "2026-12-15",
@@ -470,6 +769,12 @@
        "close": 166.5,
        "pct": -0.89,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 176.0,
+       "pct": 5.71,
+       "limitup": false
       }
      ]
     },
@@ -481,9 +786,9 @@
      "name": "關貿",
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 105.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -4.11,
+     "refClose": 110.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 5.24,
      "results": [
       {
        "date": "2026-12-15",
@@ -496,6 +801,12 @@
        "close": 105.0,
        "pct": -4.11,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 110.5,
+       "pct": 5.24,
+       "limitup": false
       }
      ]
     },
@@ -507,9 +818,9 @@
      "name": "偉康科技",
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 43.75,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -3.42,
+     "refClose": 47.4,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 8.34,
      "results": [
       {
        "date": "2026-12-15",
@@ -522,6 +833,12 @@
        "close": 43.75,
        "pct": -3.42,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 47.4,
+       "pct": 8.34,
+       "limitup": false
       }
      ]
     },
@@ -533,9 +850,9 @@
      "name": "微程式",
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 54.2,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -0.18,
+     "refClose": 55.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 2.4,
      "results": [
       {
        "date": "2026-12-15",
@@ -548,20 +865,26 @@
        "close": 54.2,
        "pct": -0.18,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 55.5,
+       "pct": 2.4,
+       "limitup": false
       }
      ]
     },
     {
      "baseClose": 5025.0,
      "code": "3653",
-     "hitDay": null,
+     "hitDay": 3,
      "intro": "半導體材料廠，做導線架與均熱片",
      "name": "健策",
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 5005.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": 4.27,
+     "refClose": 5505.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 9.99,
      "results": [
       {
        "date": "2026-12-15",
@@ -574,20 +897,26 @@
        "close": 5005.0,
        "pct": 4.27,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 5505.0,
+       "pct": 9.99,
+       "limitup": true
       }
      ]
     },
     {
      "baseClose": 457.5,
      "code": "7765",
-     "hitDay": null,
+     "hitDay": 3,
      "intro": "資安服務商，做企業資安檢測、監控與防護",
      "name": "中華資安",
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 461.0,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -0.65,
+     "refClose": 507.0,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 9.98,
      "results": [
       {
        "date": "2026-12-15",
@@ -600,6 +929,12 @@
        "close": 461.0,
        "pct": -0.65,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 507.0,
+       "pct": 9.98,
+       "limitup": true
       }
      ]
     },
@@ -611,9 +946,9 @@
      "name": "所羅門",
      "recCount5": 2,
      "recStreak": 2,
-     "refClose": 98.6,
-     "refCloseDate": "2026-12-16",
-     "refPrevPct": -0.1,
+     "refClose": 105.5,
+     "refCloseDate": "2026-12-17",
+     "refPrevPct": 7.0,
      "results": [
       {
        "date": "2026-12-15",
@@ -626,12 +961,18 @@
        "close": 98.6,
        "pct": -0.1,
        "limitup": false
+      },
+      {
+       "date": "2026-12-17",
+       "close": 105.5,
+       "pct": 7.0,
+       "limitup": false
       }
      ]
     }
    ],
-   "status": "verifying",
-   "verifiedDays": 2,
+   "status": "verified",
+   "verifiedDays": 3,
    "windowDays": 3,
    "marketState": {
     "indexClose": 36102.06,
@@ -1662,5 +2003,5 @@
    }
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
