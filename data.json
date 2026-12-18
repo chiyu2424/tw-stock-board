@@ -1,8 +1,8 @@
 {
  "days": [
   {
-   "date": "2026-12-18",
-   "locked": "2026-12-17 19:03",
+   "date": "2026-12-21",
+   "locked": "2026-12-18 18:45",
    "status": "pending",
    "verifiedDays": 0,
    "windowDays": 3,
@@ -11,17 +11,175 @@
    "marketState": null,
    "picks": [
     {
+     "code": "8996",
+     "name": "高力",
+     "intro": "熱交換器大廠，做板式熱交換器與熱能回收設備",
+     "baseClose": 1360.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 1360.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 9.24
+    },
+    {
+     "code": "2049",
+     "name": "上銀",
+     "intro": "傳動元件大廠，做滾珠螺桿、線性滑軌與工業機器人",
+     "baseClose": 348.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 348.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 8.58
+    },
+    {
+     "code": "1519",
+     "name": "華城",
+     "intro": "重電大廠，做變壓器與配電設備",
+     "baseClose": 617.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 617.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 5.65
+    },
+    {
+     "code": "6919",
+     "name": "康霈*",
+     "intro": "生技新藥公司，開發減重與代謝疾病新藥",
+     "baseClose": 85.4,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 85.4,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 4.15
+    },
+    {
+     "code": "6533",
+     "name": "晶心科",
+     "intro": "CPU IP 授權商，主力 RISC-V 處理器矽智財",
+     "baseClose": 244.5,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 244.5,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 4.26
+    },
+    {
+     "code": "6231",
+     "name": "系微",
+     "intro": "韌體大廠，做 BIOS／UEFI 系統韌體",
+     "baseClose": 250.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 2,
+     "recStreak": 1,
+     "refClose": 250.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 4.6
+    },
+    {
+     "code": "3022",
+     "name": "威強電",
+     "intro": "工業電腦廠，做工業電腦與嵌入式系統",
+     "baseClose": 92.6,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 92.6,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 6.07
+    },
+    {
+     "code": "3594",
+     "name": "磐儀",
+     "intro": "工業電腦廠，做工業電腦與醫療、交通應用系統",
+     "baseClose": 50.8,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 50.8,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 3.04
+    },
+    {
+     "code": "4510",
+     "name": "高鋒",
+     "intro": "工具機廠，做龍門加工機與綜合加工機",
+     "baseClose": 42.35,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 42.35,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 9.43
+    },
+    {
+     "code": "8043",
+     "name": "蜜望實",
+     "intro": "被動元件通路商，代理 MLCC 等電子零組件",
+     "baseClose": 78.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 78.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 5.12
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "locked": "2026-12-17 19:03",
+   "status": "verifying",
+   "verifiedDays": 1,
+   "windowDays": 3,
+   "baselineRate": 2.74,
+   "marketLimitups": 54,
+   "marketState": {
+    "indexClose": 38437.38,
+    "indexChangePct": 0.44,
+    "ma20Position": "下",
+    "yearLinePosition": "下",
+    "limitUpTwse": 28,
+    "limitUpTpex": 26,
+    "limitUpTotal": 54,
+    "baselinePct": 2.74
+   },
+   "picks": [
+    {
      "code": "6669",
      "name": "緯穎",
      "intro": "伺服器大廠，做 AI 伺服器整機櫃與散熱解決方案",
      "baseClose": 1565.0,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-18",
+       "close": 1600.0,
+       "pct": 2.24,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 1565.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 3.99
+     "refClose": 1600.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 2.24
     },
     {
      "code": "3260",
@@ -29,12 +187,19 @@
      "intro": "記憶體品牌廠，做 DRAM 模組與 SSD",
      "baseClose": 313.0,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-18",
+       "close": 318.0,
+       "pct": 1.6,
+       "limitup": false
+      }
+     ],
      "recCount5": 2,
      "recStreak": 2,
-     "refClose": 313.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 7.75
+     "refClose": 318.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 1.6
     },
     {
      "code": "6416",
@@ -42,12 +207,19 @@
      "intro": "網安設備廠，做網路安全與工業通訊設備",
      "baseClose": 155.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-18",
+       "close": 159.5,
+       "pct": 2.57,
+       "limitup": false
+      }
+     ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 155.5,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 5.78
+     "refClose": 159.5,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 2.57
     },
     {
      "code": "6221",
@@ -55,12 +227,19 @@
      "intro": "資訊系統整合商，做企業 IT 基礎架構與雲端服務",
      "baseClose": 50.7,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-18",
+       "close": 46.5,
+       "pct": -8.28,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 50.7,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 3.05
+     "refClose": 46.5,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -8.28
     },
     {
      "code": "6277",
@@ -68,12 +247,19 @@
      "intro": "KVM 切換器大廠，做多電腦切換器與影音連接設備",
      "baseClose": 79.3,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-18",
+       "close": 80.8,
+       "pct": 1.89,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 79.3,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 8.63
+     "refClose": 80.8,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 1.89
     },
     {
      "code": "5203",
@@ -81,12 +267,19 @@
      "intro": "軟體公司，做多媒體播放與影音創作軟體",
      "baseClose": 67.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-18",
+       "close": 66.5,
+       "pct": -1.48,
+       "limitup": false
+      }
+     ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 67.5,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 3.37
+     "refClose": 66.5,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -1.48
     },
     {
      "code": "6183",
@@ -94,12 +287,19 @@
      "intro": "通關網路服務商，做貿易通關與電子申報平台",
      "baseClose": 110.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-18",
+       "close": 105.0,
+       "pct": -4.98,
+       "limitup": false
+      }
+     ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 110.5,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 5.24
+     "refClose": 105.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -4.98
     },
     {
      "code": "6874",
@@ -107,12 +307,19 @@
      "intro": "資訊軟體代理商，代理企業軟體與雲端服務",
      "baseClose": 87.9,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-18",
+       "close": 85.5,
+       "pct": -2.73,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 87.9,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 3.9
+     "refClose": 85.5,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -2.73
     },
     {
      "code": "7823",
@@ -120,12 +327,19 @@
      "intro": "AI 資安監控新創公司",
      "baseClose": 93.1,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-18",
+       "close": 100.0,
+       "pct": 7.41,
+       "limitup": false
+      }
+     ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 93.1,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 3.22
+     "refClose": 100.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 7.41
     },
     {
      "code": "6423",
@@ -133,12 +347,19 @@
      "intro": "IC 設計商，主力 EEPROM 記憶體晶片",
      "baseClose": 108.0,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-18",
+       "close": 106.5,
+       "pct": -1.39,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 108.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 6.93
+     "refClose": 106.5,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -1.39
     }
    ]
   },
@@ -146,7 +367,7 @@
    "date": "2026-12-17",
    "locked": "2026-12-16 18:48",
    "status": "verifying",
-   "verifiedDays": 1,
+   "verifiedDays": 2,
    "windowDays": 3,
    "baselineRate": 6.46,
    "marketLimitups": 127,
@@ -173,13 +394,19 @@
        "close": 5505.0,
        "pct": 9.99,
        "limitup": true
+      },
+      {
+       "date": "2026-12-18",
+       "close": 5425.0,
+       "pct": -1.45,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 5505.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 9.99
+     "refClose": 5425.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -1.45
     },
     {
      "code": "3715",
@@ -193,13 +420,19 @@
        "close": 170.0,
        "pct": 6.58,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 160.5,
+       "pct": -5.59,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 170.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 6.58
+     "refClose": 160.5,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -5.59
     },
     {
      "code": "7750",
@@ -213,13 +446,19 @@
        "close": 1515.0,
        "pct": 7.07,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 1630.0,
+       "pct": 7.59,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 2,
-     "refClose": 1515.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 7.07
+     "refClose": 1630.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 7.59
     },
     {
      "code": "8272",
@@ -233,13 +472,19 @@
        "close": 151.0,
        "pct": 9.82,
        "limitup": true
+      },
+      {
+       "date": "2026-12-18",
+       "close": 166.0,
+       "pct": 9.93,
+       "limitup": true
       }
      ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 151.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 9.82
+     "refClose": 166.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 9.93
     },
     {
      "code": "6752",
@@ -253,13 +498,19 @@
        "close": 129.5,
        "pct": -0.38,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 122.0,
+       "pct": -5.79,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 129.5,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": -0.38
+     "refClose": 122.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -5.79
     },
     {
      "code": "6590",
@@ -273,13 +524,19 @@
        "close": 187.0,
        "pct": 5.06,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 204.0,
+       "pct": 9.09,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 187.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 5.06
+     "refClose": 204.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 9.09
     },
     {
      "code": "3661",
@@ -293,13 +550,19 @@
        "close": 4480.0,
        "pct": -0.33,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 4585.0,
+       "pct": 2.34,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 4480.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": -0.33
+     "refClose": 4585.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 2.34
     },
     {
      "code": "7765",
@@ -313,13 +576,19 @@
        "close": 507.0,
        "pct": 9.98,
        "limitup": true
+      },
+      {
+       "date": "2026-12-18",
+       "close": 516.0,
+       "pct": 1.78,
+       "limitup": false
       }
      ],
      "recCount5": 3,
      "recStreak": 3,
-     "refClose": 507.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 9.98
+     "refClose": 516.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 1.78
     },
     {
      "code": "6285",
@@ -333,13 +602,19 @@
        "close": 255.5,
        "pct": 9.89,
        "limitup": true
+      },
+      {
+       "date": "2026-12-18",
+       "close": 252.0,
+       "pct": -1.37,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 255.5,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 9.89
+     "refClose": 252.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -1.37
     },
     {
      "code": "3260",
@@ -353,21 +628,27 @@
        "close": 313.0,
        "pct": 7.75,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 318.0,
+       "pct": 1.6,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 313.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 7.75
+     "refClose": 318.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 1.6
     }
    ]
   },
   {
    "date": "2026-12-16",
    "locked": "2026-12-15 18:44",
-   "status": "verifying",
-   "verifiedDays": 2,
+   "status": "verified",
+   "verifiedDays": 3,
    "windowDays": 3,
    "baselineRate": 2.79,
    "marketLimitups": 55,
@@ -400,13 +681,19 @@
        "close": 208.5,
        "pct": 1.96,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 214.0,
+       "pct": 2.64,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 208.5,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 1.96
+     "refClose": 214.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 2.64
     },
     {
      "code": "6231",
@@ -426,13 +713,19 @@
        "close": 239.0,
        "pct": 9.89,
        "limitup": true
+      },
+      {
+       "date": "2026-12-18",
+       "close": 250.0,
+       "pct": 4.6,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 239.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 9.89
+     "refClose": 250.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 4.6
     },
     {
      "code": "5203",
@@ -452,13 +745,19 @@
        "close": 67.5,
        "pct": 3.37,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 66.5,
+       "pct": -1.48,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 67.5,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 3.37
+     "refClose": 66.5,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -1.48
     },
     {
      "code": "7823",
@@ -478,13 +777,19 @@
        "close": 93.1,
        "pct": 3.22,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 100.0,
+       "pct": 7.41,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 93.1,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 3.22
+     "refClose": 100.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 7.41
     },
     {
      "code": "7765",
@@ -504,13 +809,19 @@
        "close": 507.0,
        "pct": 9.98,
        "limitup": true
+      },
+      {
+       "date": "2026-12-18",
+       "close": 516.0,
+       "pct": 1.78,
+       "limitup": false
       }
      ],
      "recCount5": 3,
      "recStreak": 2,
-     "refClose": 507.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 9.98
+     "refClose": 516.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 1.78
     },
     {
      "code": "7717",
@@ -530,13 +841,19 @@
        "close": 780.0,
        "pct": -2.86,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 765.0,
+       "pct": -1.92,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 780.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": -2.86
+     "refClose": 765.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -1.92
     },
     {
      "code": "2471",
@@ -556,13 +873,19 @@
        "close": 99.2,
        "pct": -1.78,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 95.2,
+       "pct": -4.03,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 99.2,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": -1.78
+     "refClose": 95.2,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": -4.03
     },
     {
      "code": "6416",
@@ -582,13 +905,19 @@
        "close": 155.5,
        "pct": 5.78,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 159.5,
+       "pct": 2.57,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 155.5,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 5.78
+     "refClose": 159.5,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 2.57
     },
     {
      "code": "7750",
@@ -608,13 +937,19 @@
        "close": 1515.0,
        "pct": 7.07,
        "limitup": false
+      },
+      {
+       "date": "2026-12-18",
+       "close": 1630.0,
+       "pct": 7.59,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 1515.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 7.07
+     "refClose": 1630.0,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 7.59
     },
     {
      "code": "1795",
@@ -634,13 +969,19 @@
        "close": 168.0,
        "pct": 9.8,
        "limitup": true
+      },
+      {
+       "date": "2026-12-18",
+       "close": 176.5,
+       "pct": 5.06,
+       "limitup": false
       }
      ],
      "recCount5": 4,
      "recStreak": 4,
-     "refClose": 168.0,
-     "refCloseDate": "2026-12-17",
-     "refPrevPct": 9.8
+     "refClose": 176.5,
+     "refCloseDate": "2026-12-18",
+     "refPrevPct": 5.06
     }
    ]
   },
@@ -2003,5 +2344,5 @@
    }
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
