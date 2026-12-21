@@ -2688,7 +2688,7 @@
  "updated": "2026-12-21",
  "reversalWatch": {
   "generatedForDate": "2026-12-21",
-  "note": "研究記錄・未驗證",
+  "note": "研究記錄・未驗證｜基準回落率待判定參數（X/N）定版後並列",
   "open": [
    {
     "eventId": "2049-2026-12-21",
@@ -2701,6 +2701,10 @@
     "peakGainPct": 0.0,
     "peakDate": "2026-12-21",
     "peakDayIndex": 0,
+    "waveStartDate": "2026-11-25",
+    "waveStartClose": 263.5,
+    "gainWaveToD0Pct": 45.16,
+    "gainWaveToPeakPct": 45.16,
     "latestDate": "2026-12-21",
     "latestClose": 382.5,
     "dayIndex": 0,
@@ -2715,6 +2719,7 @@
       "pct": 9.91,
       "close": 382.5,
       "volRatio": 1.0,
+      "gainWavePct": 45.16,
       "flags": []
      }
     ]
@@ -2730,6 +2735,10 @@
     "peakGainPct": 0.0,
     "peakDate": "2026-12-21",
     "peakDayIndex": 0,
+    "waveStartDate": "2026-11-23",
+    "waveStartClose": 84.8,
+    "gainWaveToD0Pct": 36.2,
+    "gainWaveToPeakPct": 36.2,
     "latestDate": "2026-12-21",
     "latestClose": 115.5,
     "dayIndex": 0,
@@ -2744,6 +2753,7 @@
       "pct": 10.0,
       "close": 115.5,
       "volRatio": 1.0,
+      "gainWavePct": 36.2,
       "flags": []
      }
     ]
@@ -2759,6 +2769,10 @@
     "peakGainPct": 0.0,
     "peakDate": "2026-12-21",
     "peakDayIndex": 0,
+    "waveStartDate": "2026-11-27",
+    "waveStartClose": 61.5,
+    "gainWaveToD0Pct": 78.86,
+    "gainWaveToPeakPct": 78.86,
     "latestDate": "2026-12-21",
     "latestClose": 110.0,
     "dayIndex": 0,
@@ -2773,6 +2787,7 @@
       "pct": 10.0,
       "close": 110.0,
       "volRatio": 1.0,
+      "gainWavePct": 78.86,
       "flags": []
      }
     ]
@@ -2788,6 +2803,10 @@
     "peakGainPct": 0.0,
     "peakDate": "2026-12-21",
     "peakDayIndex": 0,
+    "waveStartDate": "2026-11-23",
+    "waveStartClose": 79.9,
+    "gainWaveToD0Pct": 180.35,
+    "gainWaveToPeakPct": 180.35,
     "latestDate": "2026-12-21",
     "latestClose": 224.0,
     "dayIndex": 0,
@@ -2802,6 +2821,7 @@
       "pct": 9.8,
       "close": 224.0,
       "volRatio": 1.0,
+      "gainWavePct": 180.35,
       "flags": []
      }
     ]
@@ -2817,6 +2837,10 @@
     "peakGainPct": 0.0,
     "peakDate": "2026-12-21",
     "peakDayIndex": 0,
+    "waveStartDate": "2026-11-23",
+    "waveStartClose": 78.6,
+    "gainWaveToD0Pct": 70.48,
+    "gainWaveToPeakPct": 70.48,
     "latestDate": "2026-12-21",
     "latestClose": 134.0,
     "dayIndex": 0,
@@ -2831,6 +2855,7 @@
       "pct": 9.84,
       "close": 134.0,
       "volRatio": 1.0,
+      "gainWavePct": 70.48,
       "flags": []
      }
     ]
@@ -2846,6 +2871,10 @@
     "peakGainPct": 0.0,
     "peakDate": "2026-12-17",
     "peakDayIndex": 0,
+    "waveStartDate": "2026-11-23",
+    "waveStartClose": 3685.0,
+    "gainWaveToD0Pct": 49.39,
+    "gainWaveToPeakPct": 49.39,
     "latestDate": "2026-12-21",
     "latestClose": 5220.0,
     "dayIndex": 2,
@@ -2865,6 +2894,7 @@
       "pct": 9.99,
       "close": 5505.0,
       "volRatio": 1.0,
+      "gainWavePct": 49.39,
       "flags": []
      },
      {
@@ -2873,6 +2903,7 @@
       "pct": -1.45,
       "close": 5425.0,
       "volRatio": 1.068,
+      "gainWavePct": 47.22,
       "flags": [
        "收黑",
        "開高走低",
@@ -2885,6 +2916,7 @@
       "pct": -3.78,
       "close": 5220.0,
       "volRatio": 0.761,
+      "gainWavePct": 41.66,
       "flags": [
        "收黑",
        "開高走低",
@@ -2905,6 +2937,10 @@
     "peakGainPct": 8.41,
     "peakDate": "2026-12-21",
     "peakDayIndex": 2,
+    "waveStartDate": "2026-11-20",
+    "waveStartClose": 172.0,
+    "gainWaveToD0Pct": 48.55,
+    "gainWaveToPeakPct": 61.05,
     "latestDate": "2026-12-21",
     "latestClose": 277.0,
     "dayIndex": 2,
@@ -2919,6 +2955,7 @@
       "pct": 9.89,
       "close": 255.5,
       "volRatio": 1.0,
+      "gainWavePct": 48.55,
       "flags": []
      },
      {
@@ -2927,6 +2964,7 @@
       "pct": -1.37,
       "close": 252.0,
       "volRatio": 2.428,
+      "gainWavePct": 46.51,
       "flags": [
        "收黑",
        "開高走低",
@@ -2939,6 +2977,7 @@
       "pct": 9.92,
       "close": 277.0,
       "volRatio": 1.915,
+      "gainWavePct": 61.05,
       "flags": []
      }
     ]
@@ -2954,6 +2993,10 @@
     "peakGainPct": 11.83,
     "peakDate": "2026-12-21",
     "peakDayIndex": 2,
+    "waveStartDate": "2026-11-19",
+    "waveStartClose": 268.0,
+    "gainWaveToD0Pct": 89.18,
+    "gainWaveToPeakPct": 111.57,
     "latestDate": "2026-12-21",
     "latestClose": 567.0,
     "dayIndex": 2,
@@ -2968,6 +3011,7 @@
       "pct": 9.98,
       "close": 507.0,
       "volRatio": 1.0,
+      "gainWavePct": 89.18,
       "flags": []
      },
      {
@@ -2976,6 +3020,7 @@
       "pct": 1.78,
       "close": 516.0,
       "volRatio": 0.894,
+      "gainWavePct": 92.54,
       "flags": [
        "收黑",
        "開高走低",
@@ -2989,6 +3034,7 @@
       "pct": 9.88,
       "close": 567.0,
       "volRatio": 0.369,
+      "gainWavePct": 111.57,
       "flags": []
      }
     ]
@@ -3004,6 +3050,10 @@
     "peakGainPct": 20.86,
     "peakDate": "2026-12-21",
     "peakDayIndex": 2,
+    "waveStartDate": "2026-11-23",
+    "waveStartClose": 76.8,
+    "gainWaveToD0Pct": 96.61,
+    "gainWaveToPeakPct": 137.63,
     "latestDate": "2026-12-21",
     "latestClose": 182.5,
     "dayIndex": 2,
@@ -3020,6 +3070,7 @@
       "pct": 9.82,
       "close": 151.0,
       "volRatio": 1.0,
+      "gainWavePct": 96.61,
       "flags": []
      },
      {
@@ -3028,6 +3079,7 @@
       "pct": 9.93,
       "close": 166.0,
       "volRatio": 0.595,
+      "gainWavePct": 116.15,
       "flags": [
        "族群退燒"
       ]
@@ -3038,6 +3090,7 @@
       "pct": 9.94,
       "close": 182.5,
       "volRatio": 0.171,
+      "gainWavePct": 137.63,
       "flags": [
        "法人轉賣"
       ]
@@ -3055,6 +3108,10 @@
     "peakGainPct": 5.06,
     "peakDate": "2026-12-18",
     "peakDayIndex": 1,
+    "waveStartDate": "2026-11-25",
+    "waveStartClose": 99.0,
+    "gainWaveToD0Pct": 69.7,
+    "gainWaveToPeakPct": 78.28,
     "latestDate": "2026-12-21",
     "latestClose": 172.0,
     "dayIndex": 2,
@@ -3073,6 +3130,7 @@
       "pct": 9.8,
       "close": 168.0,
       "volRatio": 1.0,
+      "gainWavePct": 69.7,
       "flags": []
      },
      {
@@ -3081,6 +3139,7 @@
       "pct": 5.06,
       "close": 176.5,
       "volRatio": 0.247,
+      "gainWavePct": 78.28,
       "flags": [
        "族群退燒"
       ]
@@ -3091,6 +3150,7 @@
       "pct": -2.55,
       "close": 172.0,
       "volRatio": 0.224,
+      "gainWavePct": 73.74,
       "flags": [
        "收黑",
        "開高走低",
@@ -3110,6 +3170,10 @@
     "peakGainPct": 11.83,
     "peakDate": "2026-12-21",
     "peakDayIndex": 2,
+    "waveStartDate": "2026-11-19",
+    "waveStartClose": 268.0,
+    "gainWaveToD0Pct": 89.18,
+    "gainWaveToPeakPct": 111.57,
     "latestDate": "2026-12-21",
     "latestClose": 567.0,
     "dayIndex": 2,
@@ -3124,6 +3188,7 @@
       "pct": 9.98,
       "close": 507.0,
       "volRatio": 1.0,
+      "gainWavePct": 89.18,
       "flags": []
      },
      {
@@ -3132,6 +3197,7 @@
       "pct": 1.78,
       "close": 516.0,
       "volRatio": 0.894,
+      "gainWavePct": 92.54,
       "flags": [
        "收黑",
        "開高走低",
@@ -3145,6 +3211,7 @@
       "pct": 9.88,
       "close": 567.0,
       "volRatio": 0.369,
+      "gainWavePct": 111.57,
       "flags": []
      }
     ]
@@ -3160,6 +3227,10 @@
     "peakGainPct": 5.06,
     "peakDate": "2026-12-18",
     "peakDayIndex": 1,
+    "waveStartDate": "2026-11-25",
+    "waveStartClose": 99.0,
+    "gainWaveToD0Pct": 69.7,
+    "gainWaveToPeakPct": 78.28,
     "latestDate": "2026-12-21",
     "latestClose": 172.0,
     "dayIndex": 2,
@@ -3178,6 +3249,7 @@
       "pct": 9.8,
       "close": 168.0,
       "volRatio": 1.0,
+      "gainWavePct": 69.7,
       "flags": []
      },
      {
@@ -3186,6 +3258,7 @@
       "pct": 5.06,
       "close": 176.5,
       "volRatio": 0.247,
+      "gainWavePct": 78.28,
       "flags": [
        "族群退燒"
       ]
@@ -3196,6 +3269,7 @@
       "pct": -2.55,
       "close": 172.0,
       "volRatio": 0.224,
+      "gainWavePct": 73.74,
       "flags": [
        "收黑",
        "開高走低",
@@ -3215,6 +3289,10 @@
     "peakGainPct": 0.0,
     "peakDate": "2026-12-17",
     "peakDayIndex": 0,
+    "waveStartDate": "2026-11-23",
+    "waveStartClose": 3685.0,
+    "gainWaveToD0Pct": 49.39,
+    "gainWaveToPeakPct": 49.39,
     "latestDate": "2026-12-21",
     "latestClose": 5220.0,
     "dayIndex": 2,
@@ -3234,6 +3312,7 @@
       "pct": 9.99,
       "close": 5505.0,
       "volRatio": 1.0,
+      "gainWavePct": 49.39,
       "flags": []
      },
      {
@@ -3242,6 +3321,7 @@
       "pct": -1.45,
       "close": 5425.0,
       "volRatio": 1.068,
+      "gainWavePct": 47.22,
       "flags": [
        "收黑",
        "開高走低",
@@ -3254,6 +3334,7 @@
       "pct": -3.78,
       "close": 5220.0,
       "volRatio": 0.761,
+      "gainWavePct": 41.66,
       "flags": [
        "收黑",
        "開高走低",
@@ -3274,6 +3355,10 @@
     "peakGainPct": 11.83,
     "peakDate": "2026-12-21",
     "peakDayIndex": 2,
+    "waveStartDate": "2026-11-19",
+    "waveStartClose": 268.0,
+    "gainWaveToD0Pct": 89.18,
+    "gainWaveToPeakPct": 111.57,
     "latestDate": "2026-12-21",
     "latestClose": 567.0,
     "dayIndex": 2,
@@ -3288,6 +3373,7 @@
       "pct": 9.98,
       "close": 507.0,
       "volRatio": 1.0,
+      "gainWavePct": 89.18,
       "flags": []
      },
      {
@@ -3296,6 +3382,7 @@
       "pct": 1.78,
       "close": 516.0,
       "volRatio": 0.894,
+      "gainWavePct": 92.54,
       "flags": [
        "收黑",
        "開高走低",
@@ -3309,6 +3396,7 @@
       "pct": 9.88,
       "close": 567.0,
       "volRatio": 0.369,
+      "gainWavePct": 111.57,
       "flags": []
      }
     ]
@@ -3324,6 +3412,10 @@
     "peakGainPct": 0.0,
     "peakDate": "2026-12-16",
     "peakDayIndex": 0,
+    "waveStartDate": "2026-11-19",
+    "waveStartClose": 57.1,
+    "gainWaveToD0Pct": 76.88,
+    "gainWaveToPeakPct": 76.88,
     "latestDate": "2026-12-21",
     "latestClose": 98.3,
     "dayIndex": 3,
@@ -3344,6 +3436,7 @@
       "pct": 9.9,
       "close": 101.0,
       "volRatio": 1.0,
+      "gainWavePct": 76.88,
       "flags": []
      },
      {
@@ -3352,6 +3445,7 @@
       "pct": -1.78,
       "close": 99.2,
       "volRatio": 1.224,
+      "gainWavePct": 73.73,
       "flags": [
        "收黑",
        "長上影",
@@ -3364,6 +3458,7 @@
       "pct": -4.03,
       "close": 95.2,
       "volRatio": 0.635,
+      "gainWavePct": 66.73,
       "flags": [
        "收黑",
        "開高走低"
@@ -3375,6 +3470,7 @@
       "pct": 3.26,
       "close": 98.3,
       "volRatio": 0.55,
+      "gainWavePct": 72.15,
       "flags": [
        "收黑",
        "長上影",
@@ -3396,6 +3492,10 @@
     "peakGainPct": 19.77,
     "peakDate": "2026-12-21",
     "peakDayIndex": 3,
+    "waveStartDate": "2026-11-20",
+    "waveStartClose": 143.5,
+    "gainWaveToD0Pct": 51.57,
+    "gainWaveToPeakPct": 81.53,
     "latestDate": "2026-12-21",
     "latestClose": 260.5,
     "dayIndex": 3,
@@ -3412,6 +3512,7 @@
       "pct": 9.85,
       "close": 217.5,
       "volRatio": 1.0,
+      "gainWavePct": 51.57,
       "flags": []
      },
      {
@@ -3420,6 +3521,7 @@
       "pct": 9.89,
       "close": 239.0,
       "volRatio": 0.46,
+      "gainWavePct": 66.55,
       "flags": []
      },
      {
@@ -3428,6 +3530,7 @@
       "pct": 4.6,
       "close": 250.0,
       "volRatio": 1.675,
+      "gainWavePct": 74.22,
       "flags": [
        "收黑",
        "長上影",
@@ -3441,6 +3544,7 @@
       "pct": 4.2,
       "close": 260.5,
       "volRatio": 1.154,
+      "gainWavePct": 81.53,
       "flags": [
        "長上影"
       ]
@@ -3458,6 +3562,10 @@
     "peakGainPct": 0.0,
     "peakDate": "2026-12-16",
     "peakDayIndex": 0,
+    "waveStartDate": "2026-11-25",
+    "waveStartClose": 460.0,
+    "gainWaveToD0Pct": 74.57,
+    "gainWaveToPeakPct": 74.57,
     "latestDate": "2026-12-21",
     "latestClose": 743.0,
     "dayIndex": 3,
@@ -3475,6 +3583,7 @@
       "pct": 10.0,
       "close": 803.0,
       "volRatio": 1.0,
+      "gainWavePct": 74.57,
       "flags": []
      },
      {
@@ -3483,6 +3592,7 @@
       "pct": -2.86,
       "close": 780.0,
       "volRatio": 1.362,
+      "gainWavePct": 69.57,
       "flags": [
        "收黑",
        "長上影",
@@ -3496,6 +3606,7 @@
       "pct": -1.92,
       "close": 765.0,
       "volRatio": 0.079,
+      "gainWavePct": 66.3,
       "flags": [
        "收黑",
        "族群退燒"
@@ -3507,6 +3618,7 @@
       "pct": -2.88,
       "close": 743.0,
       "volRatio": 0.064,
+      "gainWavePct": 61.52,
       "flags": [
        "收黑",
        "開高走低"
@@ -3525,6 +3637,10 @@
     "peakGainPct": 9.97,
     "peakDate": "2026-12-17",
     "peakDayIndex": 1,
+    "waveStartDate": "2026-11-20",
+    "waveStartClose": 27.5,
+    "gainWaveToD0Pct": 27.64,
+    "gainWaveToPeakPct": 40.36,
     "latestDate": "2026-12-21",
     "latestClose": 37.5,
     "dayIndex": 3,
@@ -3543,6 +3659,7 @@
       "pct": 9.86,
       "close": 35.1,
       "volRatio": 1.0,
+      "gainWavePct": 27.64,
       "flags": []
      },
      {
@@ -3551,6 +3668,7 @@
       "pct": 9.97,
       "close": 38.6,
       "volRatio": 0.432,
+      "gainWavePct": 40.36,
       "flags": [
        "族群退燒"
       ]
@@ -3561,6 +3679,7 @@
       "pct": 0.0,
       "close": 38.6,
       "volRatio": 2.436,
+      "gainWavePct": 40.36,
       "flags": [
        "收黑",
        "開高走低",
@@ -3574,6 +3693,7 @@
       "pct": -2.85,
       "close": 37.5,
       "volRatio": 0.607,
+      "gainWavePct": 36.36,
       "flags": [
        "收黑",
        "開高走低",
@@ -3593,6 +3713,10 @@
     "peakGainPct": 7.13,
     "peakDate": "2026-12-17",
     "peakDayIndex": 2,
+    "waveStartDate": "2026-11-20",
+    "waveStartClose": 40.7,
+    "gainWaveToD0Pct": 34.4,
+    "gainWaveToPeakPct": 43.98,
     "latestDate": "2026-12-21",
     "latestClose": 58.2,
     "dayIndex": 4,
@@ -3612,6 +3736,7 @@
       "pct": 9.95,
       "close": 54.7,
       "volRatio": 1.0,
+      "gainWavePct": 34.4,
       "flags": []
      },
      {
@@ -3620,6 +3745,7 @@
       "pct": -1.65,
       "close": 53.8,
       "volRatio": 1.078,
+      "gainWavePct": 32.19,
       "flags": [
        "收黑",
        "族群退燒"
@@ -3631,6 +3757,7 @@
       "pct": 8.92,
       "close": 58.6,
       "volRatio": 1.337,
+      "gainWavePct": 43.98,
       "flags": [
        "炸板"
       ]
@@ -3641,6 +3768,7 @@
       "pct": -0.34,
       "close": 58.4,
       "volRatio": 2.521,
+      "gainWavePct": 43.49,
       "flags": [
        "收黑",
        "長上影",
@@ -3654,6 +3782,7 @@
       "pct": -0.34,
       "close": 58.2,
       "volRatio": 0.942,
+      "gainWavePct": 43.0,
       "flags": [
        "收黑",
        "長上影",
@@ -3674,6 +3803,10 @@
     "peakGainPct": 9.9,
     "peakDate": "2026-12-16",
     "peakDayIndex": 1,
+    "waveStartDate": "2026-11-20",
+    "waveStartClose": 30.15,
+    "gainWaveToD0Pct": 27.36,
+    "gainWaveToPeakPct": 39.97,
     "latestDate": "2026-12-21",
     "latestClose": 40.75,
     "dayIndex": 4,
@@ -3691,6 +3824,7 @@
       "pct": 9.87,
       "close": 38.4,
       "volRatio": 1.0,
+      "gainWavePct": 27.36,
       "flags": []
      },
      {
@@ -3699,6 +3833,7 @@
       "pct": 9.9,
       "close": 42.2,
       "volRatio": 9.113,
+      "gainWavePct": 39.97,
       "flags": [
        "法人轉賣"
       ]
@@ -3709,6 +3844,7 @@
       "pct": -0.36,
       "close": 42.05,
       "volRatio": 10.247,
+      "gainWavePct": 39.47,
       "flags": [
        "收黑",
        "開高走低"
@@ -3720,6 +3856,7 @@
       "pct": -0.83,
       "close": 41.7,
       "volRatio": 6.105,
+      "gainWavePct": 38.31,
       "flags": [
        "收黑",
        "長上影",
@@ -3732,6 +3869,7 @@
       "pct": -2.28,
       "close": 40.75,
       "volRatio": 3.102,
+      "gainWavePct": 35.16,
       "flags": [
        "收黑",
        "開高走低"
@@ -3750,6 +3888,10 @@
     "peakGainPct": 3.43,
     "peakDate": "2026-12-21",
     "peakDayIndex": 5,
+    "waveStartDate": "2026-11-26",
+    "waveStartClose": 59.6,
+    "gainWaveToD0Pct": 95.47,
+    "gainWaveToPeakPct": 102.18,
     "latestDate": "2026-12-21",
     "latestClose": 120.5,
     "dayIndex": 5,
@@ -3766,6 +3908,7 @@
       "pct": 9.91,
       "close": 116.5,
       "volRatio": 1.0,
+      "gainWavePct": 95.47,
       "flags": []
      },
      {
@@ -3774,6 +3917,7 @@
       "pct": -9.87,
       "close": 105.0,
       "volRatio": 0.297,
+      "gainWavePct": 76.17,
       "flags": [
        "收黑",
        "長上影",
@@ -3787,6 +3931,7 @@
       "pct": 0.48,
       "close": 105.5,
       "volRatio": 0.339,
+      "gainWavePct": 77.01,
       "flags": [
        "族群退燒"
       ]
@@ -3797,6 +3942,7 @@
       "pct": 5.21,
       "close": 111.0,
       "volRatio": 0.232,
+      "gainWavePct": 86.24,
       "flags": []
      },
      {
@@ -3805,6 +3951,7 @@
       "pct": 3.15,
       "close": 114.5,
       "volRatio": 0.276,
+      "gainWavePct": 92.11,
       "flags": [
        "長上影",
        "炸板"
@@ -3816,6 +3963,7 @@
       "pct": 5.24,
       "close": 120.5,
       "volRatio": 0.179,
+      "gainWavePct": 102.18,
       "flags": [
        "族群退燒"
       ]
@@ -3833,6 +3981,10 @@
     "peakGainPct": 11.37,
     "peakDate": "2026-12-21",
     "peakDayIndex": 5,
+    "waveStartDate": "2026-11-20",
+    "waveStartClose": 121.0,
+    "gainWaveToD0Pct": 74.38,
+    "gainWaveToPeakPct": 94.21,
     "latestDate": "2026-12-21",
     "latestClose": 235.0,
     "dayIndex": 5,
@@ -3849,6 +4001,7 @@
       "pct": 9.9,
       "close": 211.0,
       "volRatio": 1.0,
+      "gainWavePct": 74.38,
       "flags": []
      },
      {
@@ -3857,6 +4010,7 @@
       "pct": 3.79,
       "close": 219.0,
       "volRatio": 2.882,
+      "gainWavePct": 80.99,
       "flags": [
        "法人轉賣"
       ]
@@ -3867,6 +4021,7 @@
       "pct": -6.62,
       "close": 204.5,
       "volRatio": 1.9,
+      "gainWavePct": 69.01,
       "flags": [
        "收黑",
        "長上影",
@@ -3879,6 +4034,7 @@
       "pct": 1.96,
       "close": 208.5,
       "volRatio": 1.816,
+      "gainWavePct": 72.31,
       "flags": [
        "長上影"
       ]
@@ -3889,6 +4045,7 @@
       "pct": 2.64,
       "close": 214.0,
       "volRatio": 1.862,
+      "gainWavePct": 76.86,
       "flags": [
        "長上影",
        "炸板",
@@ -3901,6 +4058,7 @@
       "pct": 9.81,
       "close": 235.0,
       "volRatio": 1.648,
+      "gainWavePct": 94.21,
       "flags": [
        "法人轉賣"
       ]
@@ -3918,6 +4076,10 @@
     "peakGainPct": 27.82,
     "peakDate": "2026-12-21",
     "peakDayIndex": 5,
+    "waveStartDate": "2026-11-23",
+    "waveStartClose": 101.5,
+    "gainWaveToD0Pct": 31.03,
+    "gainWaveToPeakPct": 67.49,
     "latestDate": "2026-12-21",
     "latestClose": 170.0,
     "dayIndex": 5,
@@ -3936,6 +4098,7 @@
       "pct": 9.92,
       "close": 133.0,
       "volRatio": 1.0,
+      "gainWavePct": 31.03,
       "flags": []
      },
      {
@@ -3944,6 +4107,7 @@
       "pct": 9.77,
       "close": 146.0,
       "volRatio": 4.346,
+      "gainWavePct": 43.84,
       "flags": [
        "法人轉賣"
       ]
@@ -3954,6 +4118,7 @@
       "pct": 0.68,
       "close": 147.0,
       "volRatio": 4.328,
+      "gainWavePct": 44.83,
       "flags": [
        "長上影"
       ]
@@ -3964,6 +4129,7 @@
       "pct": 5.78,
       "close": 155.5,
       "volRatio": 2.947,
+      "gainWavePct": 53.2,
       "flags": []
      },
      {
@@ -3972,6 +4138,7 @@
       "pct": 2.57,
       "close": 159.5,
       "volRatio": 3.687,
+      "gainWavePct": 57.14,
       "flags": [
        "長上影",
        "族群退燒"
@@ -3983,6 +4150,7 @@
       "pct": 6.58,
       "close": 170.0,
       "volRatio": 2.681,
+      "gainWavePct": 67.49,
       "flags": [
        "長上影",
        "炸板",
@@ -4002,6 +4170,10 @@
     "peakGainPct": 32.25,
     "peakDate": "2026-12-21",
     "peakDayIndex": 5,
+    "waveStartDate": "2026-11-23",
+    "waveStartClose": 76.8,
+    "gainWaveToD0Pct": 79.69,
+    "gainWaveToPeakPct": 137.63,
     "latestDate": "2026-12-21",
     "latestClose": 182.5,
     "dayIndex": 5,
@@ -4019,6 +4191,7 @@
       "pct": 9.96,
       "close": 138.0,
       "volRatio": 1.0,
+      "gainWavePct": 79.69,
       "flags": []
      },
      {
@@ -4027,6 +4200,7 @@
       "pct": -5.07,
       "close": 131.0,
       "volRatio": 2.503,
+      "gainWavePct": 70.57,
       "flags": [
        "收黑",
        "長上影",
@@ -4039,6 +4213,7 @@
       "pct": 4.96,
       "close": 137.5,
       "volRatio": 2.262,
+      "gainWavePct": 79.04,
       "flags": [
        "收黑",
        "炸板",
@@ -4052,6 +4227,7 @@
       "pct": 9.82,
       "close": 151.0,
       "volRatio": 1.143,
+      "gainWavePct": 96.61,
       "flags": [
        "族群退燒"
       ]
@@ -4062,6 +4238,7 @@
       "pct": 9.93,
       "close": 166.0,
       "volRatio": 0.681,
+      "gainWavePct": 116.15,
       "flags": [
        "族群退燒"
       ]
@@ -4072,6 +4249,7 @@
       "pct": 9.94,
       "close": 182.5,
       "volRatio": 0.196,
+      "gainWavePct": 137.63,
       "flags": [
        "族群退燒",
        "法人轉賣"
@@ -4090,6 +4268,10 @@
     "peakGainPct": 25.71,
     "peakDate": "2026-12-21",
     "peakDayIndex": 5,
+    "waveStartDate": "2026-11-23",
+    "waveStartClose": 72.0,
+    "gainWaveToD0Pct": 70.14,
+    "gainWaveToPeakPct": 113.89,
     "latestDate": "2026-12-21",
     "latestClose": 154.0,
     "dayIndex": 5,
@@ -4106,6 +4288,7 @@
       "pct": 9.87,
       "close": 122.5,
       "volRatio": 1.0,
+      "gainWavePct": 70.14,
       "flags": []
      },
      {
@@ -4114,6 +4297,7 @@
       "pct": 1.22,
       "close": 124.0,
       "volRatio": 0.734,
+      "gainWavePct": 72.22,
       "flags": []
      },
      {
@@ -4122,6 +4306,7 @@
       "pct": -4.03,
       "close": 119.0,
       "volRatio": 0.71,
+      "gainWavePct": 65.28,
       "flags": [
        "收黑"
       ]
@@ -4132,6 +4317,7 @@
       "pct": 7.56,
       "close": 128.0,
       "volRatio": 0.912,
+      "gainWavePct": 77.78,
       "flags": [
        "炸板"
       ]
@@ -4142,6 +4328,7 @@
       "pct": 9.38,
       "close": 140.0,
       "volRatio": 1.104,
+      "gainWavePct": 94.44,
       "flags": [
        "炸板",
        "族群退燒"
@@ -4153,6 +4340,7 @@
       "pct": 10.0,
       "close": 154.0,
       "volRatio": 0.37,
+      "gainWavePct": 113.89,
       "flags": [
        "法人轉賣"
       ]
@@ -4170,6 +4358,10 @@
     "peakGainPct": 31.4,
     "peakDate": "2026-12-21",
     "peakDayIndex": 7,
+    "waveStartDate": "2026-11-12",
+    "waveStartClose": 245.0,
+    "gainWaveToD0Pct": 76.12,
+    "gainWaveToPeakPct": 131.43,
     "latestDate": "2026-12-21",
     "latestClose": 567.0,
     "dayIndex": 7,
@@ -4184,6 +4376,7 @@
       "pct": 9.94,
       "close": 431.5,
       "volRatio": 1.0,
+      "gainWavePct": 76.12,
       "flags": []
      },
      {
@@ -4192,6 +4385,7 @@
       "pct": -3.59,
       "close": 416.0,
       "volRatio": 1.791,
+      "gainWavePct": 69.8,
       "flags": [
        "收黑",
        "長上影",
@@ -4204,6 +4398,7 @@
       "pct": 9.98,
       "close": 457.5,
       "volRatio": 0.909,
+      "gainWavePct": 86.73,
       "flags": [
        "法人轉賣"
       ]
@@ -4214,6 +4409,7 @@
       "pct": 1.42,
       "close": 464.0,
       "volRatio": 1.672,
+      "gainWavePct": 89.39,
       "flags": [
        "收黑",
        "開高走低"
@@ -4225,6 +4421,7 @@
       "pct": -0.65,
       "close": 461.0,
       "volRatio": 1.614,
+      "gainWavePct": 88.16,
       "flags": [
        "收黑",
        "長上影",
@@ -4240,6 +4437,7 @@
       "pct": 9.98,
       "close": 507.0,
       "volRatio": 1.154,
+      "gainWavePct": 106.94,
       "flags": []
      },
      {
@@ -4248,6 +4446,7 @@
       "pct": 1.78,
       "close": 516.0,
       "volRatio": 1.032,
+      "gainWavePct": 110.61,
       "flags": [
        "收黑",
        "開高走低",
@@ -4261,6 +4460,7 @@
       "pct": 9.88,
       "close": 567.0,
       "volRatio": 0.425,
+      "gainWavePct": 131.43,
       "flags": []
      }
     ]
@@ -4276,6 +4476,10 @@
     "peakGainPct": 38.02,
     "peakDate": "2026-12-21",
     "peakDayIndex": 7,
+    "waveStartDate": "2026-11-27",
+    "waveStartClose": 61.5,
+    "gainWaveToD0Pct": 29.59,
+    "gainWaveToPeakPct": 78.86,
     "latestDate": "2026-12-21",
     "latestClose": 110.0,
     "dayIndex": 7,
@@ -4290,6 +4494,7 @@
       "pct": 9.93,
       "close": 79.7,
       "volRatio": 1.0,
+      "gainWavePct": 29.59,
       "flags": []
      },
      {
@@ -4298,6 +4503,7 @@
       "pct": 3.14,
       "close": 82.2,
       "volRatio": 1.866,
+      "gainWavePct": 33.66,
       "flags": [
        "長上影",
        "族群退燒",
@@ -4310,6 +4516,7 @@
       "pct": 9.98,
       "close": 90.4,
       "volRatio": 2.163,
+      "gainWavePct": 46.99,
       "flags": []
      },
      {
@@ -4318,6 +4525,7 @@
       "pct": 6.31,
       "close": 96.1,
       "volRatio": 4.688,
+      "gainWavePct": 56.26,
       "flags": [
        "法人轉賣"
       ]
@@ -4328,6 +4536,7 @@
       "pct": -6.14,
       "close": 90.2,
       "volRatio": 4.56,
+      "gainWavePct": 46.67,
       "flags": [
        "收黑",
        "開高走低",
@@ -4340,6 +4549,7 @@
       "pct": 3.22,
       "close": 93.1,
       "volRatio": 3.109,
+      "gainWavePct": 51.38,
       "flags": [
        "長上影"
       ]
@@ -4350,6 +4560,7 @@
       "pct": 7.41,
       "close": 100.0,
       "volRatio": 3.997,
+      "gainWavePct": 62.6,
       "flags": [
        "炸板",
        "族群退燒"
@@ -4361,6 +4572,7 @@
       "pct": 10.0,
       "close": 110.0,
       "volRatio": 0.572,
+      "gainWavePct": 78.86,
       "flags": []
      }
     ]

@@ -76,6 +76,7 @@
   .wtitle{font-size:16px;font-weight:700}
   .wstat{font-size:12px;color:var(--accent);font-weight:700;white-space:nowrap}
   .wmeta{font-size:12px;color:var(--muted);margin-top:2px}
+  .wwave{font-size:12px;color:var(--muted);margin-top:8px}
   .wnums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
   .wnums .wv{font-size:16px;font-weight:700;line-height:1.3}
   .wnums .wl{font-size:11px;color:var(--muted);margin-top:1px;line-height:1.4}
@@ -320,9 +321,9 @@ function renderWatch(rw){
     return;
   }
   let html = "<h2>漲停後走勢觀察</h2>" +
-    '<div class="wsub">研究記錄・未驗證' +
+    '<div class="wsub">' + (rw.note || "研究記錄・未驗證") +
     (rw.generatedForDate ? "｜資料截至 " + rw.generatedForDate : "") +
-    "｜列管中 " + rw.open.length + " 件</div>";
+    "｜列管中 " + rw.open.length + " 件<br>特徵標籤僅為型態事實記錄，定版前不得單獨解讀為訊號。</div>";
   if (!rw.open.length && !(rw.closed && rw.closed.length)){
     html += '<div class="wempty">目前無列管事件。</div>';
   }
@@ -346,6 +347,8 @@ function renderWatch(rw){
       '<div><div class="wv">' + fmtSignedPct(e.peakGainPct) + '</div><div class="wl">期間最高（第 ' + e.peakDayIndex + " 日）</div></div>" +
       '<div><div class="wv">' + fmtSignedPct(e.drawdownFromPeakPct) + '</div><div class="wl">自高點回落</div></div>' +
       "</div>" +
+      '<div class="wwave">起漲 ' + (e.waveStartDate ? e.waveStartDate.slice(5).replace("-", "/") : "—") + " 收 " + fmtPrice(e.waveStartClose) +
+      " → 期間高點 " + fmtSignedPct(e.gainWaveToPeakPct) + "（漲停前已漲 " + fmtSignedPct(e.gainWaveToD0Pct) + "）</div>" +
       '<div class="wtags">' + tags + "</div>" +
       '<details class="wdet"><summary>逐日明細</summary><table><thead><tr><th>日期</th><th>漲跌</th><th>收盤</th><th>量比</th><th>特徵</th></tr></thead><tbody>' +
       rows + "</tbody></table></details></div>";
@@ -355,6 +358,7 @@ function renderWatch(rw){
     rw.closed.forEach(e => {
       rows += '<div class="crow"><b>' + e.code + " " + e.name + "</b>｜漲停日 " + e.d0Date +
         "｜見高點第 " + e.peakDayIndex + " 日｜高點漲幅 " + fmtSignedPct(e.peakGainPct) +
+        "｜起漲→高點 " + fmtSignedPct(e.gainWaveToPeakPct) +
         "｜出列時回落 " + fmtSignedPct(e.exitDrawdownPct) + "</div>";
     });
     html += '<div class="wclosed"><div class="ct">已出列（最近 ' + rw.closed.length + ' 件）</div>' + rows + "</div>";
