@@ -298,15 +298,16 @@ function render(data){
   WATCHMAP = {};
   const rw = data.reversalWatch;
   if (rw && Array.isArray(rw.open)){
-    rw.open.forEach(e => { if (e.cardDate && e.code) WATCHMAP[e.cardDate + "|" + e.code] = e.eventId; });
+    // 錨點鍵 = eventId + cardDate：同一漲停事件被多張日卡命中時 eventId 會重複，須以 cardDate 區分才唯一
+    rw.open.forEach(e => { if (e.cardDate && e.code) WATCHMAP[e.cardDate + "|" + e.code] = e.eventId + "-" + e.cardDate; });
   }
   renderWatch(rw);
 }
 function watchChip(p, day){
   if (!pickHitDay(p, day)) return "";
-  const eid = WATCHMAP[day.date + "|" + p.code];
-  if (!eid) return "";
-  return '<a class="watchchip" href="#watch-' + eid + '">觀察中</a>';
+  const anchor = WATCHMAP[day.date + "|" + p.code];
+  if (!anchor) return "";
+  return '<a class="watchchip" href="#watch-' + anchor + '">觀察中</a>';
 }
 function fmtSignedPct(v){
   if (v === null || v === undefined || isNaN(v)) return "—";
@@ -336,7 +337,7 @@ function renderWatch(rw){
         "<td>" + (d.volRatio === null || d.volRatio === undefined ? "—" : d.volRatio.toFixed(2)) + "</td>" +
         '<td class="wflags">' + ((d.flags && d.flags.length) ? d.flags.join("、") : "—") + "</td></tr>";
     });
-    html += '<div class="wcard" id="watch-' + e.eventId + '">' +
+    html += '<div class="wcard" id="watch-' + e.eventId + "-" + e.cardDate + '">' +
       '<div class="whead"><span class="wtitle">' + e.code + " " + e.name + '</span>' +
       '<span class="wstat">列管中・第 ' + e.dayIndex + "/10 日</span></div>" +
       '<div class="wmeta">漲停日（D0）' + e.d0Date + "｜" + (e.industry || "") + "｜預報卡 " + e.cardDate + "</div>" +
