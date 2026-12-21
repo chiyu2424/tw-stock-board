@@ -2685,5 +2685,1687 @@
    }
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-21",
+ "reversalWatch": {
+  "generatedForDate": "2026-12-21",
+  "note": "研究記錄・未驗證",
+  "open": [
+   {
+    "eventId": "2049-2026-12-21",
+    "code": "2049",
+    "name": "上銀",
+    "industry": "電機機械",
+    "cardDate": "2026-12-21",
+    "d0Date": "2026-12-21",
+    "d0Close": 382.5,
+    "peakGainPct": 0.0,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 0,
+    "latestDate": "2026-12-21",
+    "latestClose": 382.5,
+    "dayIndex": 0,
+    "daysRecorded": 1,
+    "cumRetPct": 0.0,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-21",
+      "dayIndex": 0,
+      "pct": 9.91,
+      "close": 382.5,
+      "volRatio": 1.0,
+      "flags": []
+     }
+    ]
+   },
+   {
+    "eventId": "6183-2026-12-21",
+    "code": "6183",
+    "name": "關貿",
+    "industry": "資訊服務業",
+    "cardDate": "2026-12-18",
+    "d0Date": "2026-12-21",
+    "d0Close": 115.5,
+    "peakGainPct": 0.0,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 0,
+    "latestDate": "2026-12-21",
+    "latestClose": 115.5,
+    "dayIndex": 0,
+    "daysRecorded": 1,
+    "cumRetPct": 0.0,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-21",
+      "dayIndex": 0,
+      "pct": 10.0,
+      "close": 115.5,
+      "volRatio": 1.0,
+      "flags": []
+     }
+    ]
+   },
+   {
+    "eventId": "7823-2026-12-21",
+    "code": "7823",
+    "name": "奧義賽博-KY創",
+    "industry": "數位雲端",
+    "cardDate": "2026-12-18",
+    "d0Date": "2026-12-21",
+    "d0Close": 110.0,
+    "peakGainPct": 0.0,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 0,
+    "latestDate": "2026-12-21",
+    "latestClose": 110.0,
+    "dayIndex": 0,
+    "daysRecorded": 1,
+    "cumRetPct": 0.0,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-21",
+      "dayIndex": 0,
+      "pct": 10.0,
+      "close": 110.0,
+      "volRatio": 1.0,
+      "flags": []
+     }
+    ]
+   },
+   {
+    "eventId": "6590-2026-12-21",
+    "code": "6590",
+    "name": "普鴻",
+    "industry": "資訊服務業",
+    "cardDate": "2026-12-17",
+    "d0Date": "2026-12-21",
+    "d0Close": 224.0,
+    "peakGainPct": 0.0,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 0,
+    "latestDate": "2026-12-21",
+    "latestClose": 224.0,
+    "dayIndex": 0,
+    "daysRecorded": 1,
+    "cumRetPct": 0.0,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-21",
+      "dayIndex": 0,
+      "pct": 9.8,
+      "close": 224.0,
+      "volRatio": 1.0,
+      "flags": []
+     }
+    ]
+   },
+   {
+    "eventId": "6752-2026-12-21",
+    "code": "6752",
+    "name": "叡揚",
+    "industry": "資訊服務業",
+    "cardDate": "2026-12-17",
+    "d0Date": "2026-12-21",
+    "d0Close": 134.0,
+    "peakGainPct": 0.0,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 0,
+    "latestDate": "2026-12-21",
+    "latestClose": 134.0,
+    "dayIndex": 0,
+    "daysRecorded": 1,
+    "cumRetPct": 0.0,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-21",
+      "dayIndex": 0,
+      "pct": 9.84,
+      "close": 134.0,
+      "volRatio": 1.0,
+      "flags": []
+     }
+    ]
+   },
+   {
+    "eventId": "3653-2026-12-17",
+    "code": "3653",
+    "name": "健策",
+    "industry": "電子零組件業",
+    "cardDate": "2026-12-17",
+    "d0Date": "2026-12-17",
+    "d0Close": 5505.0,
+    "peakGainPct": 0.0,
+    "peakDate": "2026-12-17",
+    "peakDayIndex": 0,
+    "latestDate": "2026-12-21",
+    "latestClose": 5220.0,
+    "dayIndex": 2,
+    "daysRecorded": 3,
+    "cumRetPct": -5.18,
+    "drawdownFromPeakPct": -5.18,
+    "todayFlags": [
+     "收黑",
+     "開高走低",
+     "族群退燒",
+     "法人轉賣"
+    ],
+    "days": [
+     {
+      "date": "2026-12-17",
+      "dayIndex": 0,
+      "pct": 9.99,
+      "close": 5505.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 1,
+      "pct": -1.45,
+      "close": 5425.0,
+      "volRatio": 1.068,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 2,
+      "pct": -3.78,
+      "close": 5220.0,
+      "volRatio": 0.761,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒",
+       "法人轉賣"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "6285-2026-12-17",
+    "code": "6285",
+    "name": "啟碁",
+    "industry": "通信網路業",
+    "cardDate": "2026-12-17",
+    "d0Date": "2026-12-17",
+    "d0Close": 255.5,
+    "peakGainPct": 8.41,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 2,
+    "latestDate": "2026-12-21",
+    "latestClose": 277.0,
+    "dayIndex": 2,
+    "daysRecorded": 3,
+    "cumRetPct": 8.41,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-17",
+      "dayIndex": 0,
+      "pct": 9.89,
+      "close": 255.5,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 1,
+      "pct": -1.37,
+      "close": 252.0,
+      "volRatio": 2.428,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 2,
+      "pct": 9.92,
+      "close": 277.0,
+      "volRatio": 1.915,
+      "flags": []
+     }
+    ]
+   },
+   {
+    "eventId": "7765-2026-12-17",
+    "code": "7765",
+    "name": "中華資安",
+    "industry": "數位雲端",
+    "cardDate": "2026-12-17",
+    "d0Date": "2026-12-17",
+    "d0Close": 507.0,
+    "peakGainPct": 11.83,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 2,
+    "latestDate": "2026-12-21",
+    "latestClose": 567.0,
+    "dayIndex": 2,
+    "daysRecorded": 3,
+    "cumRetPct": 11.83,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-17",
+      "dayIndex": 0,
+      "pct": 9.98,
+      "close": 507.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 1,
+      "pct": 1.78,
+      "close": 516.0,
+      "volRatio": 0.894,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒",
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 2,
+      "pct": 9.88,
+      "close": 567.0,
+      "volRatio": 0.369,
+      "flags": []
+     }
+    ]
+   },
+   {
+    "eventId": "8272-2026-12-17",
+    "code": "8272",
+    "name": "全景軟體",
+    "industry": "資訊服務業",
+    "cardDate": "2026-12-17",
+    "d0Date": "2026-12-17",
+    "d0Close": 151.0,
+    "peakGainPct": 20.86,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 2,
+    "latestDate": "2026-12-21",
+    "latestClose": 182.5,
+    "dayIndex": 2,
+    "daysRecorded": 3,
+    "cumRetPct": 20.86,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [
+     "法人轉賣"
+    ],
+    "days": [
+     {
+      "date": "2026-12-17",
+      "dayIndex": 0,
+      "pct": 9.82,
+      "close": 151.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 1,
+      "pct": 9.93,
+      "close": 166.0,
+      "volRatio": 0.595,
+      "flags": [
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 2,
+      "pct": 9.94,
+      "close": 182.5,
+      "volRatio": 0.171,
+      "flags": [
+       "法人轉賣"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "1795-2026-12-17",
+    "code": "1795",
+    "name": "美時",
+    "industry": "生技醫療業",
+    "cardDate": "2026-12-16",
+    "d0Date": "2026-12-17",
+    "d0Close": 168.0,
+    "peakGainPct": 5.06,
+    "peakDate": "2026-12-18",
+    "peakDayIndex": 1,
+    "latestDate": "2026-12-21",
+    "latestClose": 172.0,
+    "dayIndex": 2,
+    "daysRecorded": 3,
+    "cumRetPct": 2.38,
+    "drawdownFromPeakPct": -2.55,
+    "todayFlags": [
+     "收黑",
+     "開高走低",
+     "族群退燒"
+    ],
+    "days": [
+     {
+      "date": "2026-12-17",
+      "dayIndex": 0,
+      "pct": 9.8,
+      "close": 168.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 1,
+      "pct": 5.06,
+      "close": 176.5,
+      "volRatio": 0.247,
+      "flags": [
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 2,
+      "pct": -2.55,
+      "close": 172.0,
+      "volRatio": 0.224,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "7765-2026-12-17",
+    "code": "7765",
+    "name": "中華資安",
+    "industry": "數位雲端",
+    "cardDate": "2026-12-16",
+    "d0Date": "2026-12-17",
+    "d0Close": 507.0,
+    "peakGainPct": 11.83,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 2,
+    "latestDate": "2026-12-21",
+    "latestClose": 567.0,
+    "dayIndex": 2,
+    "daysRecorded": 3,
+    "cumRetPct": 11.83,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-17",
+      "dayIndex": 0,
+      "pct": 9.98,
+      "close": 507.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 1,
+      "pct": 1.78,
+      "close": 516.0,
+      "volRatio": 0.894,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒",
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 2,
+      "pct": 9.88,
+      "close": 567.0,
+      "volRatio": 0.369,
+      "flags": []
+     }
+    ]
+   },
+   {
+    "eventId": "1795-2026-12-17",
+    "code": "1795",
+    "name": "美時",
+    "industry": "生技醫療業",
+    "cardDate": "2026-12-15",
+    "d0Date": "2026-12-17",
+    "d0Close": 168.0,
+    "peakGainPct": 5.06,
+    "peakDate": "2026-12-18",
+    "peakDayIndex": 1,
+    "latestDate": "2026-12-21",
+    "latestClose": 172.0,
+    "dayIndex": 2,
+    "daysRecorded": 3,
+    "cumRetPct": 2.38,
+    "drawdownFromPeakPct": -2.55,
+    "todayFlags": [
+     "收黑",
+     "開高走低",
+     "族群退燒"
+    ],
+    "days": [
+     {
+      "date": "2026-12-17",
+      "dayIndex": 0,
+      "pct": 9.8,
+      "close": 168.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 1,
+      "pct": 5.06,
+      "close": 176.5,
+      "volRatio": 0.247,
+      "flags": [
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 2,
+      "pct": -2.55,
+      "close": 172.0,
+      "volRatio": 0.224,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "3653-2026-12-17",
+    "code": "3653",
+    "name": "健策",
+    "industry": "電子零組件業",
+    "cardDate": "2026-12-15",
+    "d0Date": "2026-12-17",
+    "d0Close": 5505.0,
+    "peakGainPct": 0.0,
+    "peakDate": "2026-12-17",
+    "peakDayIndex": 0,
+    "latestDate": "2026-12-21",
+    "latestClose": 5220.0,
+    "dayIndex": 2,
+    "daysRecorded": 3,
+    "cumRetPct": -5.18,
+    "drawdownFromPeakPct": -5.18,
+    "todayFlags": [
+     "收黑",
+     "開高走低",
+     "族群退燒",
+     "法人轉賣"
+    ],
+    "days": [
+     {
+      "date": "2026-12-17",
+      "dayIndex": 0,
+      "pct": 9.99,
+      "close": 5505.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 1,
+      "pct": -1.45,
+      "close": 5425.0,
+      "volRatio": 1.068,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 2,
+      "pct": -3.78,
+      "close": 5220.0,
+      "volRatio": 0.761,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒",
+       "法人轉賣"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "7765-2026-12-17",
+    "code": "7765",
+    "name": "中華資安",
+    "industry": "數位雲端",
+    "cardDate": "2026-12-15",
+    "d0Date": "2026-12-17",
+    "d0Close": 507.0,
+    "peakGainPct": 11.83,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 2,
+    "latestDate": "2026-12-21",
+    "latestClose": 567.0,
+    "dayIndex": 2,
+    "daysRecorded": 3,
+    "cumRetPct": 11.83,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-17",
+      "dayIndex": 0,
+      "pct": 9.98,
+      "close": 507.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 1,
+      "pct": 1.78,
+      "close": 516.0,
+      "volRatio": 0.894,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒",
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 2,
+      "pct": 9.88,
+      "close": 567.0,
+      "volRatio": 0.369,
+      "flags": []
+     }
+    ]
+   },
+   {
+    "eventId": "2471-2026-12-16",
+    "code": "2471",
+    "name": "資通",
+    "industry": "資訊服務業",
+    "cardDate": "2026-12-16",
+    "d0Date": "2026-12-16",
+    "d0Close": 101.0,
+    "peakGainPct": 0.0,
+    "peakDate": "2026-12-16",
+    "peakDayIndex": 0,
+    "latestDate": "2026-12-21",
+    "latestClose": 98.3,
+    "dayIndex": 3,
+    "daysRecorded": 4,
+    "cumRetPct": -2.67,
+    "drawdownFromPeakPct": -2.67,
+    "todayFlags": [
+     "收黑",
+     "長上影",
+     "炸板",
+     "開高走低",
+     "法人轉賣"
+    ],
+    "days": [
+     {
+      "date": "2026-12-16",
+      "dayIndex": 0,
+      "pct": 9.9,
+      "close": 101.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 1,
+      "pct": -1.78,
+      "close": 99.2,
+      "volRatio": 1.224,
+      "flags": [
+       "收黑",
+       "長上影",
+       "開高走低"
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 2,
+      "pct": -4.03,
+      "close": 95.2,
+      "volRatio": 0.635,
+      "flags": [
+       "收黑",
+       "開高走低"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 3,
+      "pct": 3.26,
+      "close": 98.3,
+      "volRatio": 0.55,
+      "flags": [
+       "收黑",
+       "長上影",
+       "炸板",
+       "開高走低",
+       "法人轉賣"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "6231-2026-12-16",
+    "code": "6231",
+    "name": "系微",
+    "industry": "資訊服務業",
+    "cardDate": "2026-12-16",
+    "d0Date": "2026-12-16",
+    "d0Close": 217.5,
+    "peakGainPct": 19.77,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 3,
+    "latestDate": "2026-12-21",
+    "latestClose": 260.5,
+    "dayIndex": 3,
+    "daysRecorded": 4,
+    "cumRetPct": 19.77,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [
+     "長上影"
+    ],
+    "days": [
+     {
+      "date": "2026-12-16",
+      "dayIndex": 0,
+      "pct": 9.85,
+      "close": 217.5,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 1,
+      "pct": 9.89,
+      "close": 239.0,
+      "volRatio": 0.46,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 2,
+      "pct": 4.6,
+      "close": 250.0,
+      "volRatio": 1.675,
+      "flags": [
+       "收黑",
+       "長上影",
+       "炸板",
+       "開高走低"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 3,
+      "pct": 4.2,
+      "close": 260.5,
+      "volRatio": 1.154,
+      "flags": [
+       "長上影"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "7717-2026-12-16",
+    "code": "7717",
+    "name": "萊德光電-KY",
+    "industry": "通信網路業",
+    "cardDate": "2026-12-16",
+    "d0Date": "2026-12-16",
+    "d0Close": 803.0,
+    "peakGainPct": 0.0,
+    "peakDate": "2026-12-16",
+    "peakDayIndex": 0,
+    "latestDate": "2026-12-21",
+    "latestClose": 743.0,
+    "dayIndex": 3,
+    "daysRecorded": 4,
+    "cumRetPct": -7.47,
+    "drawdownFromPeakPct": -7.47,
+    "todayFlags": [
+     "收黑",
+     "開高走低"
+    ],
+    "days": [
+     {
+      "date": "2026-12-16",
+      "dayIndex": 0,
+      "pct": 10.0,
+      "close": 803.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 1,
+      "pct": -2.86,
+      "close": 780.0,
+      "volRatio": 1.362,
+      "flags": [
+       "收黑",
+       "長上影",
+       "開高走低",
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 2,
+      "pct": -1.92,
+      "close": 765.0,
+      "volRatio": 0.079,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 3,
+      "pct": -2.88,
+      "close": 743.0,
+      "volRatio": 0.064,
+      "flags": [
+       "收黑",
+       "開高走低"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "8088-2026-12-16",
+    "code": "8088",
+    "name": "品安",
+    "industry": "半導體業",
+    "cardDate": "2026-12-14",
+    "d0Date": "2026-12-16",
+    "d0Close": 35.1,
+    "peakGainPct": 9.97,
+    "peakDate": "2026-12-17",
+    "peakDayIndex": 1,
+    "latestDate": "2026-12-21",
+    "latestClose": 37.5,
+    "dayIndex": 3,
+    "daysRecorded": 4,
+    "cumRetPct": 6.84,
+    "drawdownFromPeakPct": -2.85,
+    "todayFlags": [
+     "收黑",
+     "開高走低",
+     "族群退燒"
+    ],
+    "days": [
+     {
+      "date": "2026-12-16",
+      "dayIndex": 0,
+      "pct": 9.86,
+      "close": 35.1,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 1,
+      "pct": 9.97,
+      "close": 38.6,
+      "volRatio": 0.432,
+      "flags": [
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 2,
+      "pct": 0.0,
+      "close": 38.6,
+      "volRatio": 2.436,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒",
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 3,
+      "pct": -2.85,
+      "close": 37.5,
+      "volRatio": 0.607,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "2374-2026-12-15",
+    "code": "2374",
+    "name": "佳能",
+    "industry": "光電業",
+    "cardDate": "2026-12-14",
+    "d0Date": "2026-12-15",
+    "d0Close": 54.7,
+    "peakGainPct": 7.13,
+    "peakDate": "2026-12-17",
+    "peakDayIndex": 2,
+    "latestDate": "2026-12-21",
+    "latestClose": 58.2,
+    "dayIndex": 4,
+    "daysRecorded": 5,
+    "cumRetPct": 6.4,
+    "drawdownFromPeakPct": -0.68,
+    "todayFlags": [
+     "收黑",
+     "長上影",
+     "開高走低",
+     "族群退燒"
+    ],
+    "days": [
+     {
+      "date": "2026-12-15",
+      "dayIndex": 0,
+      "pct": 9.95,
+      "close": 54.7,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-16",
+      "dayIndex": 1,
+      "pct": -1.65,
+      "close": 53.8,
+      "volRatio": 1.078,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 2,
+      "pct": 8.92,
+      "close": 58.6,
+      "volRatio": 1.337,
+      "flags": [
+       "炸板"
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 3,
+      "pct": -0.34,
+      "close": 58.4,
+      "volRatio": 2.521,
+      "flags": [
+       "收黑",
+       "長上影",
+       "開高走低",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 4,
+      "pct": -0.34,
+      "close": 58.2,
+      "volRatio": 0.942,
+      "flags": [
+       "收黑",
+       "長上影",
+       "開高走低",
+       "族群退燒"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "6418-2026-12-15",
+    "code": "6418",
+    "name": "詠昇",
+    "industry": "電子零組件業",
+    "cardDate": "2026-12-11",
+    "d0Date": "2026-12-15",
+    "d0Close": 38.4,
+    "peakGainPct": 9.9,
+    "peakDate": "2026-12-16",
+    "peakDayIndex": 1,
+    "latestDate": "2026-12-21",
+    "latestClose": 40.75,
+    "dayIndex": 4,
+    "daysRecorded": 5,
+    "cumRetPct": 6.12,
+    "drawdownFromPeakPct": -3.44,
+    "todayFlags": [
+     "收黑",
+     "開高走低"
+    ],
+    "days": [
+     {
+      "date": "2026-12-15",
+      "dayIndex": 0,
+      "pct": 9.87,
+      "close": 38.4,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-16",
+      "dayIndex": 1,
+      "pct": 9.9,
+      "close": 42.2,
+      "volRatio": 9.113,
+      "flags": [
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 2,
+      "pct": -0.36,
+      "close": 42.05,
+      "volRatio": 10.247,
+      "flags": [
+       "收黑",
+       "開高走低"
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 3,
+      "pct": -0.83,
+      "close": 41.7,
+      "volRatio": 6.105,
+      "flags": [
+       "收黑",
+       "長上影",
+       "開高走低"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 4,
+      "pct": -2.28,
+      "close": 40.75,
+      "volRatio": 3.102,
+      "flags": [
+       "收黑",
+       "開高走低"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "4174-2026-12-14",
+    "code": "4174",
+    "name": "浩鼎",
+    "industry": "生技醫療業",
+    "cardDate": "2026-12-14",
+    "d0Date": "2026-12-14",
+    "d0Close": 116.5,
+    "peakGainPct": 3.43,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 5,
+    "latestDate": "2026-12-21",
+    "latestClose": 120.5,
+    "dayIndex": 5,
+    "daysRecorded": 6,
+    "cumRetPct": 3.43,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [
+     "族群退燒"
+    ],
+    "days": [
+     {
+      "date": "2026-12-14",
+      "dayIndex": 0,
+      "pct": 9.91,
+      "close": 116.5,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-15",
+      "dayIndex": 1,
+      "pct": -9.87,
+      "close": 105.0,
+      "volRatio": 0.297,
+      "flags": [
+       "收黑",
+       "長上影",
+       "族群退燒",
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-16",
+      "dayIndex": 2,
+      "pct": 0.48,
+      "close": 105.5,
+      "volRatio": 0.339,
+      "flags": [
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 3,
+      "pct": 5.21,
+      "close": 111.0,
+      "volRatio": 0.232,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 4,
+      "pct": 3.15,
+      "close": 114.5,
+      "volRatio": 0.276,
+      "flags": [
+       "長上影",
+       "炸板"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 5,
+      "pct": 5.24,
+      "close": 120.5,
+      "volRatio": 0.179,
+      "flags": [
+       "族群退燒"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "7714-2026-12-14",
+    "code": "7714",
+    "name": "創泓科技",
+    "industry": "數位雲端",
+    "cardDate": "2026-12-14",
+    "d0Date": "2026-12-14",
+    "d0Close": 211.0,
+    "peakGainPct": 11.37,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 5,
+    "latestDate": "2026-12-21",
+    "latestClose": 235.0,
+    "dayIndex": 5,
+    "daysRecorded": 6,
+    "cumRetPct": 11.37,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [
+     "法人轉賣"
+    ],
+    "days": [
+     {
+      "date": "2026-12-14",
+      "dayIndex": 0,
+      "pct": 9.9,
+      "close": 211.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-15",
+      "dayIndex": 1,
+      "pct": 3.79,
+      "close": 219.0,
+      "volRatio": 2.882,
+      "flags": [
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-16",
+      "dayIndex": 2,
+      "pct": -6.62,
+      "close": 204.5,
+      "volRatio": 1.9,
+      "flags": [
+       "收黑",
+       "長上影",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 3,
+      "pct": 1.96,
+      "close": 208.5,
+      "volRatio": 1.816,
+      "flags": [
+       "長上影"
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 4,
+      "pct": 2.64,
+      "close": 214.0,
+      "volRatio": 1.862,
+      "flags": [
+       "長上影",
+       "炸板",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 5,
+      "pct": 9.81,
+      "close": 235.0,
+      "volRatio": 1.648,
+      "flags": [
+       "法人轉賣"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "6416-2026-12-14",
+    "code": "6416",
+    "name": "瑞祺電通",
+    "industry": "通信網路業",
+    "cardDate": "2026-12-11",
+    "d0Date": "2026-12-14",
+    "d0Close": 133.0,
+    "peakGainPct": 27.82,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 5,
+    "latestDate": "2026-12-21",
+    "latestClose": 170.0,
+    "dayIndex": 5,
+    "daysRecorded": 6,
+    "cumRetPct": 27.82,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [
+     "長上影",
+     "炸板",
+     "法人轉賣"
+    ],
+    "days": [
+     {
+      "date": "2026-12-14",
+      "dayIndex": 0,
+      "pct": 9.92,
+      "close": 133.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-15",
+      "dayIndex": 1,
+      "pct": 9.77,
+      "close": 146.0,
+      "volRatio": 4.346,
+      "flags": [
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-16",
+      "dayIndex": 2,
+      "pct": 0.68,
+      "close": 147.0,
+      "volRatio": 4.328,
+      "flags": [
+       "長上影"
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 3,
+      "pct": 5.78,
+      "close": 155.5,
+      "volRatio": 2.947,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 4,
+      "pct": 2.57,
+      "close": 159.5,
+      "volRatio": 3.687,
+      "flags": [
+       "長上影",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 5,
+      "pct": 6.58,
+      "close": 170.0,
+      "volRatio": 2.681,
+      "flags": [
+       "長上影",
+       "炸板",
+       "法人轉賣"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "8272-2026-12-14",
+    "code": "8272",
+    "name": "全景軟體",
+    "industry": "資訊服務業",
+    "cardDate": "2026-12-11",
+    "d0Date": "2026-12-14",
+    "d0Close": 138.0,
+    "peakGainPct": 32.25,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 5,
+    "latestDate": "2026-12-21",
+    "latestClose": 182.5,
+    "dayIndex": 5,
+    "daysRecorded": 6,
+    "cumRetPct": 32.25,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [
+     "族群退燒",
+     "法人轉賣"
+    ],
+    "days": [
+     {
+      "date": "2026-12-14",
+      "dayIndex": 0,
+      "pct": 9.96,
+      "close": 138.0,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-15",
+      "dayIndex": 1,
+      "pct": -5.07,
+      "close": 131.0,
+      "volRatio": 2.503,
+      "flags": [
+       "收黑",
+       "長上影",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-16",
+      "dayIndex": 2,
+      "pct": 4.96,
+      "close": 137.5,
+      "volRatio": 2.262,
+      "flags": [
+       "收黑",
+       "炸板",
+       "開高走低",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 3,
+      "pct": 9.82,
+      "close": 151.0,
+      "volRatio": 1.143,
+      "flags": [
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 4,
+      "pct": 9.93,
+      "close": 166.0,
+      "volRatio": 0.681,
+      "flags": [
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 5,
+      "pct": 9.94,
+      "close": 182.5,
+      "volRatio": 0.196,
+      "flags": [
+       "族群退燒",
+       "法人轉賣"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "6245-2026-12-14",
+    "code": "6245",
+    "name": "立端",
+    "industry": "通信網路業",
+    "cardDate": "2026-12-10",
+    "d0Date": "2026-12-14",
+    "d0Close": 122.5,
+    "peakGainPct": 25.71,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 5,
+    "latestDate": "2026-12-21",
+    "latestClose": 154.0,
+    "dayIndex": 5,
+    "daysRecorded": 6,
+    "cumRetPct": 25.71,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [
+     "法人轉賣"
+    ],
+    "days": [
+     {
+      "date": "2026-12-14",
+      "dayIndex": 0,
+      "pct": 9.87,
+      "close": 122.5,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-15",
+      "dayIndex": 1,
+      "pct": 1.22,
+      "close": 124.0,
+      "volRatio": 0.734,
+      "flags": []
+     },
+     {
+      "date": "2026-12-16",
+      "dayIndex": 2,
+      "pct": -4.03,
+      "close": 119.0,
+      "volRatio": 0.71,
+      "flags": [
+       "收黑"
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 3,
+      "pct": 7.56,
+      "close": 128.0,
+      "volRatio": 0.912,
+      "flags": [
+       "炸板"
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 4,
+      "pct": 9.38,
+      "close": 140.0,
+      "volRatio": 1.104,
+      "flags": [
+       "炸板",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 5,
+      "pct": 10.0,
+      "close": 154.0,
+      "volRatio": 0.37,
+      "flags": [
+       "法人轉賣"
+      ]
+     }
+    ]
+   },
+   {
+    "eventId": "7765-2026-12-10",
+    "code": "7765",
+    "name": "中華資安",
+    "industry": "數位雲端",
+    "cardDate": "2026-12-10",
+    "d0Date": "2026-12-10",
+    "d0Close": 431.5,
+    "peakGainPct": 31.4,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 7,
+    "latestDate": "2026-12-21",
+    "latestClose": 567.0,
+    "dayIndex": 7,
+    "daysRecorded": 8,
+    "cumRetPct": 31.4,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-10",
+      "dayIndex": 0,
+      "pct": 9.94,
+      "close": 431.5,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-11",
+      "dayIndex": 1,
+      "pct": -3.59,
+      "close": 416.0,
+      "volRatio": 1.791,
+      "flags": [
+       "收黑",
+       "長上影",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-14",
+      "dayIndex": 2,
+      "pct": 9.98,
+      "close": 457.5,
+      "volRatio": 0.909,
+      "flags": [
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-15",
+      "dayIndex": 3,
+      "pct": 1.42,
+      "close": 464.0,
+      "volRatio": 1.672,
+      "flags": [
+       "收黑",
+       "開高走低"
+      ]
+     },
+     {
+      "date": "2026-12-16",
+      "dayIndex": 4,
+      "pct": -0.65,
+      "close": 461.0,
+      "volRatio": 1.614,
+      "flags": [
+       "收黑",
+       "長上影",
+       "炸板",
+       "開高走低",
+       "族群退燒",
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 5,
+      "pct": 9.98,
+      "close": 507.0,
+      "volRatio": 1.154,
+      "flags": []
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 6,
+      "pct": 1.78,
+      "close": 516.0,
+      "volRatio": 1.032,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒",
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 7,
+      "pct": 9.88,
+      "close": 567.0,
+      "volRatio": 0.425,
+      "flags": []
+     }
+    ]
+   },
+   {
+    "eventId": "7823-2026-12-10",
+    "code": "7823",
+    "name": "奧義賽博-KY創",
+    "industry": "數位雲端",
+    "cardDate": "2026-12-10",
+    "d0Date": "2026-12-10",
+    "d0Close": 79.7,
+    "peakGainPct": 38.02,
+    "peakDate": "2026-12-21",
+    "peakDayIndex": 7,
+    "latestDate": "2026-12-21",
+    "latestClose": 110.0,
+    "dayIndex": 7,
+    "daysRecorded": 8,
+    "cumRetPct": 38.02,
+    "drawdownFromPeakPct": 0.0,
+    "todayFlags": [],
+    "days": [
+     {
+      "date": "2026-12-10",
+      "dayIndex": 0,
+      "pct": 9.93,
+      "close": 79.7,
+      "volRatio": 1.0,
+      "flags": []
+     },
+     {
+      "date": "2026-12-11",
+      "dayIndex": 1,
+      "pct": 3.14,
+      "close": 82.2,
+      "volRatio": 1.866,
+      "flags": [
+       "長上影",
+       "族群退燒",
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-14",
+      "dayIndex": 2,
+      "pct": 9.98,
+      "close": 90.4,
+      "volRatio": 2.163,
+      "flags": []
+     },
+     {
+      "date": "2026-12-15",
+      "dayIndex": 3,
+      "pct": 6.31,
+      "close": 96.1,
+      "volRatio": 4.688,
+      "flags": [
+       "法人轉賣"
+      ]
+     },
+     {
+      "date": "2026-12-16",
+      "dayIndex": 4,
+      "pct": -6.14,
+      "close": 90.2,
+      "volRatio": 4.56,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-17",
+      "dayIndex": 5,
+      "pct": 3.22,
+      "close": 93.1,
+      "volRatio": 3.109,
+      "flags": [
+       "長上影"
+      ]
+     },
+     {
+      "date": "2026-12-18",
+      "dayIndex": 6,
+      "pct": 7.41,
+      "close": 100.0,
+      "volRatio": 3.997,
+      "flags": [
+       "炸板",
+       "族群退燒"
+      ]
+     },
+     {
+      "date": "2026-12-21",
+      "dayIndex": 7,
+      "pct": 10.0,
+      "close": 110.0,
+      "volRatio": 0.572,
+      "flags": []
+     }
+    ]
+   }
+  ],
+  "closed": []
+ }
 }

@@ -22,10 +22,27 @@
   .stat .label{font-size:12px;color:var(--muted)}
   .stat .value{font-size:26px;font-weight:700;margin-top:2px}
   .stat .note{font-size:12px;color:var(--muted);margin-top:2px}
-  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
-  .tab{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;color:var(--ink)}
-  .tab.active{border-color:var(--accent);color:var(--accent);font-weight:700;box-shadow:0 0 0 1px var(--accent) inset}
-  .tab .hits{color:var(--muted);font-size:12px;margin-left:4px}
+  .callabel{font-size:13px;color:var(--muted);margin:6px 0 8px}
+  .calcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px}
+  .calhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+  .caltitle{font-size:17px;font-weight:700}
+  .calbtn{border:1px solid var(--line);background:var(--card);border-radius:8px;width:40px;height:36px;font-size:20px;line-height:1;cursor:pointer;color:var(--ink)}
+  .calbtn:active{background:var(--chipbg)}
+  .calwd{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:6px}
+  .calwd span{text-align:center;font-size:12px;color:var(--muted);padding:2px 0}
+  .calgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+  .cell{min-height:62px;border:1px solid transparent;border-radius:10px;padding:5px 2px 4px;text-align:center;font-size:14px;font-family:inherit;color:#c3c9d1;background:transparent;width:100%}
+  .cell.has{border-color:var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+  .cell.has:active{background:var(--chipbg)}
+  .cell .dnum{font-size:15px;font-weight:700;line-height:1.25}
+  .cell .dhits{font-size:11px;color:var(--muted);margin-top:1px;line-height:1.3}
+  .cell .dhits.hot{color:var(--up);font-weight:700}
+  .cell .dstat{font-size:10px;margin-top:1px;line-height:1.3;white-space:nowrap}
+  .st-pending{color:#9ca3af}
+  .st-verifying{color:#b45309}
+  .st-verified{color:var(--accent)}
+  .cell.today .dnum{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+  .cell.sel{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset;background:var(--recbg)}
   .daycard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
   .daymeta{font-size:13px;color:var(--muted);margin-bottom:6px;line-height:1.7}
   .daymeta b{color:var(--ink)}
@@ -51,6 +68,33 @@
   .chip.hit{background:var(--hitbg);border-color:var(--hitbg);color:#fff;font-weight:700}
   .chip.hit .d{color:#ffd9d9}
   .pending{color:var(--muted);font-size:13px;padding:14px 0 4px}
+  .watchsec{margin-top:26px}
+  .watchsec h2{font-size:19px;margin:0 0 2px}
+  .watchsec .wsub{color:var(--muted);font-size:13px;margin-bottom:12px}
+  .wcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px;scroll-margin-top:12px}
+  .whead{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .wtitle{font-size:16px;font-weight:700}
+  .wstat{font-size:12px;color:var(--accent);font-weight:700;white-space:nowrap}
+  .wmeta{font-size:12px;color:var(--muted);margin-top:2px}
+  .wnums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+  .wnums .wv{font-size:16px;font-weight:700;line-height:1.3}
+  .wnums .wl{font-size:11px;color:var(--muted);margin-top:1px;line-height:1.4}
+  .wtags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .ftag{border:1px solid #f0c36d;background:#fdf6e0;color:#8a5a00;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}
+  .ftag.none{border-color:var(--line);background:var(--chipbg);color:var(--muted);font-weight:400}
+  .wdet{margin-top:10px}
+  .wdet summary{font-size:13px;color:var(--accent);cursor:pointer}
+  .wdet table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12.5px}
+  .wdet th,.wdet td{border-bottom:1px solid var(--line);padding:5px 4px;text-align:right}
+  .wdet th{color:var(--muted);font-weight:400}
+  .wdet td:first-child,.wdet th:first-child{text-align:left}
+  .wdet td.wflags{text-align:left;color:#8a5a00}
+  .watchchip{display:inline-block;background:#fdf6e0;border:1px solid #f0c36d;color:#8a5a00;border-radius:999px;padding:1px 8px;font-size:12px;font-weight:700;margin-top:5px;margin-left:6px;text-decoration:none}
+  .wclosed{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:4px}
+  .wclosed .ct{font-size:13px;color:var(--muted);margin-bottom:6px}
+  .wclosed .crow{font-size:13.5px;padding:6px 0;border-bottom:1px solid var(--line);line-height:1.55}
+  .wclosed .crow:last-child{border-bottom:none;padding-bottom:0}
+  .wempty{color:var(--muted);font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
   .loaderror{background:#fdecea;border:1px solid #f5c6c0;color:#8b1a10;border-radius:12px;padding:16px;font-size:14px}
   footer{margin-top:22px;color:var(--muted);font-size:13px;text-align:center}
 </style>
@@ -64,9 +108,20 @@
 
   <section class="overview" id="overview"></section>
 
-  <nav class="tabs" id="tabs"></nav>
+  <div class="callabel">選擇日期</div>
+  <section class="calcard" id="calcard" aria-label="依日期選擇日卡">
+    <div class="calhead">
+      <button class="calbtn" id="calprev" aria-label="上一個月">‹</button>
+      <div class="caltitle" id="caltitle">—</div>
+      <button class="calbtn" id="calnext" aria-label="下一個月">›</button>
+    </div>
+    <div class="calwd"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+    <div class="calgrid" id="calgrid"></div>
+  </section>
 
   <section id="dayview"><div class="pending">資料載入中…</div></section>
+
+  <section class="watchsec" id="watchview"></section>
 
   <footer>本頁為研究紀錄，非投資建議。</footer>
 </div>
@@ -160,6 +215,46 @@ const YAHOO_SUFFIX = {
 function yahooUrl(code){
   return "https://tw.stock.yahoo.com/quote/" + code + (YAHOO_SUFFIX[code] || ".TW");
 }
+// 月曆狀態（資料驅動：由 data.days 動態產生，不寫死日期）
+let ALLDAYS = [], DAYMAP = {}, SELDATE = null, VIEWYM = null;
+// 漲停後走勢觀察：列管中事件查找表（key = cardDate|code → eventId），供日卡「觀察中」chip 連動
+let WATCHMAP = {};
+const TODAY = new Intl.DateTimeFormat("en-CA", {timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit"}).format(new Date());
+function shiftYM(ym, delta){
+  const y = parseInt(ym.slice(0, 4), 10), m = parseInt(ym.slice(5, 7), 10) - 1 + delta;
+  const d = new Date(y, m, 1);
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0");
+}
+function renderCal(){
+  const y = parseInt(VIEWYM.slice(0, 4), 10), m = parseInt(VIEWYM.slice(5, 7), 10);
+  document.getElementById("caltitle").textContent = y + " 年 " + m + " 月";
+  const firstWd = new Date(y, m - 1, 1).getDay();
+  const dim = new Date(y, m, 0).getDate();
+  const grid = document.getElementById("calgrid");
+  grid.innerHTML = "";
+  for (let i = 0; i < firstWd; i++) grid.appendChild(document.createElement("div"));
+  for (let d = 1; d <= dim; d++){
+    const ds = VIEWYM + "-" + String(d).padStart(2, "0");
+    const day = DAYMAP[ds];
+    const c = document.createElement(day ? "button" : "div");
+    c.className = "cell" + (day ? " has" : "") + (ds === SELDATE ? " sel" : "") + (ds === TODAY ? " today" : "");
+    if (day){
+      const hits = dayHits(day);
+      const hitsTxt = day.status === "pending" ? "—" : (hits + "/10");
+      const stTxt = day.status === "pending" ? "待驗證"
+        : day.status === "verified" ? "已驗證"
+        : ("驗證中 " + day.verifiedDays + "/" + day.windowDays);
+      c.innerHTML = '<div class="dnum">' + d + '</div>' +
+        '<div class="dhits' + (day.status !== "pending" && hits > 0 ? " hot" : "") + '">' + hitsTxt + "</div>" +
+        '<div class="dstat st-' + day.status + '">' + stTxt + "</div>";
+      if (ds === SELDATE) c.setAttribute("aria-current", "true");
+      c.onclick = () => { SELDATE = ds; renderCal(); renderDay(day); };
+    } else {
+      c.innerHTML = '<div class="dnum">' + d + "</div>";
+    }
+    grid.appendChild(c);
+  }
+}
 function render(data){
   document.getElementById("updated").textContent = data.updated || "—";
   const days = [...data.days].sort((a,b) => b.date.localeCompare(a.date));
@@ -188,22 +283,82 @@ function render(data){
     '<div class="stat"><div class="label">去重唯一事件</div><div class="value">' + dedupHits + ' 件</div><div class="note">同一檔股票在同一交易日的漲停，跨日卡只算一個唯一事件（雙口徑並列）</div></div>' +
     '<div class="stat"><div class="label">整體命中率（三日窗）</div><div class="value">' + rate.toFixed(1) + '%</div><div class="note">對照：全市場單日漲停基準約 ' + baseline.toFixed(1) + '%</div></div>';
 
-  // 日期分頁
-  const tabs = document.getElementById("tabs");
-  tabs.innerHTML = "";
-  days.forEach((d, i) => {
-    const b = document.createElement("button");
-    b.className = "tab" + (i === 0 ? " active" : "");
-    const hitsTxt = d.status === "pending" ? "待驗證" : ("命中 " + dayHits(d) + "/10");
-    b.innerHTML = fmtDate(d.date) + '<span class="hits">' + hitsTxt + "</span>";
-    b.onclick = () => {
-      tabs.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
-      b.classList.add("active");
-      renderDay(d);
-    };
-    tabs.appendChild(b);
+  // 月曆選日：以最新日卡所在月份開啟，預設選最新一張
+  ALLDAYS = days;
+  DAYMAP = {};
+  days.forEach(d => { DAYMAP[d.date] = d; });
+  if (days.length){
+    SELDATE = days[0].date;
+    VIEWYM = days[0].date.slice(0, 7);
+    renderCal();
+    renderDay(days[0]);
+  }
+
+  // 漲停後走勢觀察（資料驅動：data.reversalWatch，缺失時整區不渲染）
+  WATCHMAP = {};
+  const rw = data.reversalWatch;
+  if (rw && Array.isArray(rw.open)){
+    rw.open.forEach(e => { if (e.cardDate && e.code) WATCHMAP[e.cardDate + "|" + e.code] = e.eventId; });
+  }
+  renderWatch(rw);
+}
+function watchChip(p, day){
+  if (!pickHitDay(p, day)) return "";
+  const eid = WATCHMAP[day.date + "|" + p.code];
+  if (!eid) return "";
+  return '<a class="watchchip" href="#watch-' + eid + '">觀察中</a>';
+}
+function fmtSignedPct(v){
+  if (v === null || v === undefined || isNaN(v)) return "—";
+  return (v > 0 ? "+" : "") + v.toFixed(2) + "%";
+}
+function renderWatch(rw){
+  const sec = document.getElementById("watchview");
+  if (!rw || !Array.isArray(rw.open)){
+    sec.innerHTML = "";
+    return;
+  }
+  let html = "<h2>漲停後走勢觀察</h2>" +
+    '<div class="wsub">研究記錄・未驗證' +
+    (rw.generatedForDate ? "｜資料截至 " + rw.generatedForDate : "") +
+    "｜列管中 " + rw.open.length + " 件</div>";
+  if (!rw.open.length && !(rw.closed && rw.closed.length)){
+    html += '<div class="wempty">目前無列管事件。</div>';
+  }
+  rw.open.forEach(e => {
+    const tags = (e.todayFlags && e.todayFlags.length)
+      ? e.todayFlags.map(t => '<span class="ftag">' + t + "</span>").join("")
+      : '<span class="ftag none">今日無反轉特徵</span>';
+    let rows = "";
+    (e.days || []).forEach(d => {
+      rows += "<tr><td>" + (d.date ? d.date.slice(5).replace("-", "/") : "—") + "（第" + d.dayIndex + "日）</td>" +
+        "<td>" + fmtPct(d.pct) + "</td><td>" + fmtPrice(d.close) + "</td>" +
+        "<td>" + (d.volRatio === null || d.volRatio === undefined ? "—" : d.volRatio.toFixed(2)) + "</td>" +
+        '<td class="wflags">' + ((d.flags && d.flags.length) ? d.flags.join("、") : "—") + "</td></tr>";
+    });
+    html += '<div class="wcard" id="watch-' + e.eventId + '">' +
+      '<div class="whead"><span class="wtitle">' + e.code + " " + e.name + '</span>' +
+      '<span class="wstat">列管中・第 ' + e.dayIndex + "/10 日</span></div>" +
+      '<div class="wmeta">漲停日（D0）' + e.d0Date + "｜" + (e.industry || "") + "｜預報卡 " + e.cardDate + "</div>" +
+      '<div class="wnums">' +
+      "<div><div class=\"wv\">" + fmtPrice(e.d0Close) + " → " + fmtPrice(e.latestClose) + '</div><div class="wl">D0 收盤 → 最新收盤' + (e.latestDate ? "（" + e.latestDate.slice(5).replace("-", "/") + "）" : "") + "</div></div>" +
+      '<div><div class="wv">' + fmtSignedPct(e.peakGainPct) + '</div><div class="wl">期間最高（第 ' + e.peakDayIndex + " 日）</div></div>" +
+      '<div><div class="wv">' + fmtSignedPct(e.drawdownFromPeakPct) + '</div><div class="wl">自高點回落</div></div>' +
+      "</div>" +
+      '<div class="wtags">' + tags + "</div>" +
+      '<details class="wdet"><summary>逐日明細</summary><table><thead><tr><th>日期</th><th>漲跌</th><th>收盤</th><th>量比</th><th>特徵</th></tr></thead><tbody>' +
+      rows + "</tbody></table></details></div>";
   });
-  if (days.length) renderDay(days[0]);
+  if (rw.closed && rw.closed.length){
+    let rows = "";
+    rw.closed.forEach(e => {
+      rows += '<div class="crow"><b>' + e.code + " " + e.name + "</b>｜漲停日 " + e.d0Date +
+        "｜見高點第 " + e.peakDayIndex + " 日｜高點漲幅 " + fmtSignedPct(e.peakGainPct) +
+        "｜出列時回落 " + fmtSignedPct(e.exitDrawdownPct) + "</div>";
+    });
+    html += '<div class="wclosed"><div class="ct">已出列（最近 ' + rw.closed.length + ' 件）</div>' + rows + "</div>";
+  }
+  sec.innerHTML = html;
 }
 function pickCard(p, day, idx, dateSet){
   const hd = pickHitDay(p, day);
@@ -236,7 +391,7 @@ function pickCard(p, day, idx, dateSet){
     '<div class="pickhead"><div class="picktitle"><span class="pickno">' + (idx + 1) + '</span>' +
     '<a href="' + yahooUrl(p.code) + '" target="_blank" rel="noopener">' + p.code + " " + p.name + ' ↗</a>' + badge + "</div>" +
     '<div class="cum">' + cumHtml + '<div class="l">累計</div></div></div>' +
-    '<span class="intro">' + p.intro + "</span>" + refLine(p) + recChip(p) +
+    '<span class="intro">' + p.intro + "</span>" + refLine(p) + recChip(p) + watchChip(p, day) +
     '<div class="chips">' + chips + "</div></div>";
 }
 function renderDay(day){
@@ -266,7 +421,8 @@ function renderDay(day){
 function showLoadError(){
   document.getElementById("updated").textContent = "載入失敗";
   document.getElementById("overview").innerHTML = "";
-  document.getElementById("tabs").innerHTML = "";
+  document.getElementById("calgrid").innerHTML = "";
+  document.getElementById("caltitle").textContent = "—";
   document.getElementById("dayview").innerHTML =
     '<div class="loaderror">資料載入失敗，請重新整理頁面。若持續失敗，可能是網路問題，請稍後再試。</div>';
 }
@@ -283,6 +439,8 @@ async function load(){
   try { render(data); }
   catch (e) { showLoadError(); }
 }
+document.getElementById("calprev").onclick = () => { if (VIEWYM){ VIEWYM = shiftYM(VIEWYM, -1); renderCal(); } };
+document.getElementById("calnext").onclick = () => { if (VIEWYM){ VIEWYM = shiftYM(VIEWYM, 1); renderCal(); } };
 load();
 </script>
 </body>
