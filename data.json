@@ -1,8 +1,8 @@
 {
  "days": [
   {
-   "date": "2026-12-25",
-   "locked": "2026-12-24 19:40",
+   "date": "2026-12-29",
+   "locked": "2026-12-28 19:25",
    "status": "pending",
    "verifiedDays": 0,
    "windowDays": 3,
@@ -11,17 +11,176 @@
    "marketState": null,
    "picks": [
     {
+     "code": "2379",
+     "name": "瑞昱",
+     "intro": "IC 設計廠，做網路、音訊與消費電子晶片",
+     "baseClose": 890.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 890.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 7.23
+    },
+    {
+     "code": "3529",
+     "name": "力旺",
+     "intro": "半導體 IP 廠，做嵌入式非揮發性記憶體矽智財",
+     "baseClose": 3825.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 2,
+     "recStreak": 1,
+     "refClose": 3825.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 4.22
+    },
+    {
+     "code": "6245",
+     "name": "立端",
+     "intro": "工業網安設備廠，做工控資安閘道與工業電腦",
+     "baseClose": 159.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 2,
+     "recStreak": 1,
+     "refClose": 159.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 6.71
+    },
+    {
+     "code": "3596",
+     "name": "智易",
+     "intro": "網通設備廠，做寬頻與家庭閘道器設備",
+     "baseClose": 214.5,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 214.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 3.12
+    },
+    {
+     "code": "6470",
+     "name": "宇智",
+     "intro": "網通設備廠，做無線與寬頻通訊設備",
+     "baseClose": 58.4,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 58.4,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 9.16
+    },
+    {
+     "code": "4590",
+     "name": "富田-創",
+     "intro": "電機廠，做伺服馬達與電動車動力馬達",
+     "baseClose": 83.2,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 83.2,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 5.85
+    },
+    {
+     "code": "4555",
+     "name": "氣立",
+     "intro": "氣動元件廠，做氣壓缸與自動化氣動元件",
+     "baseClose": 40.05,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 2,
+     "recStreak": 2,
+     "refClose": 40.05,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 4.84
+    },
+    {
+     "code": "3653",
+     "name": "健策",
+     "intro": "半導體材料廠，做晶圓封裝均熱片與散熱元件",
+     "baseClose": 5120.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 1,
+     "recStreak": 1,
+     "refClose": 5120.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 3.96
+    },
+    {
+     "code": "7765",
+     "name": "中華資安",
+     "intro": "資安服務商，做資安檢測、監控與顧問服務",
+     "baseClose": 643.0,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 2,
+     "recStreak": 1,
+     "refClose": 643.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -6.54
+    },
+    {
+     "code": "5388",
+     "name": "中磊",
+     "intro": "網通設備廠，做寬頻接取與路由器設備代工",
+     "baseClose": 112.5,
+     "hitDay": null,
+     "results": [],
+     "recCount5": 3,
+     "recStreak": 3,
+     "refClose": 112.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 2.74
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "locked": "2026-12-24 19:40",
+   "status": "verifying",
+   "verifiedDays": 1,
+   "windowDays": 3,
+   "baselineRate": 1.95,
+   "marketLimitups": 38,
+   "marketState": {
+    "indexClose": 37870.34,
+    "indexChangePct": -0.45,
+    "ma20Position": "下",
+    "yearLinePosition": "下",
+    "limitUpTwse": 17,
+    "limitUpTpex": 21,
+    "limitUpTotal": 38,
+    "baselinePct": 1.95,
+    "note": "預報日 2026-12-25 為台股休市日，驗證窗順延至次一交易日；本段為首個驗證交易日 2026-12-28 之市場狀態"
+   },
+   "picks": [
+    {
      "code": "2049",
      "name": "上銀",
      "intro": "傳動元件廠，做線性滑軌、滾珠螺桿與工業機器人",
      "baseClose": 394.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-28",
+       "close": 384.5,
+       "pct": -2.53,
+       "limitup": false
+      }
+     ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 394.5,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 4.09
+     "refClose": 384.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -2.53
     },
     {
      "code": "5388",
@@ -29,12 +188,19 @@
      "intro": "網通設備廠，做寬頻接取與路由器設備代工",
      "baseClose": 109.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-28",
+       "close": 112.5,
+       "pct": 2.74,
+       "limitup": false
+      }
+     ],
      "recCount5": 2,
      "recStreak": 2,
-     "refClose": 109.5,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 7.35
+     "refClose": 112.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 2.74
     },
     {
      "code": "4919",
@@ -42,12 +208,19 @@
      "intro": "IC 設計廠，做微控制器與音訊晶片",
      "baseClose": 121.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-28",
+       "close": 112.5,
+       "pct": -7.41,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 121.5,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 3.4
+     "refClose": 112.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -7.41
     },
     {
      "code": "8234",
@@ -55,12 +228,19 @@
      "intro": "工業電腦廠，做工業電腦與物聯網解決方案",
      "baseClose": 83.0,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-28",
+       "close": 79.6,
+       "pct": -4.1,
+       "limitup": false
+      }
+     ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 83.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 4.93
+     "refClose": 79.6,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -4.1
     },
     {
      "code": "4540",
@@ -68,12 +248,19 @@
      "intro": "傳動元件廠，做滾珠螺桿、線性滑軌與致動器",
      "baseClose": 68.1,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-28",
+       "close": 71.9,
+       "pct": 5.58,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 68.1,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 3.18
+     "refClose": 71.9,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 5.58
     },
     {
      "code": "3645",
@@ -81,12 +268,19 @@
      "intro": "電子材料廠，做聚醯亞胺薄膜（PI 膜）",
      "baseClose": 49.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-28",
+       "close": 47.0,
+       "pct": -5.05,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 49.5,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 3.56
+     "refClose": 47.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -5.05
     },
     {
      "code": "8076",
@@ -94,12 +288,19 @@
      "intro": "POS 系統廠，做端點銷售系統與博弈機台",
      "baseClose": 20.55,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-28",
+       "close": 19.1,
+       "pct": -7.06,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 20.55,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 5.93
+     "refClose": 19.1,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -7.06
     },
     {
      "code": "3447",
@@ -107,12 +308,19 @@
      "intro": "網通設備廠，做寬頻與無線通訊設備",
      "baseClose": 24.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-28",
+       "close": 24.5,
+       "pct": 0.0,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
      "refClose": 24.5,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 6.06
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 0.0
     },
     {
      "code": "4555",
@@ -120,12 +328,19 @@
      "intro": "氣動元件廠，做氣壓缸與自動化氣動元件",
      "baseClose": 38.2,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-28",
+       "close": 40.05,
+       "pct": 4.84,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 38.2,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 5.38
+     "refClose": 40.05,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 4.84
     },
     {
      "code": "6794",
@@ -133,12 +348,19 @@
      "intro": "生技廠，做幹細胞與再生醫療產品",
      "baseClose": 84.5,
      "hitDay": null,
-     "results": [],
+     "results": [
+      {
+       "date": "2026-12-28",
+       "close": 85.0,
+       "pct": 0.59,
+       "limitup": false
+      }
+     ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 84.5,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 3.68
+     "refClose": 85.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 0.59
     }
    ]
   },
@@ -146,7 +368,7 @@
    "date": "2026-12-24",
    "locked": "2026-12-23 19:10",
    "status": "verifying",
-   "verifiedDays": 1,
+   "verifiedDays": 2,
    "windowDays": 3,
    "baselineRate": 2.46,
    "marketLimitups": 48,
@@ -173,13 +395,19 @@
        "close": 109.5,
        "pct": 7.35,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 112.5,
+       "pct": 2.74,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 109.5,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 7.35
+     "refClose": 112.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 2.74
     },
     {
      "code": "6690",
@@ -193,13 +421,19 @@
        "close": 376.0,
        "pct": -5.05,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 338.5,
+       "pct": -9.97,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 376.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -5.05
+     "refClose": 338.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -9.97
     },
     {
      "code": "6263",
@@ -213,13 +447,19 @@
        "close": 208.5,
        "pct": -9.94,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 200.5,
+       "pct": -3.84,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 208.5,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -9.94
+     "refClose": 200.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -3.84
     },
     {
      "code": "7714",
@@ -233,13 +473,19 @@
        "close": 245.0,
        "pct": -9.93,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 220.5,
+       "pct": -10.0,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 2,
-     "refClose": 245.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -9.93
+     "refClose": 220.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -10.0
     },
     {
      "code": "2485",
@@ -253,13 +499,19 @@
        "close": 35.05,
        "pct": -7.76,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 33.8,
+       "pct": -3.57,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 2,
-     "refClose": 35.05,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -7.76
+     "refClose": 33.8,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -3.57
     },
     {
      "code": "7767",
@@ -273,13 +525,19 @@
        "close": 86.4,
        "pct": -10.0,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 77.8,
+       "pct": -9.95,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 86.4,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -10.0
+     "refClose": 77.8,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -9.95
     },
     {
      "code": "6231",
@@ -293,13 +551,19 @@
        "close": 281.0,
        "pct": -1.4,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 268.0,
+       "pct": -4.63,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 281.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -1.4
+     "refClose": 268.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -4.63
     },
     {
      "code": "4147",
@@ -313,13 +577,19 @@
        "close": 73.0,
        "pct": 0.83,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 67.4,
+       "pct": -7.67,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 73.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 0.83
+     "refClose": 67.4,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -7.67
     },
     {
      "code": "6752",
@@ -333,13 +603,19 @@
        "close": 131.0,
        "pct": -6.09,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 118.0,
+       "pct": -9.92,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 131.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -6.09
+     "refClose": 118.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -9.92
     },
     {
      "code": "6535",
@@ -353,21 +629,27 @@
        "close": 80.6,
        "pct": -6.17,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 77.5,
+       "pct": -3.85,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 80.6,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -6.17
+     "refClose": 77.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -3.85
     }
    ]
   },
   {
    "date": "2026-12-23",
    "locked": "2026-12-22 19:05",
-   "status": "verifying",
-   "verifiedDays": 2,
+   "status": "verified",
+   "verifiedDays": 3,
    "windowDays": 3,
    "baselineRate": 1.96,
    "marketLimitups": 38,
@@ -400,13 +682,19 @@
        "close": 3670.0,
        "pct": -3.04,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 3825.0,
+       "pct": 4.22,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 3670.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -3.04
+     "refClose": 3825.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 4.22
     },
     {
      "code": "7765",
@@ -426,13 +714,19 @@
        "close": 688.0,
        "pct": 1.93,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 643.0,
+       "pct": -6.54,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 1,
-     "refClose": 688.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 1.93
+     "refClose": 643.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -6.54
     },
     {
      "code": "4979",
@@ -452,13 +746,19 @@
        "close": 269.0,
        "pct": -3.41,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 268.0,
+       "pct": -0.37,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 269.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -3.41
+     "refClose": 268.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -0.37
     },
     {
      "code": "8299",
@@ -478,13 +778,19 @@
        "close": 1610.0,
        "pct": 3.21,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 1650.0,
+       "pct": 2.48,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 1610.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 3.21
+     "refClose": 1650.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 2.48
     },
     {
      "code": "6245",
@@ -504,13 +810,19 @@
        "close": 149.0,
        "pct": -3.87,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 159.0,
+       "pct": 6.71,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 149.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -3.87
+     "refClose": 159.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": 6.71
     },
     {
      "code": "3260",
@@ -530,13 +842,19 @@
        "close": 338.0,
        "pct": 0.0,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 328.0,
+       "pct": -2.96,
+       "limitup": false
       }
      ],
      "recCount5": 4,
      "recStreak": 2,
-     "refClose": 338.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": 0.0
+     "refClose": 328.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -2.96
     },
     {
      "code": "5269",
@@ -556,13 +874,19 @@
        "close": 1345.0,
        "pct": -1.82,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 1215.0,
+       "pct": -9.67,
+       "limitup": false
       }
      ],
      "recCount5": 2,
      "recStreak": 2,
-     "refClose": 1345.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -1.82
+     "refClose": 1215.0,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -9.67
     },
     {
      "code": "4906",
@@ -582,13 +906,19 @@
        "close": 36.15,
        "pct": -1.09,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 35.55,
+       "pct": -1.66,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 36.15,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -1.09
+     "refClose": 35.55,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -1.66
     },
     {
      "code": "2485",
@@ -608,13 +938,19 @@
        "close": 35.05,
        "pct": -7.76,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 33.8,
+       "pct": -3.57,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 35.05,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -7.76
+     "refClose": 33.8,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -3.57
     },
     {
      "code": "7714",
@@ -634,13 +970,19 @@
        "close": 245.0,
        "pct": -9.93,
        "limitup": false
+      },
+      {
+       "date": "2026-12-28",
+       "close": 220.5,
+       "pct": -10.0,
+       "limitup": false
       }
      ],
      "recCount5": 1,
      "recStreak": 1,
-     "refClose": 245.0,
-     "refCloseDate": "2026-12-24",
-     "refPrevPct": -9.93
+     "refClose": 220.5,
+     "refCloseDate": "2026-12-28",
+     "refPrevPct": -10.0
     }
    ]
   },
@@ -3708,9 +4050,9 @@
    }
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "reversalWatch": {
-  "generatedForDate": "2026-12-24",
+  "generatedForDate": "2026-12-28",
   "note": "研究記錄・未驗證｜基準回落率待判定參數（X/N）定版後並列",
   "open": [
    {
@@ -3728,15 +4070,14 @@
     "waveStartClose": 291.5,
     "gainWaveToD0Pct": 131.56,
     "gainWaveToPeakPct": 136.02,
-    "latestDate": "2026-12-24",
-    "latestClose": 688.0,
-    "dayIndex": 1,
-    "daysRecorded": 2,
-    "cumRetPct": 1.93,
-    "drawdownFromPeakPct": 0.0,
+    "latestDate": "2026-12-28",
+    "latestClose": 643.0,
+    "dayIndex": 2,
+    "daysRecorded": 3,
+    "cumRetPct": -4.74,
+    "drawdownFromPeakPct": -6.54,
     "todayFlags": [
      "收黑",
-     "開高走低",
      "族群退燒"
     ],
     "days": [
@@ -3761,6 +4102,18 @@
        "開高走低",
        "族群退燒"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 2,
+      "pct": -6.54,
+      "close": 643.0,
+      "volRatio": 0.897,
+      "gainWavePct": 120.58,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -3779,13 +4132,15 @@
     "waveStartClose": 263.5,
     "gainWaveToD0Pct": 45.16,
     "gainWaveToPeakPct": 55.98,
-    "latestDate": "2026-12-24",
-    "latestClose": 394.5,
-    "dayIndex": 3,
-    "daysRecorded": 4,
-    "cumRetPct": 3.14,
-    "drawdownFromPeakPct": -4.01,
-    "todayFlags": [],
+    "latestDate": "2026-12-28",
+    "latestClose": 384.5,
+    "dayIndex": 4,
+    "daysRecorded": 5,
+    "cumRetPct": 0.52,
+    "drawdownFromPeakPct": -6.45,
+    "todayFlags": [
+     "收黑"
+    ],
     "days": [
      {
       "date": "2026-12-21",
@@ -3826,6 +4181,17 @@
       "volRatio": 0.988,
       "gainWavePct": 49.72,
       "flags": []
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 4,
+      "pct": -2.53,
+      "close": 384.5,
+      "volRatio": 0.636,
+      "gainWavePct": 45.92,
+      "flags": [
+       "收黑"
+      ]
      }
     ]
    },
@@ -3844,15 +4210,14 @@
     "waveStartClose": 84.8,
     "gainWaveToD0Pct": 36.2,
     "gainWaveToPeakPct": 50.94,
-    "latestDate": "2026-12-24",
-    "latestClose": 119.0,
-    "dayIndex": 3,
-    "daysRecorded": 4,
-    "cumRetPct": 3.03,
-    "drawdownFromPeakPct": -7.03,
+    "latestDate": "2026-12-28",
+    "latestClose": 118.5,
+    "dayIndex": 4,
+    "daysRecorded": 5,
+    "cumRetPct": 2.6,
+    "drawdownFromPeakPct": -7.42,
     "todayFlags": [
      "收黑",
-     "開高走低",
      "族群退燒"
     ],
     "days": [
@@ -3903,6 +4268,18 @@
        "開高走低",
        "族群退燒"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 4,
+      "pct": -0.42,
+      "close": 118.5,
+      "volRatio": 1.211,
+      "gainWavePct": 39.74,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -3921,13 +4298,15 @@
     "waveStartClose": 61.5,
     "gainWaveToD0Pct": 78.86,
     "gainWaveToPeakPct": 137.4,
-    "latestDate": "2026-12-24",
-    "latestClose": 146.0,
-    "dayIndex": 3,
-    "daysRecorded": 4,
-    "cumRetPct": 32.73,
-    "drawdownFromPeakPct": 0.0,
+    "latestDate": "2026-12-28",
+    "latestClose": 136.0,
+    "dayIndex": 4,
+    "daysRecorded": 5,
+    "cumRetPct": 23.64,
+    "drawdownFromPeakPct": -6.85,
     "todayFlags": [
+     "收黑",
+     "開高走低",
      "族群退燒"
     ],
     "days": [
@@ -3971,6 +4350,19 @@
       "flags": [
        "族群退燒"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 4,
+      "pct": -6.85,
+      "close": 136.0,
+      "volRatio": 12.919,
+      "gainWavePct": 121.14,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -3989,12 +4381,12 @@
     "waveStartClose": 79.9,
     "gainWaveToD0Pct": 180.35,
     "gainWaveToPeakPct": 186.61,
-    "latestDate": "2026-12-24",
-    "latestClose": 210.5,
-    "dayIndex": 3,
-    "daysRecorded": 4,
-    "cumRetPct": -6.03,
-    "drawdownFromPeakPct": -8.08,
+    "latestDate": "2026-12-28",
+    "latestClose": 189.5,
+    "dayIndex": 4,
+    "daysRecorded": 5,
+    "cumRetPct": -15.4,
+    "drawdownFromPeakPct": -17.25,
     "todayFlags": [
      "收黑",
      "族群退燒"
@@ -4045,6 +4437,18 @@
        "收黑",
        "族群退燒"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 4,
+      "pct": -9.98,
+      "close": 189.5,
+      "volRatio": 1.424,
+      "gainWavePct": 137.17,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -4063,17 +4467,15 @@
     "waveStartClose": 78.6,
     "gainWaveToD0Pct": 70.48,
     "gainWaveToPeakPct": 77.48,
-    "latestDate": "2026-12-24",
-    "latestClose": 131.0,
-    "dayIndex": 3,
-    "daysRecorded": 4,
-    "cumRetPct": -2.24,
-    "drawdownFromPeakPct": -6.09,
+    "latestDate": "2026-12-28",
+    "latestClose": 118.0,
+    "dayIndex": 4,
+    "daysRecorded": 5,
+    "cumRetPct": -11.94,
+    "drawdownFromPeakPct": -15.41,
     "todayFlags": [
      "收黑",
-     "開高走低",
-     "族群退燒",
-     "法人轉賣"
+     "族群退燒"
     ],
     "days": [
      {
@@ -4123,6 +4525,18 @@
        "族群退燒",
        "法人轉賣"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 4,
+      "pct": -9.92,
+      "close": 118.0,
+      "volRatio": 0.57,
+      "gainWavePct": 50.13,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -4141,12 +4555,12 @@
     "waveStartClose": 3685.0,
     "gainWaveToD0Pct": 49.39,
     "gainWaveToPeakPct": 49.39,
-    "latestDate": "2026-12-24",
-    "latestClose": 4925.0,
-    "dayIndex": 5,
-    "daysRecorded": 6,
-    "cumRetPct": -10.54,
-    "drawdownFromPeakPct": -10.54,
+    "latestDate": "2026-12-28",
+    "latestClose": 5120.0,
+    "dayIndex": 6,
+    "daysRecorded": 7,
+    "cumRetPct": -6.99,
+    "drawdownFromPeakPct": -6.99,
     "todayFlags": [
      "族群退燒"
     ],
@@ -4221,6 +4635,17 @@
       "flags": [
        "族群退燒"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 6,
+      "pct": 3.96,
+      "close": 5120.0,
+      "volRatio": 0.907,
+      "gainWavePct": 38.94,
+      "flags": [
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -4239,17 +4664,15 @@
     "waveStartClose": 172.0,
     "gainWaveToD0Pct": 48.55,
     "gainWaveToPeakPct": 63.95,
-    "latestDate": "2026-12-24",
-    "latestClose": 278.5,
-    "dayIndex": 5,
-    "daysRecorded": 6,
-    "cumRetPct": 9.0,
-    "drawdownFromPeakPct": -1.24,
+    "latestDate": "2026-12-28",
+    "latestClose": 262.0,
+    "dayIndex": 6,
+    "daysRecorded": 7,
+    "cumRetPct": 2.54,
+    "drawdownFromPeakPct": -7.09,
     "todayFlags": [
      "收黑",
-     "開高走低",
-     "族群退燒",
-     "法人轉賣"
+     "族群退燒"
     ],
     "days": [
      {
@@ -4318,6 +4741,18 @@
        "族群退燒",
        "法人轉賣"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 6,
+      "pct": -5.92,
+      "close": 262.0,
+      "volRatio": 0.996,
+      "gainWavePct": 52.33,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -4336,15 +4771,15 @@
     "waveStartClose": 268.0,
     "gainWaveToD0Pct": 89.18,
     "gainWaveToPeakPct": 156.72,
-    "latestDate": "2026-12-24",
-    "latestClose": 688.0,
-    "dayIndex": 5,
-    "daysRecorded": 6,
-    "cumRetPct": 35.7,
-    "drawdownFromPeakPct": 0.0,
+    "latestDate": "2026-12-28",
+    "latestClose": 643.0,
+    "dayIndex": 6,
+    "daysRecorded": 7,
+    "cumRetPct": 26.82,
+    "drawdownFromPeakPct": -6.54,
     "todayFlags": [
      "收黑",
-     "開高走低"
+     "族群退燒"
     ],
     "days": [
      {
@@ -4410,6 +4845,18 @@
        "收黑",
        "開高走低"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 6,
+      "pct": -6.54,
+      "close": 643.0,
+      "volRatio": 0.868,
+      "gainWavePct": 139.93,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -4428,16 +4875,14 @@
     "waveStartClose": 76.8,
     "gainWaveToD0Pct": 96.61,
     "gainWaveToPeakPct": 188.41,
-    "latestDate": "2026-12-24",
-    "latestClose": 221.5,
-    "dayIndex": 5,
-    "daysRecorded": 6,
-    "cumRetPct": 46.69,
-    "drawdownFromPeakPct": 0.0,
+    "latestDate": "2026-12-28",
+    "latestClose": 207.5,
+    "dayIndex": 6,
+    "daysRecorded": 7,
+    "cumRetPct": 37.42,
+    "drawdownFromPeakPct": -6.32,
     "todayFlags": [
      "收黑",
-     "炸板",
-     "開高走低",
      "族群退燒"
     ],
     "days": [
@@ -4505,6 +4950,18 @@
        "開高走低",
        "族群退燒"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 6,
+      "pct": -6.32,
+      "close": 207.5,
+      "volRatio": 0.613,
+      "gainWavePct": 170.18,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -4523,15 +4980,16 @@
     "waveStartClose": 99.0,
     "gainWaveToD0Pct": 69.7,
     "gainWaveToPeakPct": 85.35,
-    "latestDate": "2026-12-24",
-    "latestClose": 183.5,
-    "dayIndex": 5,
-    "daysRecorded": 6,
-    "cumRetPct": 9.23,
-    "drawdownFromPeakPct": 0.0,
+    "latestDate": "2026-12-28",
+    "latestClose": 168.0,
+    "dayIndex": 6,
+    "daysRecorded": 7,
+    "cumRetPct": 0.0,
+    "drawdownFromPeakPct": -8.45,
     "todayFlags": [
      "收黑",
-     "開高走低"
+     "長上影",
+     "法人轉賣"
     ],
     "days": [
      {
@@ -4596,6 +5054,19 @@
        "收黑",
        "開高走低"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 6,
+      "pct": -8.45,
+      "close": 168.0,
+      "volRatio": 0.887,
+      "gainWavePct": 69.7,
+      "flags": [
+       "收黑",
+       "長上影",
+       "法人轉賣"
+      ]
      }
     ]
    },
@@ -4614,15 +5085,15 @@
     "waveStartClose": 268.0,
     "gainWaveToD0Pct": 89.18,
     "gainWaveToPeakPct": 156.72,
-    "latestDate": "2026-12-24",
-    "latestClose": 688.0,
-    "dayIndex": 5,
-    "daysRecorded": 6,
-    "cumRetPct": 35.7,
-    "drawdownFromPeakPct": 0.0,
+    "latestDate": "2026-12-28",
+    "latestClose": 643.0,
+    "dayIndex": 6,
+    "daysRecorded": 7,
+    "cumRetPct": 26.82,
+    "drawdownFromPeakPct": -6.54,
     "todayFlags": [
      "收黑",
-     "開高走低"
+     "族群退燒"
     ],
     "days": [
      {
@@ -4688,6 +5159,18 @@
        "收黑",
        "開高走低"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 6,
+      "pct": -6.54,
+      "close": 643.0,
+      "volRatio": 0.868,
+      "gainWavePct": 139.93,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -4706,15 +5189,16 @@
     "waveStartClose": 99.0,
     "gainWaveToD0Pct": 69.7,
     "gainWaveToPeakPct": 85.35,
-    "latestDate": "2026-12-24",
-    "latestClose": 183.5,
-    "dayIndex": 5,
-    "daysRecorded": 6,
-    "cumRetPct": 9.23,
-    "drawdownFromPeakPct": 0.0,
+    "latestDate": "2026-12-28",
+    "latestClose": 168.0,
+    "dayIndex": 6,
+    "daysRecorded": 7,
+    "cumRetPct": 0.0,
+    "drawdownFromPeakPct": -8.45,
     "todayFlags": [
      "收黑",
-     "開高走低"
+     "長上影",
+     "法人轉賣"
     ],
     "days": [
      {
@@ -4779,6 +5263,19 @@
        "收黑",
        "開高走低"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 6,
+      "pct": -8.45,
+      "close": 168.0,
+      "volRatio": 0.887,
+      "gainWavePct": 69.7,
+      "flags": [
+       "收黑",
+       "長上影",
+       "法人轉賣"
+      ]
      }
     ]
    },
@@ -4797,12 +5294,12 @@
     "waveStartClose": 3685.0,
     "gainWaveToD0Pct": 49.39,
     "gainWaveToPeakPct": 49.39,
-    "latestDate": "2026-12-24",
-    "latestClose": 4925.0,
-    "dayIndex": 5,
-    "daysRecorded": 6,
-    "cumRetPct": -10.54,
-    "drawdownFromPeakPct": -10.54,
+    "latestDate": "2026-12-28",
+    "latestClose": 5120.0,
+    "dayIndex": 6,
+    "daysRecorded": 7,
+    "cumRetPct": -6.99,
+    "drawdownFromPeakPct": -6.99,
     "todayFlags": [
      "族群退燒"
     ],
@@ -4877,6 +5374,17 @@
       "flags": [
        "族群退燒"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 6,
+      "pct": 3.96,
+      "close": 5120.0,
+      "volRatio": 0.907,
+      "gainWavePct": 38.94,
+      "flags": [
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -4895,15 +5403,15 @@
     "waveStartClose": 268.0,
     "gainWaveToD0Pct": 89.18,
     "gainWaveToPeakPct": 156.72,
-    "latestDate": "2026-12-24",
-    "latestClose": 688.0,
-    "dayIndex": 5,
-    "daysRecorded": 6,
-    "cumRetPct": 35.7,
-    "drawdownFromPeakPct": 0.0,
+    "latestDate": "2026-12-28",
+    "latestClose": 643.0,
+    "dayIndex": 6,
+    "daysRecorded": 7,
+    "cumRetPct": 26.82,
+    "drawdownFromPeakPct": -6.54,
     "todayFlags": [
      "收黑",
-     "開高走低"
+     "族群退燒"
     ],
     "days": [
      {
@@ -4969,6 +5477,18 @@
        "收黑",
        "開高走低"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 6,
+      "pct": -6.54,
+      "close": 643.0,
+      "volRatio": 0.868,
+      "gainWavePct": 139.93,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -4987,15 +5507,15 @@
     "waveStartClose": 57.1,
     "gainWaveToD0Pct": 76.88,
     "gainWaveToPeakPct": 78.63,
-    "latestDate": "2026-12-24",
-    "latestClose": 94.3,
-    "dayIndex": 6,
-    "daysRecorded": 7,
-    "cumRetPct": -6.63,
-    "drawdownFromPeakPct": -7.55,
+    "latestDate": "2026-12-28",
+    "latestClose": 84.9,
+    "dayIndex": 7,
+    "daysRecorded": 8,
+    "cumRetPct": -15.94,
+    "drawdownFromPeakPct": -16.76,
     "todayFlags": [
      "收黑",
-     "開高走低"
+     "族群退燒"
     ],
     "days": [
      {
@@ -5081,6 +5601,18 @@
        "收黑",
        "開高走低"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 7,
+      "pct": -9.97,
+      "close": 84.9,
+      "volRatio": 0.205,
+      "gainWavePct": 48.69,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -5099,15 +5631,16 @@
     "waveStartClose": 143.5,
     "gainWaveToD0Pct": 51.57,
     "gainWaveToPeakPct": 98.61,
-    "latestDate": "2026-12-24",
-    "latestClose": 281.0,
-    "dayIndex": 6,
-    "daysRecorded": 7,
-    "cumRetPct": 29.2,
-    "drawdownFromPeakPct": -1.4,
+    "latestDate": "2026-12-28",
+    "latestClose": 268.0,
+    "dayIndex": 7,
+    "daysRecorded": 8,
+    "cumRetPct": 23.22,
+    "drawdownFromPeakPct": -5.96,
     "todayFlags": [
      "收黑",
-     "開高走低"
+     "開高走低",
+     "族群退燒"
     ],
     "days": [
      {
@@ -5184,6 +5717,19 @@
        "收黑",
        "開高走低"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 7,
+      "pct": -4.63,
+      "close": 268.0,
+      "volRatio": 0.98,
+      "gainWavePct": 86.76,
+      "flags": [
+       "收黑",
+       "開高走低",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -5202,15 +5748,15 @@
     "waveStartClose": 460.0,
     "gainWaveToD0Pct": 74.57,
     "gainWaveToPeakPct": 74.57,
-    "latestDate": "2026-12-24",
-    "latestClose": 715.0,
-    "dayIndex": 6,
-    "daysRecorded": 7,
-    "cumRetPct": -10.96,
-    "drawdownFromPeakPct": -10.96,
+    "latestDate": "2026-12-28",
+    "latestClose": 680.0,
+    "dayIndex": 7,
+    "daysRecorded": 8,
+    "cumRetPct": -15.32,
+    "drawdownFromPeakPct": -15.32,
     "todayFlags": [
      "收黑",
-     "開高走低"
+     "族群退燒"
     ],
     "days": [
      {
@@ -5293,6 +5839,18 @@
        "收黑",
        "開高走低"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 7,
+      "pct": -4.9,
+      "close": 680.0,
+      "volRatio": 0.081,
+      "gainWavePct": 47.83,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -5311,15 +5869,14 @@
     "waveStartClose": 27.5,
     "gainWaveToD0Pct": 27.64,
     "gainWaveToPeakPct": 40.36,
-    "latestDate": "2026-12-24",
-    "latestClose": 35.7,
-    "dayIndex": 6,
-    "daysRecorded": 7,
-    "cumRetPct": 1.71,
-    "drawdownFromPeakPct": -7.51,
+    "latestDate": "2026-12-28",
+    "latestClose": 35.1,
+    "dayIndex": 7,
+    "daysRecorded": 8,
+    "cumRetPct": 0.0,
+    "drawdownFromPeakPct": -9.07,
     "todayFlags": [
-     "收黑",
-     "開高走低",
+     "長上影",
      "族群退燒"
     ],
     "days": [
@@ -5408,6 +5965,18 @@
        "開高走低",
        "族群退燒"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 7,
+      "pct": -1.68,
+      "close": 35.1,
+      "volRatio": 0.204,
+      "gainWavePct": 27.64,
+      "flags": [
+       "長上影",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -5426,17 +5995,14 @@
     "waveStartClose": 40.7,
     "gainWaveToD0Pct": 34.4,
     "gainWaveToPeakPct": 57.25,
-    "latestDate": "2026-12-24",
-    "latestClose": 59.7,
-    "dayIndex": 7,
-    "daysRecorded": 8,
-    "cumRetPct": 9.14,
-    "drawdownFromPeakPct": -6.72,
+    "latestDate": "2026-12-28",
+    "latestClose": 63.8,
+    "dayIndex": 8,
+    "daysRecorded": 9,
+    "cumRetPct": 16.64,
+    "drawdownFromPeakPct": -0.31,
     "todayFlags": [
-     "收黑",
-     "開高走低",
-     "族群退燒",
-     "法人轉賣"
+     "族群退燒"
     ],
     "days": [
      {
@@ -5535,6 +6101,17 @@
        "族群退燒",
        "法人轉賣"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 8,
+      "pct": 6.87,
+      "close": 63.8,
+      "volRatio": 2.13,
+      "gainWavePct": 56.76,
+      "flags": [
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -5553,14 +6130,15 @@
     "waveStartClose": 30.15,
     "gainWaveToD0Pct": 27.36,
     "gainWaveToPeakPct": 48.59,
-    "latestDate": "2026-12-24",
-    "latestClose": 39.65,
-    "dayIndex": 7,
-    "daysRecorded": 8,
-    "cumRetPct": 3.26,
-    "drawdownFromPeakPct": -11.5,
+    "latestDate": "2026-12-28",
+    "latestClose": 38.45,
+    "dayIndex": 8,
+    "daysRecorded": 9,
+    "cumRetPct": 0.13,
+    "drawdownFromPeakPct": -14.17,
     "todayFlags": [
-     "收黑"
+     "收黑",
+     "開高走低"
     ],
     "days": [
      {
@@ -5652,6 +6230,18 @@
       "flags": [
        "收黑"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 8,
+      "pct": -3.03,
+      "close": 38.45,
+      "volRatio": 1.57,
+      "gainWavePct": 27.53,
+      "flags": [
+       "收黑",
+       "開高走低"
+      ]
      }
     ]
    },
@@ -5663,18 +6253,18 @@
     "cardDate": "2026-12-14",
     "d0Date": "2026-12-14",
     "d0Close": 116.5,
-    "peakGainPct": 37.34,
-    "peakDate": "2026-12-24",
-    "peakDayIndex": 8,
+    "peakGainPct": 51.07,
+    "peakDate": "2026-12-28",
+    "peakDayIndex": 9,
     "waveStartDate": "2026-11-26",
     "waveStartClose": 59.6,
     "gainWaveToD0Pct": 95.47,
-    "gainWaveToPeakPct": 168.46,
-    "latestDate": "2026-12-24",
-    "latestClose": 160.0,
-    "dayIndex": 8,
-    "daysRecorded": 9,
-    "cumRetPct": 37.34,
+    "gainWaveToPeakPct": 195.3,
+    "latestDate": "2026-12-28",
+    "latestClose": 176.0,
+    "dayIndex": 9,
+    "daysRecorded": 10,
+    "cumRetPct": 51.07,
     "drawdownFromPeakPct": 0.0,
     "todayFlags": [],
     "days": [
@@ -5772,6 +6362,15 @@
       "volRatio": 1.386,
       "gainWavePct": 168.46,
       "flags": []
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 9,
+      "pct": 10.0,
+      "close": 176.0,
+      "volRatio": 1.35,
+      "gainWavePct": 195.3,
+      "flags": []
      }
     ]
    },
@@ -5790,14 +6389,15 @@
     "waveStartClose": 121.0,
     "gainWaveToD0Pct": 74.38,
     "gainWaveToPeakPct": 124.79,
-    "latestDate": "2026-12-24",
-    "latestClose": 245.0,
-    "dayIndex": 8,
-    "daysRecorded": 9,
-    "cumRetPct": 16.11,
-    "drawdownFromPeakPct": -9.93,
+    "latestDate": "2026-12-28",
+    "latestClose": 220.5,
+    "dayIndex": 9,
+    "daysRecorded": 10,
+    "cumRetPct": 4.5,
+    "drawdownFromPeakPct": -18.93,
     "todayFlags": [
-     "收黑"
+     "收黑",
+     "族群退燒"
     ],
     "days": [
      {
@@ -5898,6 +6498,18 @@
       "flags": [
        "收黑"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 9,
+      "pct": -10.0,
+      "close": 220.5,
+      "volRatio": 0.687,
+      "gainWavePct": 82.23,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -5909,22 +6521,22 @@
     "cardDate": "2026-12-11",
     "d0Date": "2026-12-14",
     "d0Close": 133.0,
-    "peakGainPct": 33.08,
-    "peakDate": "2026-12-24",
-    "peakDayIndex": 8,
+    "peakGainPct": 46.24,
+    "peakDate": "2026-12-28",
+    "peakDayIndex": 9,
     "waveStartDate": "2026-11-23",
     "waveStartClose": 101.5,
     "gainWaveToD0Pct": 31.03,
-    "gainWaveToPeakPct": 74.38,
-    "latestDate": "2026-12-24",
-    "latestClose": 177.0,
-    "dayIndex": 8,
-    "daysRecorded": 9,
-    "cumRetPct": 33.08,
+    "gainWaveToPeakPct": 91.63,
+    "latestDate": "2026-12-28",
+    "latestClose": 194.5,
+    "dayIndex": 9,
+    "daysRecorded": 10,
+    "cumRetPct": 46.24,
     "drawdownFromPeakPct": 0.0,
     "todayFlags": [
-     "長上影",
-     "炸板"
+     "族群退燒",
+     "法人轉賣"
     ],
     "days": [
      {
@@ -6024,6 +6636,18 @@
        "長上影",
        "炸板"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 9,
+      "pct": 9.89,
+      "close": 194.5,
+      "volRatio": 5.401,
+      "gainWavePct": 91.63,
+      "flags": [
+       "族群退燒",
+       "法人轉賣"
+      ]
      }
     ]
    },
@@ -6042,16 +6666,14 @@
     "waveStartClose": 76.8,
     "gainWaveToD0Pct": 79.69,
     "gainWaveToPeakPct": 188.41,
-    "latestDate": "2026-12-24",
-    "latestClose": 221.5,
-    "dayIndex": 8,
-    "daysRecorded": 9,
-    "cumRetPct": 60.51,
-    "drawdownFromPeakPct": 0.0,
+    "latestDate": "2026-12-28",
+    "latestClose": 207.5,
+    "dayIndex": 9,
+    "daysRecorded": 10,
+    "cumRetPct": 50.36,
+    "drawdownFromPeakPct": -6.32,
     "todayFlags": [
      "收黑",
-     "炸板",
-     "開高走低",
      "族群退燒"
     ],
     "days": [
@@ -6160,6 +6782,18 @@
        "開高走低",
        "族群退燒"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 9,
+      "pct": -6.32,
+      "close": 207.5,
+      "volRatio": 0.701,
+      "gainWavePct": 170.18,
+      "flags": [
+       "收黑",
+       "族群退燒"
+      ]
      }
     ]
    },
@@ -6178,14 +6812,15 @@
     "waveStartClose": 72.0,
     "gainWaveToD0Pct": 70.14,
     "gainWaveToPeakPct": 122.22,
-    "latestDate": "2026-12-24",
-    "latestClose": 149.0,
-    "dayIndex": 8,
-    "daysRecorded": 9,
-    "cumRetPct": 21.63,
-    "drawdownFromPeakPct": -6.87,
+    "latestDate": "2026-12-28",
+    "latestClose": 159.0,
+    "dayIndex": 9,
+    "daysRecorded": 10,
+    "cumRetPct": 29.8,
+    "drawdownFromPeakPct": -0.62,
     "todayFlags": [
-     "收黑"
+     "族群退燒",
+     "法人轉賣"
     ],
     "days": [
      {
@@ -6285,6 +6920,18 @@
       "flags": [
        "收黑"
       ]
+     },
+     {
+      "date": "2026-12-28",
+      "dayIndex": 9,
+      "pct": 6.71,
+      "close": 159.0,
+      "volRatio": 4.15,
+      "gainWavePct": 120.83,
+      "flags": [
+       "族群退燒",
+       "法人轉賣"
+      ]
      }
     ]
    }
@@ -6306,7 +6953,7 @@
     "gainWaveToD0Pct": 76.12,
     "gainWaveToPeakPct": 180.82,
     "closedDate": "2026-12-24",
-    "exitDrawdownPct": 0.0
+    "exitDrawdownPct": -6.54
    },
    {
     "eventId": "7823-2026-12-10",
@@ -6324,7 +6971,7 @@
     "gainWaveToD0Pct": 29.59,
     "gainWaveToPeakPct": 137.4,
     "closedDate": "2026-12-24",
-    "exitDrawdownPct": 0.0
+    "exitDrawdownPct": -6.85
    }
   ]
  }
